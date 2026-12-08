@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">EduLab Quest</string>
+    <string name="title_activity_main">EduLab Quest</string>
+    <string name="package_name">lk.olapp.quest</string>
+    <string name="custom_url_scheme">lk.olapp.quest</string>
+</resources>

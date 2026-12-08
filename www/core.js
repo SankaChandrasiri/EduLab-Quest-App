@@ -1,0 +1,59 @@
+'use strict';
+/* State, language, data and marks. Progress stays on this device. */
+const KEY = 'edulab-quest-1';
+let st = { lang: '', grade: 10, snd: true, sj: 'm', sec: {}, miss: [], hist: [], seen: {} };
+try { st = Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+const t = (en, si, ta) => st.lang === 'si' ? si : st.lang === 'ta' ? ta : en;
+const tt = a => t(a[0], a[1], a[2]);
+const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
+const rint = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+const shuf = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(x => x[1]);
+const minus = v => String(v).replace('-', '−');
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; };
+
+const AREA = {
+  num: { sj: 'm', t: ['Numbers', 'සංඛ්‍යා', 'எண்கள்'], c: '#F2A93B' }, alg: { sj: 'm', t: ['Algebra', 'වීජ ගණිතය', 'அட்சரகணிதம்'], c: '#EE7D66' },
+  mea: { sj: 'm', t: ['Measurement', 'මිනුම්', 'அளவீடு'], c: '#8C86C9' }, geo: { sj: 'm', t: ['Geometry', 'ජ්‍යාමිතිය', 'கேத்திரகணிதம்'], c: '#4FA3D1' },
+  sta: { sj: 'm', t: ['Statistics', 'සංඛ්‍යානය', 'புள்ளிவிபரவியல்'], c: '#D98CA6' }, bio: { sj: 's', t: ['Biology', 'ජීව විද්‍යාව', 'உயிரியல்'], c: '#5FAF82' },
+  phy: { sj: 's', t: ['Physics', 'භෞතික විද්‍යාව', 'பௌதிகவியல்'], c: '#4FA3D1' }, chem: { sj: 's', t: ['Chemistry', 'රසායන විද්‍යාව', 'இரசாயனவியல்'], c: '#8C86C9' } };
+const SUBJ = { m: ['Maths', 'ගණිතය', 'கணிதம்'], s: ['Science', 'විද්‍යාව', 'விஞ்ஞானம்'] };
+let UNITS = [], SEC = {}, figs = {};
+async function loadData() {
+  const r = await fetch(`data/${st.lang || 'en'}.json`); if (!r.ok) throw new Error('data ' + r.status);
+  UNITS = await r.json(); SEC = {};
+  UNITS.forEach(u => u.s.forEach(s => { s.u = u; s.q.forEach((q, i) => { q.id = s.id + '.' + i; q.s = s; }); SEC[s.id] = s; }));
+}
+const loadFigs = g => figs[g] || (figs[g] = fetch(`data/fig${g}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({})));
+const units = f => UNITS.filter(u => u.g === st.grade && (!f.sj || u.sj === f.sj) && (!f.ar || u.ar === f.ar));
+const secs = f => units(f).flatMap(u => u.s);
+
+/* ---- marks: one record per lesson { m: marks, x: out of, L: mastery, d: days right } ---- */
+function record(a) {               // { sec, marks, max, first } first = right on the first try with no help
+  const r = st.sec[a.sec] = st.sec[a.sec] || { m: 0, x: 0, L: .3, d: [] };
+  r.m += a.marks; r.x += a.max;
+  if (r.x > 40) { r.m *= 40 / r.x; r.x = 40; }          // older marks fade, so improving shows
+  r.L = Scoring.mastery(r.L, a.first);
+  if (a.first && r.d[r.d.length - 1] !== today()) r.d = [...r.d, today()].slice(-3);
+  if (a.qid) { st.miss = st.miss.filter(i => i !== a.qid); if (!a.first) st.miss.push(a.qid); st.miss = st.miss.slice(-120); st.seen[a.qid] = 1; }
+  save();
+}
+const total = list => { let m = 0, x = 0, n = 0; list.forEach(s => { const r = st.sec[s.id]; if (r) { m += r.m; x += r.x; n++; } }); return { m: Math.round(m), x: Math.round(x), n, of: list.length, pct: x ? Math.round(100 * m / x) : 0 }; };
+const levelOf = id => { const r = st.sec[id]; return r ? Scoring.level(r.L, r.d.length) : 'none'; };
+const LV = { none: ['Not started', 'ආරම්භ කර නැත', 'தொடங்கவில்லை', '○'], learning: ['Learning', 'ඉගෙනෙමින්', 'கற்கிறது', '◔'], nearly: ['Nearly', 'ආසන්නයි', 'கிட்டத்தட்ட', '◑'], mastered: ['Mastered', 'ප්‍රගුණ කළා', 'தேர்ச்சி', '●'] };
+const chip = id => { const l = levelOf(id); return `<span class="lv ${l}">${LV[l][3]} ${tt(LV[l])}</span>`; };
+/* Topics to develop: under 70% after at least 4 marks' worth of questions, weakest first. */
+const weak = f => secs(f).filter(s => { const r = st.sec[s.id]; return r && r.x >= 4 && r.m / r.x < .7; }).sort((a, b) => st.sec[a.id].m / st.sec[a.id].x - st.sec[b.id].m / st.sec[b.id].x);
+const nextNew = f => secs(f).find(s => !st.sec[s.id] && s.q.length);
+
+/* ---- sound: short soft tones ---- */
+let AC; function tone(kind) {
+  if (!st.snd) return;
+  try { AC = AC || new (window.AudioContext || window.webkitAudioContext)(); AC.resume();
+    ({ right: [523, 659, 784], tap: [440], nearly: [440, 494], wrong: [330], end: [523, 659, 784, 1047] }[kind] || []).forEach((f, i) => {
+      const o = AC.createOscillator(), g = AC.createGain(), s = AC.currentTime + i * .09; o.type = 'sine'; o.frequency.value = f;
+      g.gain.setValueAtTime(.0001, s); g.gain.linearRampToValueAtTime(.07, s + .02); g.gain.exponentialRampToValueAtTime(.0001, s + .24); o.connect(g).connect(AC.destination); o.start(s); o.stop(s + .26); });
+  } catch (e) {}
+}

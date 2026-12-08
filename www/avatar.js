@@ -1,0 +1,59 @@
+'use strict';
+/* A 3D character built in code (no downloads, no account). Options live in st.av. */
+const AV = {
+  kind: [['person', 'Person', 'පුද්ගලයා', 'மனிதர்'], ['robot', 'Robot', 'රොබෝ', 'ரோபோ'], ['owl', 'Owl', 'බකමූණා', 'ஆந்தை']],
+  skin: ['#F3D0B0', '#E0AC84', '#C68A5E', '#A0683F', '#7A4A2B', '#56331F'],
+  hair: [['short', 'Short', 'කෙටි', 'குட்டை'], ['long', 'Long', 'දිගු', 'நீளம்'], ['plaits', 'Plaits', 'කරල් දෙක', 'இரட்டைப் பின்னல்'], ['bun', 'Bun', 'කොණ්ඩය', 'கொண்டை'], ['curly', 'Curly', 'බොකුටු', 'சுருள்'], ['scarf', 'Headscarf', 'හිස් වැස්ම', 'முக்காடு'], ['none', 'None', 'නැත', 'இல்லை']],
+  hcol: ['#1B1512', '#4A2C1A', '#8A5A3C', '#C9933F', '#0F5F73', '#8C86C9', '#EE7D66'],
+  top: [['tee', 'T-shirt', 'ටී ෂර්ට්', 'டீ சட்டை'], ['uniform', 'Uniform', 'නිල ඇඳුම', 'சீருடை'], ['lab', 'Lab coat', 'රසායනාගාර කබාය', 'ஆய்வக அங்கி'], ['hoodie', 'Hoodie', 'හුඩී', 'ஹூடி'], ['space', 'Space suit', 'අභ්‍යවකාශ ඇඳුම', 'விண்வெளி உடை']],
+  tcol: ['#EE7D66', '#F2A93B', '#5FAF82', '#4FA3D1', '#8C86C9', '#D98CA6', '#12324A', '#FFFFFF'],
+  extra: [['none', 'None', 'නැත', 'இல்லை'], ['glasses', 'Glasses', 'ඇස් කණ්ණාඩි', 'கண்ணாடி'], ['goggles', 'Goggles', 'ආරක්ෂක කණ්ණාඩි', 'பாதுகாப்புக் கண்ணாடி'], ['cap', 'Cap', 'තොප්පිය', 'தொப்பி'], ['phones', 'Headphones', 'හෙඩ්ෆෝන්', 'காதணிபேசி']],
+  move: [['walk', 'On foot', 'පයින්', 'நடை'], ['wheels', 'Wheelchair', 'රෝද පුටුව', 'சக்கர நாற்காலி']] };
+const AVT = { kind: ['Character', 'චරිතය', 'பாத்திரம்'], skin: ['Skin', 'සමේ පැහැය', 'தோல் நிறம்'], hair: ['Hair', 'හිසකෙස්', 'முடி'], hcol: ['Hair colour', 'හිසකෙස් පැහැය', 'முடி நிறம்'], top: ['Outfit', 'ඇඳුම', 'உடை'], tcol: ['Main colour', 'ප්‍රධාන පැහැය', 'முக்கிய நிறம்'], extra: ['Extra', 'අමතර', 'கூடுதல்'], move: ['Moves', 'ගමන', 'நகர்வு'] };
+const AV0 = { kind: 'person', skin: '#C68A5E', hair: 'short', hcol: '#1B1512', top: 'tee', tcol: '#EE7D66', extra: 'none', move: 'walk' };
+const avCfg = () => { const o = { ...AV0, ...(st.av || {}) }; Object.keys(AV).forEach(k => { if (!AV[k].some(v => (Array.isArray(v) ? v[0] : v) === o[k])) o[k] = AV0[k]; }); return o; };
+/* returns { g, act(name), set() }; about 2.2 units tall with its feet at y = 0 */
+function Avatar(S, parent, cfg) {
+  const { T } = S, g = new T.Group(); (parent || S.root).add(g); let B, P = {}, st8 = 'idle', t0 = 0;
+  const sp = (r, c, x, y, z, p, sx = 1, sy = 1, sz = 1) => { const m = S.mesh(new T.SphereGeometry(r, 18, 14), c, x, y, z, p, { flatShading: false }); m.scale.set(sx, sy, sz); return m; };
+  const cap = (r, l, c, x, y, z, p) => S.mesh(new T.CapsuleGeometry(r, l, 5, 12), c, x, y, z, p, { flatShading: false });
+  const box = (a, b, d, c, x, y, z, p) => S.mesh(new T.BoxGeometry(a, b, d), c, x, y, z, p);
+  const eyes = (p, z, y = .06) => { P.eyes = [-.15, .15].map(x => sp(.055, 0x12324A, x, y, z, p)); };
+  function set(c) {
+    if (B) S.free(B); P = {}; B = new T.Group(); g.add(B); const main = c.tcol, head = P.head = new T.Group(); B.add(head); head.position.y = 1.62;
+    const limb = (x, y, col, hand) => { const a = new T.Group(); a.position.set(x, y, 0); B.add(a); cap(.1, .34, col, 0, -.22, 0, a); sp(.11, hand, 0, -.47, 0, a); return a; };
+    if (c.kind === 'robot') { box(.78, .6, .6, 0xDDE7EA, 0, 0, 0, head); box(.6, .34, .05, 0x12324A, 0, .02, .3, head); P.eyes = [-.14, .14].map(x => sp(.07, 0x7FE3DA, x, .04, .33, head)); S.mesh(new T.CylinderGeometry(.02, .02, .25), 0x4A6478, 0, .42, 0, head); sp(.07, main, 0, .56, 0, head); box(.72, .66, .46, main, 0, .9, 0, B); box(.3, .2, .04, 0xffffff, 0, .95, .24, B); P.L = limb(-.46, 1.12, 0x9FB4BC, 0x4A6478); P.R = limb(.46, 1.12, 0x9FB4BC, 0x4A6478); if (c.move === 'walk') { const w = S.mesh(new T.SphereGeometry(.3, 16, 12), 0x4A6478, 0, .3, 0, B); w.scale.y = .9; } }
+    else if (c.kind === 'owl') { sp(.58, main, 0, .85, 0, B, 1, 1.2, .9); sp(.42, 0xFBE9CF, 0, .78, .2, B, 1, 1.15, .85); sp(.44, main, 0, -.02, 0, head); [-.17, .17].forEach(x => { sp(.17, 0xffffff, x, .04, .33, head); const e = S.mesh(new T.ConeGeometry(.1, .26, 4), main, x * 1.8, .42, 0, head); e.rotation.z = -x * 2; }); eyes(head, .48, .04); const k = S.mesh(new T.ConeGeometry(.07, .16, 4), 0xF2A93B, 0, -.1, .46, head); k.rotation.x = 2.2; P.L = new T.Group(); P.R = new T.Group(); [[P.L, -1], [P.R, 1]].forEach(([a, k]) => { a.position.set(k * .52, 1.1, 0); B.add(a); sp(.2, main, k * .05, -.3, 0, a, .6, 1.8, 1); }); [-.2, .2].forEach(x => sp(.12, 0xF2A93B, x, .14, .15, B, 1, .6, 1.5)); }
+    else {
+      const coat = c.top === 'lab' || c.top === 'space' ? '#F5F8F9' : c.top === 'uniform' ? '#FFFFFF' : main, leg = c.top === 'space' ? '#F5F8F9' : c.top === 'uniform' ? main : '#2F4A60';
+      sp(.42, c.skin, 0, 0, 0, head, 1, 1.05, .98); eyes(head, .38); const sm = S.mesh(new T.TorusGeometry(.1, .018, 6, 14, Math.PI), 0x8a3d33, 0, -.12, .385, head); sm.rotation.z = Math.PI; [-.42, .42].forEach(x => sp(.08, c.skin, x, 0, 0, head));
+      cap(.3, .38, coat, 0, .92, 0, B); if (c.top === 'lab') { cap(.305, .3, coat, 0, .74, 0, B).scale.set(1.08, 1, 1.08); box(.16, .5, .04, main, 0, 1, .29, B); }
+      if (c.top === 'uniform') { const k = S.mesh(new T.ConeGeometry(.08, .42, 4), main, 0, .98, .3, B); k.rotation.x = Math.PI; } if (c.top === 'hoodie') { const k = S.mesh(new T.TorusGeometry(.27, .1, 8, 18), main, 0, 1.25, -.03, B); k.rotation.x = 1.4; box(.34, .2, .06, 0xffffff, 0, .78, .29, B); } if (c.top === 'space') { box(.36, .24, .08, main, 0, .98, .28, B); box(.5, .6, .24, 0xC9D6DA, 0, .98, -.34, B); const h = S.mesh(new T.SphereGeometry(.58, 20, 16), S.mat(0xCDEBF5, { transparent: true, opacity: .28, flatShading: false, depthWrite: false }), 0, .02, 0, head); h.renderOrder = 2; }
+      P.L = limb(-.38, 1.2, coat, c.skin); P.R = limb(.38, 1.2, coat, c.skin);
+      const H = c.hcol, hair = c.hair; if (hair !== 'none' && hair !== 'scarf') { const top = S.mesh(new T.SphereGeometry(.46, 18, 12, 0, 6.3, 0, 1.55), H, 0, .05, -.04, head, { flatShading: false }); top.rotation.x = -.28; }
+      if (hair === 'long') cap(.3, .5, H, 0, -.3, -.24, head).scale.set(1.25, 1, .6); if (hair === 'plaits') [-.42, .42].forEach(x => [0, 1, 2].forEach(i => sp(.11 - i * .012, i === 2 ? main : H, x, -.15 - i * .17, -.05, head))); if (hair === 'bun') sp(.2, H, 0, .5, -.12, head); if (hair === 'curly') for (let i = 0; i < 13; i++) { const a = i * 2.4, r = i < 8 ? .38 : .2; sp(.17, H, Math.cos(a) * r, .22 + (i >= 8 ? .2 : 0), Math.sin(a) * r * .9 - .08, head); }
+      if (hair === 'scarf') { const top = S.mesh(new T.SphereGeometry(.48, 20, 14, 0, 6.3, 0, 1.75), main, 0, .03, -.05, head, { flatShading: false }); top.rotation.x = -.32; const k = S.mesh(new T.TorusGeometry(.33, .11, 10, 20), main, 0, -.43, -.04, head, { flatShading: false }); k.rotation.x = 1.45; sp(.4, main, 0, -.18, -.2, head, 1, 1.1, .75); }
+      if (c.move === 'walk') { P.ll = cap(.13, .3, leg, -.15, .36, 0, B); P.lr = cap(.13, .3, leg, .15, .36, 0, B);[-.15, .15].forEach(x => sp(.15, 0x12324A, x, .1, .06, B, .9, .6, 1.4)); }
+      else { [-.15, .15].forEach(x => { const l = cap(.13, .34, leg, x, .58, .24, B); l.rotation.x = 1.5; cap(.11, .22, leg, x, .34, .48, B); sp(.13, 0x12324A, x, .14, .54, B, .9, .6, 1.4); }); }
+    }
+    if (c.move === 'wheels') { box(.72, .1, .6, 0x2F4A60, 0, .46, .05, B); box(.7, .6, .08, 0x2F4A60, 0, .78, -.36, B); [-.48, .48].forEach(x => { const w = S.mesh(new T.TorusGeometry(.42, .05, 8, 26), 0x12324A, x, .44, -.05, B); w.rotation.y = Math.PI / 2; sp(.07, main, x, .44, -.05, B); }); }
+    const y = c.kind === 'person' ? .06 : .05, z = c.kind === 'robot' ? .4 : c.kind === 'owl' ? .5 : .42;
+    if (c.extra === 'glasses') [-.16, .16].forEach(x => S.mesh(new T.TorusGeometry(.12, .02, 6, 18), 0x12324A, x, y, z, head)); if (c.extra === 'goggles') { const m = S.mesh(new T.BoxGeometry(.66, .24, .1), S.mat(0x7FD3E0, { transparent: true, opacity: .55 }), 0, y, z - .01, head); m.renderOrder = 3; const b = S.mesh(new T.TorusGeometry(.43, .03, 6, 24), 0x12324A, 0, y, 0, head); b.rotation.x = Math.PI / 2; }
+    if (c.extra === 'cap') { const d = S.mesh(new T.SphereGeometry(.49, 18, 10, 0, 6.3, 0, 1.35), main, 0, .1, -.02, head, { flatShading: false }); d.rotation.x = -.15; const v = S.mesh(new T.CylinderGeometry(.34, .34, .05, 18), main, 0, .28, .38, head); v.scale.z = .8; } if (c.extra === 'phones') { const b = S.mesh(new T.TorusGeometry(.5, .04, 8, 22, Math.PI), 0x12324A, 0, .02, 0, head); [-.48, .48].forEach(x => { const e = S.mesh(new T.CylinderGeometry(.16, .16, .1, 16), main, x, 0, 0, head); e.rotation.z = Math.PI / 2; }); }
+  }
+  set(cfg || avCfg());
+  S.ticks.push((dt, s) => { if (!s || !B) return; if (st8 !== 'idle' && !t0) t0 = s; const e = t0 ? s - t0 : 0; let y = 0, rz = Math.sin(s * 1.5) * .04, l = .18 + Math.sin(s * 1.5) * .04, r = l, hx = 0, hz = 0;
+    if (st8 === 'jump') { y = Math.abs(Math.sin(e * 6)) * .5 * Math.max(0, 1 - e / 1.1); l = r = 2.5; if (e > 1.1) { st8 = 'idle'; t0 = 0; } } if (st8 === 'think') { hz = .18; r = .5; hx = .1; if (e > 1.6) { st8 = 'idle'; t0 = 0; } } if (st8 === 'wave') { r = 2.5 + Math.sin(e * 9) * .3; if (e > 1.6) { st8 = 'idle'; t0 = 0; } }
+    B.position.y = y; B.rotation.z = rz * .5; const k = Math.min(1, dt * 10); if (P.L) { P.L.rotation.z += (-l - P.L.rotation.z) * k; P.R.rotation.z += (r - P.R.rotation.z) * k; } P.head.rotation.z += (hz - P.head.rotation.z) * k; P.head.rotation.x = hx; const bl = s % 4.2 < .12 ? .1 : 1; P.eyes && P.eyes.forEach(q => { q.scale.y = bl; }); });
+  return { g, set, act(a) { st8 = a; t0 = 0; } };
+}
+/* a small live avatar in any box */
+async function buddy(host, act) { try { const S = await Stage(host, { cam: [0, 1.35, 4.4], look: [0, 1.12, 0], fov: 34 }); const a = Avatar(S); if (act) a.act(act); return a; } catch (e) { host.hidden = true; return { act() {} }; } }
+function avatarPage() {
+  const c = avCfg();
+  page(`<div class="bar" style="justify-content:flex-start"><button class="ic" data-go="me" aria-label="${t('Back', 'ආපසු', 'பின்')}">${ic('back')}</button><h1>${t('Your avatar', 'ඔබේ අවතාරය', 'உமது அவதாரம்')}</h1></div><div class="stage" id="avs" style="height:clamp(230px,38vh,360px);margin-top:10px;touch-action:none"></div><div class="bar" style="margin-top:10px"><button class="btn" id="rnd" style="flex:1">${t('Surprise me', 'අහඹු ලෙස', 'ஏதோ ஒன்று')}</button><button class="btn main" data-go="home" style="flex:1">${t('Done', 'හරි', 'சரி')}</button></div><div class="sheet" id="avo"></div>`, 'me'); app.className = '';
+  let A; Stage($('#avs'), { cam: [0, 1.5, 5.6], look: [0, 1.1, 0], fov: 34, spin: true }).then(S => { S.touched = true; S.mesh(new S.T.CylinderGeometry(1.05, 1.15, .14, 30), 0xFBE3B8, 0, -.07, 0); A = Avatar(S); A.act('wave'); }).catch(() => { const a = $('#avs'); if (a) a.hidden = true; });
+  const draw = () => { const person = c.kind === 'person'; $('#avo').innerHTML = Object.keys(AV).filter(k => person || !['skin', 'hair', 'hcol', 'top'].includes(k)).filter(k => !(k === 'hcol' && ['scarf', 'none'].includes(c.hair)) && !(k === 'move' && c.kind === 'owl')).map(k => `<div class="avr"><b>${tt(AVT[k])}</b><div>${AV[k].map((v, i) => Array.isArray(v) ? `<button class="chipb" data-k="${k}" data-v="${v[0]}" aria-pressed="${c[k] === v[0]}">${t(v[1], v[2], v[3])}</button>` : `<button class="sw" data-k="${k}" data-v="${v}" aria-label="${tt(AVT[k])} ${i + 1}" aria-pressed="${c[k] === v}" style="background-color:${v}"></button>`).join('')}</div></div>`).join('');
+    $$('[data-k]', $('#avo')).forEach(b => b.onclick = () => { const { k, v } = b.dataset; c[k] = v; st.av = { ...c }; save(); tone('tap'); draw(); A && (A.set(c), A.act('wave')); const n = $(`[data-k="${k}"][data-v="${v}"]`); n && n.focus({ preventScroll: true }); }); };
+  draw(); $('#rnd').onclick = () => { Object.keys(AV).forEach(k => { if (k === 'move') return; const v = AV[k][rint(0, AV[k].length - 1)]; c[k] = Array.isArray(v) ? v[0] : v; }); st.av = { ...c }; save(); draw(); A && (A.set(c), A.act('jump')); };
+}

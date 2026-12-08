@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.keystore
+*.jks
+.env*
+android/app/src/main/assets/public/
+ios/App/App/public/
