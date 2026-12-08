@@ -10,7 +10,7 @@ Needs Node 22+, Android Studio and JDK 21.
 2. `npm run android` (Android Studio opens)
 3. Press Run, or Build > Generate Signed App Bundle for the Play Store.
 
-No computer set up? Put this folder in a new GitHub repository. Each push to `main` builds a test APK: Actions > Build apps > Artifacts.
+No computer set up? Put this folder in a new GitHub repository. Each push to `main` builds a test APK: Releases > EduLab Quest test app.
 
 ## iOS
 Needs a Mac with Xcode 26 and, for the App Store, an Apple Developer account.
