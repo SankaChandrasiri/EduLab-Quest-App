@@ -90,3 +90,4 @@ html:lang(ta) .binb{font-size:14px}.stage.short{height:clamp(140px,22vh,260px)}.
 .find{width:100%;font:16px Gab,NS,NT,sans-serif;min-height:48px;border:0;border-radius:16px;padding:0 16px;margin-top:10px;background:var(--paper);color:var(--ink)}.gh{margin-top:20px}.qs{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.qs .go{font-size:14px;padding:0 12px;color:var(--ink);background:var(--dawn)}
 .langs{display:grid;gap:10px;margin:18px 0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.game b,.game small,.q{overflow-wrap:anywhere}
