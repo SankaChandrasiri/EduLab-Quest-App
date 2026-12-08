@@ -19,7 +19,7 @@ Needs a Mac with Xcode 26 and, for the App Store, an Apple Developer account.
 3. Choose your team under Signing, then press Run.
 
 ## Files
-- `www/core.js` marks, language, saved progress; `www/games.js` + `www/engines.js` + `www/quests-a.js` + `www/quests-b.js` the over 770 quests (689 for Maths, 81 for Science); `www/avatar.js` the 3D avatar; `www/three-scenes.js` 3D; `www/app.js` screens
+- `www/core.js` marks, language, saved progress; `www/games.js` + `www/engines.js` + `www/quests-a.js` + `www/quests-b.js` the over 2,200 quests (1,024 for Maths, 1,234 for Science); `www/avatar.js` the 3D avatar; `www/three-scenes.js` 3D; `www/app.js` screens
 - `www/data/` lessons and questions made from EduLab OL by `tools/extract.py` (serve that repository on port 8765 first)
 - After changing `www/`, run `npx cap sync`. Change the cache name in `www/sw.js` for each web release.
 
