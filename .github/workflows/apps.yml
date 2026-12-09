@@ -35,6 +35,7 @@ jobs:
           gh release view test-results >/dev/null 2>&1 || gh release create test-results --target "$GITHUB_SHA" --prerelease --title "Test results" --notes "Screenshots and logs from the newest automatic tests." || true
           gh release upload test-results test-results/* --clobber
       - uses: actions/upload-pages-artifact@v5
+        continue-on-error: true   # fails while the Actions storage quota is full; the web zip on Releases still works
         with: { path: www }
   pages:
     # GitHub Pages: needs Settings > Pages > Source "GitHub Actions" (and, for a private repository, a paid plan).
@@ -49,7 +50,7 @@ jobs:
         uses: actions/deploy-pages@v5
   android:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 80
     permissions: { contents: write }
     steps:
       - uses: actions/checkout@v7
@@ -79,11 +80,14 @@ jobs:
         uses: ReactiveCircus/android-emulator-runner@v2
         with:
           api-level: 34
-          target: google_apis
+          target: default
+          ram-size: 4096M
+          cores: 4
+          heap-size: 512M
           arch: x86_64
           profile: pixel_6
           disable-animations: true
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -memory 4096
           script: bash tools/ci/android-test.sh
       - name: Report
         if: always()

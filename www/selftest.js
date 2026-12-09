@@ -45,6 +45,7 @@ async function runSelfTest(mode) {
       if (!await until(() => P && P.gid === k && P.phase === 'playing', 9000)) { fails.push(`${lang} ${k}: did not start`); continue; }
       solve();
       if (!await until(() => P.phase === 'feedback', 3000)) { fails.push(`${lang} ${k}: no feedback`); continue; }
+      if (n % 25 === 0) out('AT', lang, k, 'pass', pass, 'of', n);
       const F = document.getElementById('fb'), m = P.log.length ? P.log[P.log.length - 1].marks : -1, steps = F.querySelectorAll('.ste li').length;
       if (m !== 2) fails.push(`${lang} ${k}: marks ${m}`); else if (steps < 2) fails.push(`${lang} ${k}: no step-by-step`); else if (/undefined|\bNaN\b|\[object/.test(F.textContent)) fails.push(`${lang} ${k}: bad text`); else if (wide()) fails.push(`${lang} ${k}: wider than the screen`); else pass++;
     }
