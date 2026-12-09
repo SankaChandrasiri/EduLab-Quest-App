@@ -5,3 +5,4 @@ node_modules/
 .env*
 android/app/src/main/assets/public/
 ios/App/App/public/
+android/keystore.properties

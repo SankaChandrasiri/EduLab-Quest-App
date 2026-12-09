@@ -5,7 +5,7 @@ GCE O/L Maths and Science learning games for Grades 10 and 11, in English, Sinha
 `npm run serve`, then open http://localhost:8000
 
 ## Android
-Needs Node 22+, Android Studio and JDK 21.
+Needs Node 24+, Android Studio 2026.1.4+ and JDK 21.
 1. `npm install`
 2. `npm run android` (Android Studio opens)
 3. Press Run, or Build > Generate Signed App Bundle for the Play Store.
@@ -18,7 +18,7 @@ No computer set up? Each push to `main` builds and tests the apps on GitHub (Act
 The web app is also published to GitHub Pages when Settings > Pages > Source is set to "GitHub Actions".
 
 ## iOS
-Needs a Mac with Xcode 26 and, for the App Store, an Apple Developer account.
+Needs a Mac with Xcode 27 and, for the App Store, an Apple Developer account.
 1. `npm install`
 2. `npm run ios`
 3. Choose your team under Signing, then press Run.
@@ -36,6 +36,18 @@ Needs a Mac with Xcode 26 and, for the App Store, an Apple Developer account.
 - Browser: `python3 tools/ci/web-test.py www test-results all`
 - Android emulator and iPhone simulator: `tools/ci/test-build.sh` makes a test build that starts the self-test on launch; `tools/ci/android-test.sh` and `tools/ci/ios-test.sh` read the results from the device log.
 
+## Deploying
+Step-by-step guide for the web app, Google Play and the App Store, all linked to one Firebase project: `docs/DEPLOY.md`. Google Play listing, graphics and form answers: `store/play/`. One settings file for every platform: `www/app-config.js`.
+
+## Version 1.5 (9 Dec 2026)
+- New app icon: an atom with π at its centre, for science and maths.
+- Colourful Progress page: a ring for each area, lessons by level, a 12-week practice calendar, and section shortcuts. Area colours come from a palette checked for colour blindness, in light and dark themes.
+- Smooth slide-and-fade between screens (View Transitions; off when the phone asks for reduced motion).
+- Central data: one settings file (`www/app-config.js`); lessons can be updated from the web app without a store release (`tools/data-version.py`); one Firebase project for hosting, accounts and progress (`firebase.json`).
+- Delete my account, in the app (required by Google Play and the App Store).
+- Updated to Capacitor 9.1 (Node 24, Xcode 27, iOS 16+, Android 8.0+ with SDK 37, Gradle 9.8, Android Gradle Plugin 9.4); release builds are minified and tested on the emulator.
+- Google Play files: signed release bundle, store graphics and listing in English, Sinhala and Tamil, privacy policy (`www/privacy.html`).
+
 ## Version 1.4 (9 Dec 2026)
 - Colour themes: Ocean, Sunset, Violet, Rose and Night (dark), chosen on the You page. No green theme.
 - New sailboat app icon on royal blue.
@@ -45,5 +57,5 @@ Needs a Mac with Xcode 26 and, for the App Store, an Apple Developer account.
 ## Version 1.3 (9 Dec 2026)
 - Every answer is explained step by step (Given, Rule, Put the numbers in, Work it out, Answer; for science: Key fact, From the lesson, Why).
 - New Progress page: marks week by week for Maths and Science, marks by area and topic, a square for every lesson, and suggestions worked out on the phone (no online AI).
-- Sign in with Google (Gmail) or email and password, with progress kept in step across devices. Off until `www/auth-config.js` is filled in: see `docs/sign-in-setup.md`.
+- Sign in with Google (Gmail) or email and password, with progress kept in step across devices. Off until `www/app-config.js` is filled in: see `docs/sign-in-setup.md`.
 - Design review results in `design-baseline.json`.

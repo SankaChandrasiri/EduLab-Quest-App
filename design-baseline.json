@@ -1,24 +1,129 @@
 {
-  "tool": "mobile-design-review", "version": 1, "date": "2026-12-09",
-  "note": "Rubric from draftbit/mobile-taste-skill 0.2 (written for React Native); applied to this Capacitor web app. Static pass plus a live pass in Chrome at 360 x 740, English and Tamil, Tamil also at 1.3x text.",
-  "designScore": "A-", "slopScore": "A",
-  "categories": { "navigation": "A-", "anatomy": "A-", "typography": "A-", "color": "A", "surfaces": "A-", "states": "A", "interaction": "A-", "forms": "A", "performance": "A", "copy": "A-" },
-  "findings": [
-    { "id": "FINDING-001", "impact": "high", "category": "anatomy", "summary": "At 1.3x text, Tamil subject switch on Home and the Check button were clipped", "status": "fixed" },
-    { "id": "FINDING-002", "impact": "medium", "category": "interaction", "summary": "On a lesson list, the '15 games' and game-name buttons look like tags; tappability is unclear", "status": "open" },
-    { "id": "FINDING-003", "impact": "medium", "category": "typography", "summary": "13 font sizes (11-44 px) with no named type scale", "status": "open" },
-    { "id": "FINDING-004", "impact": "medium", "category": "surfaces", "summary": "12 corner radii (3-24 px) with no shape scale", "status": "open" },
-    { "id": "FINDING-005", "impact": "medium", "category": "copy", "summary": "Quests header 'Won with 70% or more: 0/2261' shows an out-of-reach total", "status": "open" },
-    { "id": "FINDING-006", "impact": "medium", "category": "navigation", "summary": "Home (entry screen) never names the app: Trunk Test Q1 partial", "status": "open" },
-    { "id": "FINDING-007", "impact": "polish", "category": "color", "summary": "6 colours written inline in app.js and progress.js instead of CSS tokens", "status": "open" },
-    { "id": "FINDING-008", "impact": "medium", "category": "states", "summary": "Progress with no marks showed a dash, zeros and 103 empty squares", "status": "fixed" },
-    { "id": "FINDING-009", "impact": "medium", "category": "anatomy", "summary": "Progress page is long (about 5 screens); topic areas are collapsed but suggestions and chart push them down", "status": "open" },
-    { "id": "FINDING-010", "impact": "polish", "category": "interaction", "summary": "Lesson squares are 30 px visually (hit area extended to 44 px)", "status": "open" }
-  ],
-  "dismissed": [
-    "Emoji grep hits: ✓ ✗ ★ ½ are status glyphs shown with text, not emoji icons",
-    "No dark mode: the design declares one palette by day and night (app.css header)",
-    "Small-target hits on Home: 40 x 44 segment buttons meet the 44 pt height; icons sit inside 44 px buttons"
-  ],
-  "unverified": ["real phone: scroll performance, 3D frame rate, keyboard over the sign-in form, Android back gesture, iOS Dynamic Type, TalkBack and VoiceOver"]
+ "tool": "mobile-design-review",
+ "version": 2,
+ "date": "2026-12-09",
+ "note": "Rubric from draftbit/mobile-taste-skill 0.2 (written for React Native); applied to this Capacitor web app. Static pass plus a live pass in Chrome at 360 x 740, English and Tamil, Tamil also at 1.3x text. Regression run 2 (v1.5): new icon, colourful Progress charts, screen transitions; live pass in Chrome at 360 x 740 (en, si, ta; Ocean, Rose and Night themes) and 820 x 1180.",
+ "designScore": "A",
+ "slopScore": "A",
+ "categories": {
+  "navigation": "A",
+  "anatomy": "A-",
+  "typography": "A-",
+  "color": "A",
+  "surfaces": "A-",
+  "states": "A",
+  "interaction": "A",
+  "forms": "A",
+  "performance": "A",
+  "copy": "A"
+ },
+ "findings": [
+  {
+   "id": "FINDING-001",
+   "impact": "high",
+   "category": "anatomy",
+   "summary": "At 1.3x text, Tamil subject switch on Home and the Check button were clipped",
+   "status": "fixed"
+  },
+  {
+   "id": "FINDING-002",
+   "impact": "medium",
+   "category": "interaction",
+   "summary": "On a lesson list, the '15 games' and game-name buttons look like tags; tappability is unclear",
+   "status": "open"
+  },
+  {
+   "id": "FINDING-003",
+   "impact": "medium",
+   "category": "typography",
+   "summary": "13 font sizes (11-44 px) with no named type scale",
+   "status": "open"
+  },
+  {
+   "id": "FINDING-004",
+   "impact": "medium",
+   "category": "surfaces",
+   "summary": "12 corner radii (3-24 px) with no shape scale",
+   "status": "open"
+  },
+  {
+   "id": "FINDING-005",
+   "impact": "medium",
+   "category": "copy",
+   "summary": "Quests header 'Won with 70% or more: 0/2261' shows an out-of-reach total",
+   "status": "fixed"
+  },
+  {
+   "id": "FINDING-006",
+   "impact": "medium",
+   "category": "navigation",
+   "summary": "Home (entry screen) never names the app: Trunk Test Q1 partial",
+   "status": "fixed"
+  },
+  {
+   "id": "FINDING-007",
+   "impact": "polish",
+   "category": "color",
+   "summary": "6 colours written inline in app.js and progress.js instead of CSS tokens",
+   "status": "open"
+  },
+  {
+   "id": "FINDING-008",
+   "impact": "medium",
+   "category": "states",
+   "summary": "Progress with no marks showed a dash, zeros and 103 empty squares",
+   "status": "fixed"
+  },
+  {
+   "id": "FINDING-009",
+   "impact": "medium",
+   "category": "anatomy",
+   "summary": "Progress page is long (about 5 screens); topic areas are collapsed but suggestions and chart push them down (now: section shortcuts Areas / Weeks / Levels / Days / Topics at the top)",
+   "status": "fixed"
+  },
+  {
+   "id": "FINDING-010",
+   "impact": "polish",
+   "category": "interaction",
+   "summary": "Lesson squares are 30 px visually (hit area extended to 44 px)",
+   "status": "open"
+  },
+  {
+   "id": "FINDING-011",
+   "impact": "medium",
+   "category": "color",
+   "summary": "Progress charts used one blue and one orange for everything; areas could not be told apart",
+   "status": "fixed (validated area palette, light and night steps, direct labels on every ring and bar)"
+  },
+  {
+   "id": "FINDING-012",
+   "impact": "high",
+   "category": "anatomy",
+   "summary": "Tamil area names overflowed ring labels and level-bar names at 360 px",
+   "status": "fixed (wrapping labels; bar name above the bar)"
+  },
+  {
+   "id": "FINDING-013",
+   "impact": "polish",
+   "category": "interaction",
+   "summary": "Small segments of a level bar are narrow tap targets (6 px minimum width)",
+   "status": "open (the same counts are in the row label and the topic list)"
+  },
+  {
+   "id": "FINDING-014",
+   "impact": "polish",
+   "category": "interaction",
+   "summary": "Screen changes cut instantly",
+   "status": "fixed (180/280 ms slide-and-fade View Transition, back direction mirrored, off with reduced motion)"
+  }
+ ],
+ "dismissed": [
+  "Emoji grep hits: ✓ ✗ ★ ½ are status glyphs shown with text, not emoji icons",
+  "No dark mode: the design declares one palette by day and night (app.css header)",
+  "Small-target hits on Home: 40 x 44 segment buttons meet the 44 pt height; icons sit inside 44 px buttons",
+  "Gradient on the new icon and store graphics: one soft brand gradient, not decoration on UI surfaces"
+ ],
+ "unverified": [
+  "real phone: scroll performance, 3D frame rate, keyboard over the sign-in form, Android back gesture, iOS Dynamic Type, TalkBack and VoiceOver"
+ ]
 }

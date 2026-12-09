@@ -25,7 +25,7 @@ function suggest() { const w = weak({})[0], n = nextNew({ sj: st.sj }) || nextNe
 function home() {
   const ql = questList(st.sj, st.grade), dq = ql[Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5) % ql.length];
   const [s, lab] = suggest(), due = st.miss.filter(q => SEC[q.split('.')[0]] && SEC[q.split('.')[0]].u.g === st.grade).length;
-  page(`<div class="bar">${segs([['m', tt(SUBJ.m)], ['s', tt(SUBJ.s)]], st.sj, 'sj')}${segs([[10, '10'], [11, '11']], st.grade, 'gr')}</div><div class="lagoon" id="lg"></div>
+  page(`<p class="brand"><img src="icons/icon.svg" alt="" width="28" height="28">EduLab Quest</p><div class="bar">${segs([['m', tt(SUBJ.m)], ['s', tt(SUBJ.s)]], st.sj, 'sj')}${segs([[10, '10'], [11, '11']], st.grade, 'gr')}</div><div class="lagoon" id="lg"></div>
    <div class="sheet next" style="position:relative;margin-top:-6px"><p>${lab}</p><h2>${s.t}</h2><button class="btn main" data-go="play-${s.id}">${t('Sail now', 'යාත්‍රා කරමු', 'பயணிக்க')}</button>${due ? `<button class="btn" data-go="miss">${t(`Fix my mistakes (${due})`, `මගේ වැරදි නිවැරදි කරමු (${due})`, `என் தவறுகளைத் திருத்த (${due})`)}</button>` : ''}<button class="btn" data-go="game-${dq}">${t('Quest of the day', 'අද දවසේ අභියෝගය', 'இன்றைய சவால்')}: ${tt(GAMES[dq].n)}</button></div>`, 'home');
   $$('[data-sj]').forEach(b => b.onclick = () => { st.sj = b.dataset.sj; save(); home(); }); $$('[data-gr]').forEach(b => b.onclick = () => { st.grade = +b.dataset.gr; save(); home(); });
   lagoon($('#lg'), st.sj, k => { const x = total(secs({ ar: k })); return { pct: x.pct * Math.min(1, x.n / Math.max(1, x.of) * 4), label: x.x ? `${marks(x)} ${MK()}` : `${x.of} ${t('lessons', 'පාඩම්', 'பாடங்கள்')}` }; }, k => go('isle-' + k));
@@ -42,7 +42,7 @@ const skGames = id => SKG[id] || [];
 let gf = { g: 0, s: '' };
 function games() {
   const all = Object.keys(GAMES), done = all.filter(k => (st.qb || {})[k] >= 70).length, anyS = all.filter(k => !qArea(k));
-  page(`<h1>${t('Quests', 'අභියෝග', 'சவால்கள்')}</h1><p class="sub">${t('Won with 70% or more', '70% හෝ වැඩි ලකුණින් ජයගත්', '70%+ உடன் வென்றவை')}: ${done}/${all.length}</p><div class="bar" style="margin-top:8px;flex-wrap:wrap">${segs([['m', tt(SUBJ.m)], ['s', tt(SUBJ.s)]], st.sj, 'sj')}${segs([[0, t('All', 'සියල්ල', 'எல்லாம்')], [10, '10'], [11, '11']], gf.g, 'gr')}</div><input id="qs" class="find" type="search" placeholder="${t('Search quests', 'සොයන්න', 'தேடுக')}" aria-label="${t('Search quests', 'සොයන්න', 'தேடுக')}" value="${esc(gf.s)}"><div id="ql"></div>`, 'games');
+  page(`<h1>${t('Quests', 'අභියෝග', 'சவால்கள்')}</h1><p class="sub">${done ? t(`You have won ${done} quests with 70% or more.`, `ඔබ 70% හෝ වැඩි ලකුණින් අභියෝග ${done}ක් ජයගෙන ඇත.`, `நீர் 70% அல்லது அதற்கு மேல் பெற்று ${done} சவால்களை வென்றுள்ளீர்.`) : t('Win a quest with 70% or more to see it here.', '70% හෝ වැඩි ලකුණින් අභියෝගයක් ජය ගන්න.', '70% அல்லது அதற்கு மேல் பெற்று ஒரு சவாலை வெல்க.')}</p><div class="bar" style="margin-top:8px;flex-wrap:wrap">${segs([['m', tt(SUBJ.m)], ['s', tt(SUBJ.s)]], st.sj, 'sj')}${segs([[0, t('All', 'සියල්ල', 'எல்லாம்')], [10, '10'], [11, '11']], gf.g, 'gr')}</div><input id="qs" class="find" type="search" placeholder="${t('Search quests', 'සොයන්න', 'தேடுக')}" aria-label="${t('Search quests', 'සොයන්න', 'தேடுக')}" value="${esc(gf.s)}"><div id="ql"></div>`, 'games');
   const card = k => { const g = GAMES[k], a = qArea(k), b = (st.qb || {})[k]; return `<button class="game" data-go="${k === 'sail' ? 'mix-all' : 'game-' + k}" style="--c:${a ? AREA[a].c + '66' : '#C9D8FB'}"><span>${g.ic}</span><b>${tt(g.n)}</b><small>${qSec(k) && g.eng ? qSec(k).t : tt(g.d)}${g.three ? ' (3D)' : ''}${b !== undefined ? `<br><span class="mk">${t('Best', 'හොඳම', 'சிறந்தது')} ${b}%</span>` : ''}</small></button>`; };
   const skCard = x => { const g = skGames(x.id), w = g.filter(k => (st.qb || {})[k] >= 70).length; return `<button class="game" data-go="skill-${x.id}" style="--c:${AREA[SEC[x.sec].u.ar].c}66"><span>${svgIcon(x.bank ? EIC.pins : EIC.tiles)}</span><b>${SEC[x.sec].t}</b><small>${x.bank ? '' : tt(x.task) + '<br>'}<span class="mk">${w}/${g.length} ${t('games won', 'ජයගත්', 'வென்றவை')}</span></small></button>`; };
   const draw = () => { const f = gf.s.trim().toLowerCase(), hit = k => !f || [tt(GAMES[k].n), GAMES[k].n[0], tt(GAMES[k].d), qSec(k) ? qSec(k).t : ''].join(' ').toLowerCase().includes(f), L = questList(st.sj, gf.g).filter(k => !GAMES[k].skill && hit(k)), SK = Object.values(SKILL).filter(x => SEC[x.sec] && SEC[x.sec].u.sj === st.sj && (!gf.g || SEC[x.sec].u.g === gf.g) && (!f || (SEC[x.sec].t + ' ' + tt(x.task) + ' ' + x.task[0] + ' ' + (skGames(x.id).some(k => tt(MECH[GAMES[k].mech][0]).toLowerCase().includes(f)) ? f : '')).toLowerCase().includes(f))), A = anyS.concat('sail').filter((k, i, z) => z.indexOf(k) === i && hit(k));
@@ -117,7 +117,16 @@ function route() {
   if (k === 'skill' && SKILL[v]) return skillPage(v);
   ({ games, scores, me }[k] || home)();
 }
-addEventListener('hashchange', route);
-(async () => { document.documentElement.lang = st.lang || 'en'; try { await loadData(); route(); } catch (e) { console.error(e); app.innerHTML = `<p class="load" style="font-size:18px">${t('The lessons did not load. Close the app and open it again.', 'පාඩම් පූරණය නොවීය. යෙදුම වසා නැවත විවෘත කරන්න.', 'பாடங்கள் ஏற்றப்படவில்லை. செயலியை மூடி மீண்டும் திறக்க.')}</p>`; } })();
+/* smooth screen changes: slide forward for deeper screens or tabs to the right, back otherwise; plain change when unsupported or reduced motion */
+const DEPTH = h => { const k = h.replace('#', '').split('-')[0]; return { '': 0, home: 0, games: 1, scores: 2, me: 3, isle: 4, skill: 4, avatar: 4, play: 5, mix: 5, miss: 5, game: 5, match: 5 }[k] ?? 0; };
+let lastHash = location.hash, vtOn = false;
+addEventListener('hashchange', () => {
+  const back = DEPTH(location.hash) < DEPTH(lastHash); lastHash = location.hash;
+  if (!document.startViewTransition || calm() || vtOn || !UNITS.length) return route();
+  const R = document.documentElement; R.classList.toggle('back', back); R.classList.add('vt'); vtOn = true;
+  const v = document.startViewTransition(() => route()), done = () => { vtOn = false; R.classList.remove('vt', 'back'); };
+  [v.ready, v.updateCallbackDone].forEach(p => p.catch(() => {})); v.finished.then(done, done);
+});
+(async () => { document.documentElement.lang = st.lang || 'en'; try { await loadData(); route(); setTimeout(updateContent, 4000); } catch (e) { console.error(e); app.innerHTML = `<p class="load" style="font-size:18px">${t('The lessons did not load. Close the app and open it again.', 'පාඩම් පූරණය නොවීය. යෙදුම වසා නැවත විවෘත කරන්න.', 'பாடங்கள் ஏற்றப்படவில்லை. செயலியை மூடி மீண்டும் திறக்க.')}</p>`; } })();
 if (window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform() && Capacitor.Plugins && Capacitor.Plugins.App) Capacitor.Plugins.App.addListener('backButton', () => { const h = location.hash; if (!h || h === '#home') Capacitor.Plugins.App.exitApp(); else go($('#quit') ? (P && GAMES[P.gid].secs ? 'games' : 'home') : 'home'); });
 else if ('serviceWorker' in navigator && /^https?:/.test(location.protocol) && window.top === window) navigator.serviceWorker.register('sw.js').catch(() => {});

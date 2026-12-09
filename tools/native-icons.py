@@ -3,11 +3,12 @@ import os,glob,re
 from PIL import Image
 from playwright.sync_api import sync_playwright
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-svg=open('www/icons/icon.svg').read(); art=re.search(r'(<path d="M500.*?)<path d="M0 800',svg,re.S).group(1)
+svg=open('www/icons/icon.svg').read(); art=re.search(r'<defs>.*?</defs>',svg,re.S).group(0)+re.search(r'<g id="art">.*</g>',svg,re.S).group(0)  # the picture without its background
 W='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">'
 # art sits in the 66/108 safe zone
 fg=W+'<g transform="translate(512 512) scale(.8) translate(-512 -513)">'+art+'</g></svg>'
-mono=re.sub(r'fill="[^"]+"','fill="#fff"',fg).replace('M524 250v390c70-50 150-65 235-50 0-150-90-290-235-340z','M544 250v390c70-50 130-65 215-50 0-150-80-290-215-340z')
+# monochrome (themed Android icons): all white, the nucleus drawn as a ring around the pi
+mono=re.sub(r'(fill|stroke)="(?!none)[^"]+"',r'\1="#fff"',fg.replace('r="138" fill="url(#n)"','r="132" fill="none" stroke="#fff" stroke-width="26"'))
 def shot(b,s,n,f):
     g=b.new_page(viewport={'width':n,'height':n}); g.set_content(f'<style>body{{margin:0;background:transparent}}svg{{display:block;width:{n}px;height:{n}px}}</style>'+s); g.screenshot(path=f,omit_background=True); g.close()
 with sync_playwright() as p:

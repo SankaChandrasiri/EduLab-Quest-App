@@ -2,7 +2,7 @@
 /* Sign in with Google (Gmail) or with an email and password, and keep progress backed up and in step across devices.
    Firebase Authentication and Cloud Firestore through their REST APIs (no SDK to download).
    Android and iOS use the native Google sheet (Capacitor plugin @capgo/capacitor-social-login); the website uses Google Identity Services.
-   Everything stays hidden until auth-config.js has the IDs, and the game always works without an account. */
+   Everything stays hidden until app-config.js has the IDs, and the game always works without an account. */
 const QA = () => window.QUEST_AUTH || {};
 const isNative = () => !!(window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform());
 const plat = () => window.Capacitor && Capacitor.getPlatform ? Capacitor.getPlatform() : 'web';
@@ -78,8 +78,21 @@ function accountPanel(host, after) {
   const a = acct();
   if (a) {
     host.innerHTML = `<h2>${t('Your account', 'ඔබේ ගිණුම', 'உமது கணக்கு')}</h2><p style="margin-top:6px"><b>${a.email || a.name || ''}</b><small class="sub">${a.p === 'google' ? t('Signed in with Google', 'Google සමඟ පිවිසී ඇත', 'Google உடன் உள்நுழைந்துள்ளீர்') : t('Signed in with email', 'ඊමේල් සමඟ පිවිසී ඇත', 'மின்னஞ்சலுடன் உள்நுழைந்துள்ளீர்')}. ${a.at ? t('Last saved', 'අවසන් සුරැකීම', 'கடைசியாகச் சேமித்தது') + ' ' + new Date(a.at).toLocaleString(st.lang === 'en' ? 'en-GB' : st.lang) : ''}</small></p>
-    <div class="grid2" style="margin-top:10px"><button class="btn" id="asy">${t('Sync now', 'දැන් සමමුහුර්ත කරන්න', 'இப்போது ஒத்திசை')}</button><button class="btn" id="aout">${t('Sign out', 'ඉවත් වන්න', 'வெளியேறு')}</button></div><p class="sub" id="amsg" aria-live="polite" style="margin-top:8px"></p>`;
+    <div class="grid2" style="margin-top:10px"><button class="btn" id="asy">${t('Sync now', 'දැන් සමමුහුර්ත කරන්න', 'இப்போது ஒத்திசை')}</button><button class="btn" id="aout">${t('Sign out', 'ඉවත් වන්න', 'வெளியேறு')}</button></div><p class="sub" id="amsg" aria-live="polite" style="margin-top:8px"></p><button class="btn danger" id="adel" style="width:100%;margin-top:8px">${t('Delete my account', 'මගේ ගිණුම මකන්න', 'என் கணக்கை நீக்கு')}</button>`;
     $('#asy', host).onclick = async () => { $('#amsg', host).textContent = '…'; await syncNow('button'); $('#amsg', host).textContent = t('Saved to your account.', 'ඔබේ ගිණුමට සුරැකිණි.', 'உமது கணக்கில் சேமிக்கப்பட்டது.'); };
+    /* delete the account and its saved progress (Google Play and the App Store require this in the app); two taps, no pop-up */
+    $('#adel', host).onclick = async e => {
+      const b = e.currentTarget;
+      if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = t('Tap again to delete for ever', 'සදහටම මකා දැමීමට නැවත ඔබන්න', 'நிரந்தரமாக நீக்க மீண்டும் தொடுக'); $('#amsg', host).textContent = t('This deletes your account and the progress saved in it. Progress on this phone stays.', 'මෙය ඔබේ ගිණුම සහ එහි සුරැකි ප්‍රගතිය මකා දමයි. මෙම දුරකථනයේ ප්‍රගතිය ඉතිරි වේ.', 'இது உமது கணக்கையும் அதில் சேமித்த முன்னேற்றத்தையும் நீக்கும். இத்தொலைபேசியில் உள்ள முன்னேற்றம் இருக்கும்.'); return; }
+      $('#amsg', host).textContent = '…';
+      try {
+        const s = await token(); if (!s) throw new Error('TOKEN');
+        const r = await fetch(docUrl(s.uid), { method: 'DELETE', headers: { Authorization: 'Bearer ' + s.id } }); if (!r.ok && r.status !== 404) throw new Error('DELETE');
+        await idt('delete', { idToken: s.id });
+        setAcct(null); if (SLp()) SLp().logout({ provider: 'google' }).catch(() => {}); accountPanel(host, after);
+        $('#amsg', host) && ($('#amsg', host).textContent = t('Your account was deleted.', 'ඔබේ ගිණුම මකා දමන ලදී.', 'உமது கணக்கு நீக்கப்பட்டது.'));
+      } catch (x) { $('#amsg', host).textContent = /CREDENTIAL_TOO_OLD|TOKEN/.test(x.message) ? t('For safety, sign out, sign in again, then delete.', 'ආරක්ෂාව සඳහා ඉවත් වී, නැවත පිවිස, පසුව මකන්න.', 'பாதுகாப்புக்காக வெளியேறி, மீண்டும் உள்நுழைந்து, பின்னர் நீக்குக.') : ERR(x.message); }
+    };
     $('#aout', host).onclick = () => { setAcct(null); if (SLp()) SLp().logout({ provider: 'google' }).catch(() => {}); accountPanel(host, after); };
     return;
   }

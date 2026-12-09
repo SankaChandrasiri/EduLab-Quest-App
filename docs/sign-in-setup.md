@@ -1,6 +1,6 @@
 # Sign-in and sync: setting it up
 
-EduLab Quest works without accounts. Sign-in stays hidden until you fill in `www/auth-config.js`.
+EduLab Quest works without accounts. Sign-in stays hidden until you fill in `www/app-config.js`.
 The values there are public IDs, not passwords, so they can go in the repository.
 
 When it is on, students can:
@@ -15,7 +15,7 @@ Only the progress is saved: marks per lesson, the practice log, best scores, mis
 1. Open <https://console.firebase.google.com> and choose **Create a project**, for example *EduLab Quest*. Google Analytics is not needed. The free Spark plan is enough.
 2. **Build → Authentication → Get started → Sign-in method → Email/Password**: turn it on and **Save**.
 3. **Build → Firestore Database → Create database**: production mode, location `asia-south1` (Mumbai). Open **Rules**, paste the contents of `firestore.rules` from this repository and **Publish**.
-4. **Project settings (gear) → General**: copy the **Web API key** and the **Project ID** into `www/auth-config.js`:
+4. **Project settings (gear) → General**: copy the **Web API key** and the **Project ID** into `www/app-config.js`:
    ```js
    firebase: { apiKey: 'AIza…', projectId: 'edulab-quest' },
    ```

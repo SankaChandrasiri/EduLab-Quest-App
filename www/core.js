@@ -25,12 +25,35 @@ const AREA = {
   phy: { sj: 's', t: ['Physics', 'භෞතික විද්‍යාව', 'பௌதிகவியல்'], c: '#4FA3D1' }, chem: { sj: 's', t: ['Chemistry', 'රසායන විද්‍යාව', 'இரசாயனவியல்'], c: '#8C86C9' } };
 const SUBJ = { m: ['Maths', 'ගණිතය', 'கணிதம்'], s: ['Science', 'විද්‍යාව', 'விஞ்ஞானம்'] };
 let UNITS = [], SEC = {}, figs = {};
+/* ---- lessons: one central source. The app ships with data/; when app-config.js names a content.url,
+   newer lessons published there are downloaded in the background and used from the next start. ---- */
+const CONTENT = () => { const u = ((window.QUEST_CONFIG || {}).content || {}).url || ''; return u ? u.replace(/\/?$/, '/') : ''; };
+const CK = 'quest-content', CV = 'edulab-quest-content';
+let bundledV = null;
+const bundled = () => bundledV || (bundledV = fetch('data/version.json').then(r => r.ok ? r.json() : { v: 0 }).catch(() => ({ v: 0 })));
+async function getData(name) {
+  const rem = CONTENT();
+  if (rem && 'caches' in window) try {
+    const have = +localStorage.getItem(CV) || 0;
+    if (have > (await bundled()).v) { const hit = await (await caches.open(CK)).match(rem + 'data/' + name); if (hit) return await hit.json(); }
+  } catch (e) { /* fall back to the lessons inside the app */ }
+  const r = await fetch('data/' + name); if (!r.ok) throw new Error('data ' + r.status); return r.json();
+}
+async function updateContent() {
+  const rem = CONTENT(); if (!rem || !('caches' in window) || !navigator.onLine) return;
+  try {
+    const V = await (await fetch(rem + 'data/version.json', { cache: 'no-store' })).json(), have = Math.max(+localStorage.getItem(CV) || 0, (await bundled()).v);
+    if (!(V.v > have)) return;
+    const c = await caches.open(CK);
+    for (const f of V.files) { const r = await fetch(rem + 'data/' + f, { cache: 'no-store' }); if (!r.ok) throw new Error(f + ' ' + r.status); await c.put(rem + 'data/' + f, r); }
+    localStorage.setItem(CV, V.v); console.log('content updated to', V.v);
+  } catch (e) { console.warn('content update skipped:', e.message); }
+}
 async function loadData() {
-  const r = await fetch(`data/${st.lang || 'en'}.json`); if (!r.ok) throw new Error('data ' + r.status);
-  UNITS = await r.json(); SEC = {};
+  UNITS = await getData(`${st.lang || 'en'}.json`); SEC = {};
   UNITS.forEach(u => u.s.forEach(s => { s.u = u; s.q.forEach((q, i) => { q.id = s.id + '.' + i; q.s = s; }); SEC[s.id] = s; }));
 }
-const loadFigs = g => figs[g] || (figs[g] = fetch(`data/fig${g}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({})));
+const loadFigs = g => figs[g] || (figs[g] = getData(`fig${g}.json`).catch(() => ({})));
 const units = f => UNITS.filter(u => u.g === st.grade && (!f.sj || u.sj === f.sj) && (!f.ar || u.ar === f.ar));
 const secs = f => units(f).flatMap(u => u.s);
 

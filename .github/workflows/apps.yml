@@ -19,6 +19,8 @@ jobs:
       - uses: actions/setup-python@v7
         with: { python-version: '3.13' }
       - run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: Check the lesson version file is up to date
+        run: python3 tools/data-version.py && git diff --exit-code www/data/version.json
       - name: Play every quest in en, si and ta
         run: python tools/ci/web-test.py www test-results all
       - name: Report
@@ -67,11 +69,28 @@ jobs:
           cp android/app/build/outputs/apk/debug/app-debug.apk EduLab-Quest-test.apk
           gh release view test-apk >/dev/null 2>&1 || gh release create test-apk --target "$GITHUB_SHA" --prerelease --title "EduLab Quest test app (Android)" --notes "Newest test build from main. For testing only, not for the Play Store." || true
           gh release upload test-apk EduLab-Quest-test.apk --clobber
-      - name: Build a second APK that tests itself on launch
+      # Google Play bundle. Signed when the repository has the ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD,
+      # ANDROID_KEY_ALIAS and ANDROID_KEY_PASSWORD secrets; otherwise unsigned (sign it on your computer, see docs/DEPLOY.md).
+      - name: Build the Google Play bundle (.aab)
+        env:
+          KS64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ -n "$KS64" ]; then echo "$KS64" | base64 -d > "$RUNNER_TEMP/upload.jks"; export ANDROID_KEYSTORE_FILE="$RUNNER_TEMP/upload.jks"; kind=signed; else kind=unsigned; fi
+          (cd android && ./gradlew bundleRelease --no-daemon)
+          cp android/app/build/outputs/bundle/release/app-release.aab "EduLab-Quest-release-$kind.aab"
+          rm -f "$RUNNER_TEMP/upload.jks"
+          if [ "$GITHUB_REF" = refs/heads/main ]; then
+            gh release view play-upload >/dev/null 2>&1 || gh release create play-upload --target "$GITHUB_SHA" --prerelease --title "Google Play upload" --notes "Release bundle for Google Play. If it is named unsigned, sign it with your upload key first (docs/DEPLOY.md)." || true
+            gh release upload play-upload EduLab-Quest-release-*.aab --clobber
+          fi
+      - name: Build a release APK (minified, as on Google Play) that tests itself on launch
         run: |
           bash tools/ci/test-build.sh android/app/src/main/assets/public sample
-          (cd android && ./gradlew assembleDebug --no-daemon)
-          cp android/app/build/outputs/apk/debug/app-debug.apk EduLab-Quest-selftest.apk
+          (cd android && ./gradlew assembleRelease -PdebugSignRelease --no-daemon)
+          cp android/app/build/outputs/apk/release/app-release.apk EduLab-Quest-selftest.apk
       - name: Turn on KVM for the emulator
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
