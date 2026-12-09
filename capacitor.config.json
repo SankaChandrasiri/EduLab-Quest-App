@@ -1,1 +1,1 @@
-{"appId":"lk.olapp.quest","appName":"EduLab Quest","webDir":"www","backgroundColor":"#BDE4EC","ios":{"contentInset":"never"}}
+{"appId": "lk.olapp.quest", "appName": "EduLab Quest", "webDir": "www", "backgroundColor": "#BDE4EC", "ios": {"contentInset": "never"}, "plugins": {"SocialLogin": {"providers": {"google": true, "facebook": false, "apple": false, "twitter": false}}}}

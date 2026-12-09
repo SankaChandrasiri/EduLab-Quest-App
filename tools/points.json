@@ -1,0 +1,2126 @@
+{
+"en": {
+"s10-1-1": [
+"Carbohydrates are made of carbon, hydrogen and oxygen. They are the main source of energy for living things.",
+"<b>Monosaccharides</b> are single sugar units: glucose, fructose, galactose.",
+"Two units join to make a <b>disaccharide</b> (sucrose, maltose, lactose). Many units join to make a <b>polysaccharide</b> (starch, glycogen, cellulose).",
+"Plants store starch; animals store glycogen in the liver and muscles. Cellulose builds plant cell walls."
+],
+"s10-1-2": [
+"Proteins contain C, H, O and N, and sometimes S. Their building units are <b>amino acids</b>.",
+"About 20 kinds of amino acids join in different orders to make thousands of different proteins.",
+"Proteins build and repair the body, make enzymes and hormones (such as insulin), antibodies, and haemoglobin.",
+"<b>Enzymes</b> are proteins that speed up chemical reactions in cells, for example amylase breaks starch into maltose."
+],
+"s10-1-3": [
+"Lipids (fats and oils) contain C, H and O, with much less oxygen than carbohydrates.",
+"A simple lipid is one <b>glycerol</b> joined to three <b>fatty acids</b>.",
+"Lipids give twice as much energy as carbohydrates per gram, insulate the body, protect organs and make cell membranes.",
+"Fats are solid at room temperature; oils are liquid. A fat leaves a translucent mark on paper."
+],
+"s10-1-4": [
+"Nucleic acids (DNA and RNA) contain C, H, O, N and P. Their units are <b>nucleotides</b>.",
+"A nucleotide = a phosphate group + a five-carbon sugar + a nitrogen base.",
+"DNA is a double helix. Its bases pair A with T and C with G. It carries the genetic information.",
+"RNA is usually single-stranded and helps make proteins."
+],
+"s10-1-5": [
+"About 70% of the body is water. It is the medium in which cell reactions happen.",
+"A water molecule is <b>polar</b>: oxygen is slightly negative (δ−) and hydrogens slightly positive (δ+). Molecules attract by hydrogen bonds.",
+"Because of this, water dissolves many substances, has a high specific heat capacity (keeps body temperature steady) and is cohesive (helps water rise in plants)."
+],
+"s10-1-6": [
+"Minerals are elements the body needs in small amounts. They come from food and water.",
+"Calcium: bones and teeth. Iron: haemoglobin (lack causes anaemia). Iodine: thyroxine (lack causes goitre).",
+"Sodium and potassium: nerve impulses and water balance. Plants need N, P, K, Mg (for chlorophyll)."
+],
+"s10-1-7": [
+"Vitamins are organic substances needed in very small amounts for health.",
+"<b>Fat-soluble</b>: A, D, E, K. <b>Water-soluble</b>: B group and C (not stored, needed daily).",
+"Lack of A: night blindness. D: rickets. C: scurvy (bleeding gums). K: slow blood clotting. B₁: beriberi."
+],
+"s10-2-1": [
+"<b>Distance</b> is the total length of the path travelled. It has size only (a scalar).",
+"<b>Displacement</b> is the straight-line distance from start to finish in a given direction. It has size and direction (a vector).",
+"If you walk around a track and come back, the distance is large but the displacement is zero."
+],
+"s10-2-2": [
+"<b>Speed</b> is the distance travelled per unit time.",
+"Average speed = total distance ÷ total time. Unit: m s⁻¹ (also km h⁻¹).",
+"A speedometer shows the speed at that instant (instantaneous speed).",
+"To change km h⁻¹ to m s⁻¹, multiply by 1000 and divide by 3600 (÷ 3.6)."
+],
+"s10-2-3": [
+"<b>Velocity</b> is the displacement per unit time: speed in a stated direction. It is a vector.",
+"Velocity = displacement ÷ time, unit m s⁻¹, with a direction (for example 5 m s⁻¹ north).",
+"A car going round a bend at constant speed has a changing velocity, because its direction changes."
+],
+"s10-2-4": [
+"<b>Acceleration</b> is the change in velocity per unit time.",
+"a = (v − u) ÷ t, where u is the initial velocity and v the final velocity. Unit: m s⁻².",
+"Slowing down is a negative acceleration (retardation or deceleration).",
+"Equations of motion: v = u + at and s = ut + ½at²."
+],
+"s10-2-5": [
+"On a displacement–time graph, the <b>gradient</b> (slope) is the velocity.",
+"A horizontal line: at rest. A straight sloping line: uniform velocity.",
+"A curve getting steeper: speeding up. A curve getting flatter: slowing down."
+],
+"s10-2-6": [
+"On a velocity–time graph, the <b>gradient</b> is the acceleration.",
+"The <b>area under the graph</b> is the displacement.",
+"Horizontal line: uniform velocity. Sloping up: uniform acceleration. Sloping down: uniform deceleration."
+],
+"s10-2-7": [
+"Objects falling freely (no air resistance) speed up at the same rate: <b>g ≈ 10 m s⁻²</b> (9.8 m s⁻²).",
+"In a vacuum, a feather and a coin fall together. In air, air resistance slows the feather.",
+"For a falling body from rest: v = gt and h = ½gt²."
+],
+"s10-3-1": [
+"An atom has a tiny, heavy <b>nucleus</b> with protons (+) and neutrons (no charge). Electrons (−) move around it in shells.",
+"Rutherford showed the nucleus; Bohr placed electrons in fixed energy levels (shells), like planets round the Sun.",
+"<b>Atomic number Z</b> = number of protons. <b>Mass number A</b> = protons + neutrons. A neutral atom has as many electrons as protons."
+],
+"s10-3-2": [
+"Electrons fill shells from the inside: the first shell holds 2, the second 8, the third 8 (for the first 20 elements).",
+"Example: Na (Z = 11) is 2, 8, 1. Cl (Z = 17) is 2, 8, 7. Ca (Z = 20) is 2, 8, 8, 2.",
+"The electrons in the outer shell (<b>valence electrons</b>) decide how an element reacts."
+],
+"s10-3-3": [
+"Elements are arranged in order of increasing atomic number.",
+"Horizontal rows are <b>periods</b>: the period number = number of electron shells.",
+"Vertical columns are <b>groups</b>: elements in a group have the same number of outer electrons and similar properties.",
+"Mendeleev arranged elements by atomic mass and left gaps for elements not yet found."
+],
+"s10-3-4": [
+"<b>Isotopes</b> are atoms of the same element (same protons) with different numbers of neutrons, so different mass numbers.",
+"Example: carbon-12, carbon-13 and carbon-14; hydrogen, deuterium and tritium.",
+"Isotopes have the same chemical properties. Some are radioactive and used in medicine, dating (C-14) and power."
+],
+"s10-3-5": [
+"Across a period (left to right), metallic character decreases and atoms get smaller.",
+"Down group 1 (alkali metals), reactivity increases: K reacts more strongly than Na, which reacts more than Li.",
+"Down group 17 (halogens), reactivity decreases: F > Cl > Br. Group 18 gases hardly react."
+],
+"s10-3-6": [
+"<b>Metals</b>: shiny, good conductors of heat and electricity, malleable and ductile, usually high melting points. They form positive ions.",
+"<b>Non-metals</b>: dull, poor conductors (except graphite), brittle when solid. They form negative ions or share electrons.",
+"<b>Metalloids</b> (B, Si) have properties of both. Silicon is a semiconductor used in electronics."
+],
+"s10-3-7": [
+"<b>Valency</b> is the combining power of an element: often the number of electrons an atom gives, takes or shares.",
+"To write a formula, swap the valencies (cross-over method) and simplify: Al (3) and O (2) → Al₂O₃.",
+"Radicals act as a group: OH⁻ (1), NO₃⁻ (1), SO₄²⁻ (2), CO₃²⁻ (2), NH₄⁺ (1). Example: Ca(OH)₂."
+],
+"s10-4-1": [
+"A <b>force</b> is a push or a pull. It can start or stop motion, change speed or direction, or change shape. Unit: newton (N).",
+"Balanced forces cancel: the motion does not change. Unbalanced forces give a resultant that changes the motion.",
+"<b>Newton's first law</b>: a body stays at rest or keeps moving at constant velocity unless a resultant force acts on it. This tendency is <b>inertia</b>.",
+"Seat belts protect you because your body keeps moving when the car stops suddenly."
+],
+"s10-4-2": [
+"The acceleration of a body is proportional to the resultant force and inversely proportional to its mass.",
+"<b>F = m a</b>. One newton is the force that gives 1 kg an acceleration of 1 m s⁻².",
+"A loaded lorry needs a bigger force than an empty one to reach the same acceleration."
+],
+"s10-4-3": [
+"For every action there is an equal and opposite reaction.",
+"The two forces act on <b>different</b> bodies, so they do not cancel each other.",
+"Examples: a rocket pushes gas down and the gas pushes the rocket up; when you swim you push water back and move forward."
+],
+"s10-4-4": [
+"<b>Momentum</b> = mass × velocity, p = m v. Unit: kg m s⁻¹. It is a vector.",
+"A heavy lorry and a fast bullet can both have large momentum.",
+"The resultant force equals the rate of change of momentum: F = (mv − mu) ÷ t. Stopping slowly (airbags, sand pits) means a smaller force."
+],
+"s10-4-5": [
+"<b>Mass</b> is the amount of matter in a body (kg). It does not change from place to place.",
+"<b>Weight</b> is the force of gravity on a body: W = m g (N). It is measured with a spring balance.",
+"On the Moon g is about 1.6 m s⁻², so you weigh about one sixth as much, but your mass is the same."
+],
+"s10-5-1": [
+"<b>Friction</b> is the force that opposes motion between two surfaces in contact.",
+"Even smooth-looking surfaces have tiny bumps that catch on each other.",
+"Friction acts along the surface, opposite to the direction the body moves or tries to move."
+],
+"s10-5-2": [
+"While the body does not move, <b>static friction</b> grows to match the push.",
+"The largest static friction, just before moving, is <b>limiting friction</b>.",
+"Once moving, <b>dynamic friction</b> acts. It is a little less than limiting friction."
+],
+"s10-5-3": [
+"Limiting friction depends on the <b>nature of the surfaces</b>: rough surfaces give more friction.",
+"It increases with the <b>normal reaction</b> (how hard the surfaces press together).",
+"It does <b>not</b> depend on the area of contact."
+],
+"s10-5-4": [
+"Useful: walking, brakes, tyre grip, writing, holding things, matches lighting.",
+"Problems: wear of machine parts, wasted energy as heat, lower efficiency.",
+"Reduce friction with lubricants (oil, grease), ball bearings, smooth surfaces and streamlined shapes. Increase it with treads and rough soles."
+],
+"s10-6-1": [
+"The <b>cell</b> is the basic structural and functional unit of life.",
+"Robert Hooke saw cork “cells” (1665). Schleiden and Schwann proposed the <b>cell theory</b>; Virchow added that cells come only from cells.",
+"Cell theory: all living things are made of cells; the cell is the unit of life; all cells come from existing cells."
+],
+"s10-6-2": [
+"Both have a cell membrane, cytoplasm, nucleus, mitochondria and ribosomes.",
+"Only plant cells have a <b>cell wall</b> (cellulose), <b>chloroplasts</b> and a large central <b>vacuole</b>.",
+"Animal cells have centrioles and are usually rounder and smaller."
+],
+"s10-6-3": [
+"<b>Nucleus</b>: controls the cell, holds DNA. <b>Mitochondria</b>: aerobic respiration releases energy (ATP).",
+"<b>Chloroplasts</b>: photosynthesis. <b>Ribosomes</b>: make proteins. <b>Endoplasmic reticulum</b>: transport inside the cell. <b>Golgi body</b>: packages and secretes.",
+"<b>Cell membrane</b>: selectively permeable, controls what enters and leaves. <b>Vacuole</b>: stores cell sap and keeps the cell firm."
+],
+"s10-6-4": [
+"Organisms grow by making new cells through <b>cell division</b>.",
+"<b>Mitosis</b> makes two identical cells with the same number of chromosomes: for growth, repair and asexual reproduction.",
+"<b>Meiosis</b> makes four cells with half the chromosomes: the gametes (sex cells)."
+],
+"s10-7-1": [
+"Atoms are too light to weigh in grams, so we compare them with a standard: one twelfth of the mass of a carbon-12 atom.",
+"<b>Relative atomic mass (Ar)</b> = mass of one atom ÷ (1/12 of the mass of a C-12 atom). It has no unit.",
+"Examples: H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, Cl = 35.5, Ca = 40."
+],
+"s10-7-2": [
+"<b>Relative molecular mass (Mr)</b> is the sum of the relative atomic masses of all the atoms in the formula.",
+"H₂O: 2 × 1 + 16 = 18. CO₂: 12 + 2 × 16 = 44.",
+"For ionic compounds we call it the relative formula mass: NaCl = 23 + 35.5 = 58.5."
+],
+"s10-7-3": [
+"The <b>Avogadro constant</b> is 6.022 × 10²³. It is the number of atoms in 12 g of carbon-12.",
+"This number of particles of any substance has a mass in grams equal to its Ar or Mr.",
+"Example: 6.022 × 10²³ water molecules weigh 18 g."
+],
+"s10-7-4": [
+"A <b>mole</b> is the amount of substance that contains 6.022 × 10²³ particles.",
+"<b>Molar mass</b> = mass of one mole in grams (g mol⁻¹), numerically equal to Ar or Mr.",
+"Number of moles n = mass (g) ÷ molar mass. Number of particles = n × 6.022 × 10²³."
+],
+"s10-8-1": [
+"All organisms are made of one cell (unicellular, e.g. Amoeba, Paramecium) or many cells (multicellular).",
+"In multicellular organisms: cells → tissues → organs → systems → organism.",
+"<b>Nutrition</b>: autotrophs (plants) make their own food by photosynthesis; heterotrophs (animals, fungi) take in ready-made food."
+],
+"s10-8-2": [
+"<b>Respiration</b> releases energy from food in every living cell. Aerobic: glucose + oxygen → carbon dioxide + water + energy.",
+"Anaerobic respiration (no oxygen) releases less energy: yeast makes ethanol and CO₂; muscles make lactic acid.",
+"<b>Excretion</b> removes waste made by the body’s chemical reactions: CO₂ (lungs), urea (kidneys), sweat (skin)."
+],
+"s10-8-3": [
+"<b>Irritability</b>: organisms detect changes (stimuli) and respond. Plants grow towards light (phototropism).",
+"Animals coordinate with the nervous system and hormones.",
+"<b>Movement</b>: animals move from place to place; plants move parts (leaves of Mimosa fold when touched)."
+],
+"s10-8-4": [
+"<b>Reproduction</b> makes new individuals: asexual (one parent, identical offspring) or sexual (two parents, gametes fuse).",
+"<b>Growth</b> is a permanent increase in size or dry mass, by making new cells.",
+"<b>Development</b> is the change in form and function as an organism matures (e.g. egg → larva → pupa → butterfly)."
+],
+"s10-9-1": [
+"The <b>resultant</b> is the single force that has the same effect as all the forces acting together.",
+"Forces along the same line in the same direction add up.",
+"In opposite directions, subtract: the resultant acts in the direction of the larger force."
+],
+"s10-9-2": [
+"For two like parallel forces, the resultant = their sum, and it is parallel to them.",
+"It acts at a point closer to the larger force, so that F₁ × d₁ = F₂ × d₂ about that point.",
+"Example: two people carrying a load on a pole share it unequally if it is not in the middle."
+],
+"s10-9-3": [
+"For two forces at an angle, use the <b>parallelogram law</b>: draw both from one point as two sides of a parallelogram.",
+"The diagonal from that point is the resultant, in size and direction.",
+"At 90°, R = √(F₁² + F₂²). The smaller the angle, the larger the resultant."
+],
+"s10-10-1": [
+"Atoms bond to get a full outer shell (like a noble gas).",
+"A metal atom <b>gives</b> electrons to a non-metal atom. The metal becomes a positive ion, the non-metal a negative ion.",
+"The strong attraction between oppositely charged ions is an <b>ionic bond</b>. Ionic compounds form giant lattices, like NaCl."
+],
+"s10-10-2": [
+"Non-metal atoms <b>share</b> pairs of electrons to fill their outer shells. Each shared pair is one covalent bond.",
+"Single bond: H₂, Cl₂, H₂O, CH₄. Double bond: O₂, CO₂. Triple bond: N₂.",
+"Covalent substances are usually molecules with low melting points; diamond and graphite are giant covalent lattices."
+],
+"s10-10-3": [
+"When two different atoms share electrons, the more electronegative atom pulls them closer: the bond is <b>polar</b> (δ+ and δ−).",
+"Forces between molecules (intermolecular forces) are weaker than bonds inside molecules. Hydrogen bonds between water molecules are a strong example.",
+"Stronger intermolecular forces mean higher boiling points: water boils at 100 °C although it is a small molecule."
+],
+"s10-10-4": [
+"<b>Ionic</b>: high melting and boiling points, usually dissolve in water, conduct electricity when molten or dissolved (ions can move), not as solids.",
+"<b>Covalent molecules</b>: low melting and boiling points, many are liquids or gases, usually do not conduct electricity.",
+"Graphite is covalent but conducts electricity, because it has free electrons between its layers."
+],
+"s10-11-1": [
+"The turning effect of a force about a point is its <b>moment</b>: moment = force × perpendicular distance from the pivot. Unit: N m.",
+"A door handle is far from the hinges so that a small force gives a large moment.",
+"Principle of moments: in balance, total clockwise moment = total anticlockwise moment."
+],
+"s10-11-2": [
+"A <b>couple</b> is two equal, opposite, parallel forces that do not act along the same line.",
+"A couple only turns a body; it does not move it along. Moment of a couple = one force × perpendicular distance between them.",
+"Examples: turning a steering wheel, a tap, a screwdriver, opening a bottle cap."
+],
+"s10-12-1": [
+"A body is in <b>equilibrium</b> when the resultant force and the resultant moment on it are both zero.",
+"Under two forces, they must be equal in size, opposite in direction and along the same line.",
+"Example: a lamp hanging on a string: tension upwards equals weight downwards."
+],
+"s10-12-2": [
+"For three coplanar parallel forces in equilibrium: the sum of upward forces = the sum of downward forces.",
+"Also, the moments about any point balance.",
+"Example: a plank on two supports with a load; a metre ruler held by two spring balances."
+],
+"s10-12-3": [
+"Three non-parallel forces in equilibrium must all pass through one point (they are concurrent).",
+"The resultant of any two of them is equal and opposite to the third.",
+"Drawn head to tail, the three forces make a closed triangle (triangle of forces)."
+],
+"s10-13-1": [
+"<b>Classification</b> groups organisms by shared features. It makes them easier to study and shows how they are related.",
+"Artificial classification uses a few easy features (habitat, legs). Natural classification uses many features and evolutionary relationships.",
+"Levels (taxa): domain, kingdom, phylum/division, class, order, family, genus, species."
+],
+"s10-13-2": [
+"Carl Woese (1990) divided life into three domains: <b>Archaea</b>, <b>Bacteria</b> and <b>Eukarya</b>.",
+"Archaea and Bacteria are prokaryotes (no true nucleus). Eukarya have cells with a nucleus.",
+"Eukarya has four kingdoms: Protista, Fungi, Plantae and Animalia."
+],
+"s10-13-3": [
+"Non-flowering, seedless plants: mosses (no true roots) and ferns (with roots, stems, leaves and vascular tissue). They reproduce by spores.",
+"Gymnosperms (e.g. pine, Cycas) have naked seeds, not in a fruit.",
+"Flowering plants (angiosperms) have seeds in fruits. <b>Monocots</b>: one seed leaf, parallel veins, fibrous roots. <b>Dicots</b>: two seed leaves, net veins, tap root."
+],
+"s10-13-4": [
+"Invertebrates have no backbone: e.g. cnidarians (Hydra), flatworms, annelids (earthworm), molluscs (snail), arthropods (insects, crabs), echinoderms (starfish).",
+"Vertebrates (phylum Chordata) have a backbone: fish, amphibians, reptiles, birds, mammals.",
+"Mammals have hair, feed their young on milk and (mostly) give birth to live young."
+],
+"s10-13-5": [
+"Every species has a two-part scientific name: <b>Genus species</b>, introduced by Carolus Linnaeus.",
+"The genus starts with a capital letter, the species with a small letter. Print it in italics or underline each word when handwritten.",
+"Examples: humans <i>Homo sapiens</i>; coconut <i>Cocos nucifera</i>; rice <i>Oryza sativa</i>."
+],
+"s10-14-1": [
+"Many plants grow new plants from a part of the parent: this is <b>vegetative propagation</b>. The young plants are identical to the parent.",
+"Natural: stem tubers (potato), rhizomes (ginger), bulbs (onion), runners (gotu kola), leaves (Bryophyllum).",
+"Artificial: cuttings, layering, grafting and budding, tissue culture. They give many identical plants quickly and keep good varieties."
+],
+"s10-14-2": [
+"The flower is the reproductive organ. <b>Stamens</b> (anther + filament) make pollen; the <b>carpel</b> (stigma, style, ovary) holds the ovules.",
+"<b>Pollination</b>: pollen moves from anther to stigma by insects, wind, water or birds.",
+"<b>Fertilisation</b>: a pollen tube grows to the ovule and the male gamete fuses with the egg. The ovule becomes the seed and the ovary becomes the fruit."
+],
+"s10-14-3": [
+"A seed needs <b>water, oxygen and a suitable temperature</b> to germinate.",
+"Water activates enzymes that break stored food into sugar for the growing embryo.",
+"The radicle (young root) comes out first, then the plumule (young shoot)."
+],
+"s10-14-4": [
+"Testes make sperm and the hormone testosterone. Ovaries make eggs (ova) and the hormones oestrogen and progesterone.",
+"The <b>menstrual cycle</b> is about 28 days: the uterus lining thickens, an egg is released around day 14 (ovulation), and if there is no fertilisation the lining breaks down (menstruation).",
+"Fertilisation happens in the oviduct; the embryo grows in the uterus and gets food and oxygen through the placenta."
+],
+"s10-15-1": [
+"<b>Pressure</b> is the force acting per unit area: P = F ÷ A. Unit: pascal (Pa) = N m⁻².",
+"A sharp knife cuts well because its small area gives a large pressure.",
+"Tractors and elephants have wide feet or tyres: a large area gives a small pressure, so they do not sink."
+],
+"s10-15-2": [
+"Liquid pressure increases with depth and with the density of the liquid: <b>P = h ρ g</b>.",
+"It acts equally in all directions at a given depth and does not depend on the shape of the container.",
+"That is why dam walls are thicker at the bottom."
+],
+"s10-15-3": [
+"Pressure applied to an enclosed liquid is passed equally to every part of the liquid.",
+"In a hydraulic press, a small force on a small piston gives a large force on a large piston: F₂ = F₁ × A₂ ÷ A₁.",
+"Uses: hydraulic jacks, car brakes, hydraulic lifts and excavators."
+],
+"s10-15-4": [
+"The weight of the air above us causes <b>atmospheric pressure</b>, about 100 000 Pa (1 atmosphere) at sea level.",
+"It decreases as we go higher, because there is less air above.",
+"It is measured with a barometer. Drinking straws, suction cups and syringes work because of air pressure."
+],
+"s10-15-5": [
+"A liquid pushes up on an object in it: this is <b>upthrust</b>. An object seems lighter in water.",
+"<b>Archimedes’ principle</b>: upthrust = weight of liquid displaced.",
+"An object floats when upthrust equals its weight. Objects less dense than the liquid float; denser ones sink."
+],
+"s10-16-1": [
+"A <b>physical change</b> makes no new substance and is usually easy to reverse: melting wax, dissolving salt, crushing stone.",
+"A <b>chemical change</b> makes new substances: burning wood, rusting iron, cooking food.",
+"Signs of a chemical change: a gas is given off, a colour change, a precipitate forms, heat or light is released or absorbed."
+],
+"s10-16-2": [
+"A chemical equation shows reactants → products with formulae.",
+"Atoms are not created or destroyed, so a <b>balanced equation</b> has the same number of each atom on both sides.",
+"Balance by changing the numbers in front of formulae, never the small numbers inside them."
+],
+"s10-16-3": [
+"<b>Combination</b>: two substances form one. 2Mg + O₂ → 2MgO.",
+"<b>Decomposition</b>: one substance breaks into simpler ones. CaCO₃ → CaO + CO₂ (on heating).",
+"<b>Single displacement</b>: a more reactive element pushes out a less reactive one. Zn + CuSO₄ → ZnSO₄ + Cu. <b>Double displacement</b>: ions swap partners, often making a precipitate. BaCl₂ + Na₂SO₄ → BaSO₄↓ + 2NaCl."
+],
+"s10-16-4": [
+"With air: sodium tarnishes at once; magnesium burns with a bright white flame; copper only darkens slowly when heated.",
+"With water: Na and K react violently, giving hydrogen and an alkali; Mg reacts very slowly with cold water but faster with steam.",
+"With dilute acids: Mg > Zn > Fe give hydrogen bubbles (fastest with Mg); copper does not react."
+],
+"s10-16-5": [
+"Metals listed from most to least reactive: K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Hg, Ag, Au.",
+"A metal higher in the series displaces a lower one from a solution of its salt.",
+"Metals below hydrogen do not give hydrogen with dilute acids. Unreactive metals (Au, Ag) are found free in nature."
+],
+"s10-16-6": [
+"<b>Oxygen</b>: heat potassium permanganate, or add hydrogen peroxide to manganese dioxide. A glowing splint relights.",
+"<b>Hydrogen</b>: zinc with dilute hydrochloric acid. Burns with a “pop”. Lighter than air.",
+"<b>Carbon dioxide</b>: calcium carbonate (marble) with dilute hydrochloric acid. Turns limewater milky; does not support burning."
+],
+"s10-17-1": [
+"The <b>rate</b> of a reaction is how fast reactants are used up or products are made.",
+"Rate = change in amount ÷ time, e.g. volume of gas collected per second.",
+"A reaction is fastest at the start and slows as the reactants are used up."
+],
+"s10-17-2": [
+"Particles must collide with enough energy to react. Anything that gives more effective collisions speeds up the reaction.",
+"Higher <b>temperature</b>, higher <b>concentration</b> (or pressure for gases), larger <b>surface area</b> (powder instead of lumps) all increase the rate.",
+"A <b>catalyst</b> speeds up a reaction without being used up, e.g. MnO₂ for decomposing hydrogen peroxide."
+],
+"s10-18-1": [
+"Work is done when a force moves an object in the direction of the force.",
+"<b>W = F × s</b>. Unit: joule (J). 1 J = 1 N moving 1 m.",
+"Holding a heavy bag still does no work on it, because it does not move."
+],
+"s10-18-2": [
+"<b>Energy</b> is the ability to do work (J). Forms: kinetic, potential, heat, light, sound, electrical, chemical, nuclear.",
+"Kinetic energy Eₖ = ½ m v². Gravitational potential energy Eₚ = m g h.",
+"<b>Energy is conserved</b>: it is changed from one form to another but never created or destroyed."
+],
+"s10-18-3": [
+"<b>Power</b> is the rate of doing work or transferring energy: P = W ÷ t. Unit: watt (W) = J s⁻¹.",
+"Two students climbing the same stairs do the same work, but the faster one has more power.",
+"1 kW = 1000 W. A 60 W bulb uses 60 J of energy every second."
+],
+"s10-19-1": [
+"Rubbing can move electrons from one material to another, leaving charges that stay still: <b>static electricity</b>. Like charges repel; unlike charges attract.",
+"A flow of charge is an <b>electric current</b>. In wires, electrons carry it.",
+"Lightning is a huge discharge of static electricity."
+],
+"s10-19-2": [
+"<b>Current</b> (I) is the rate of flow of charge, measured in amperes (A) with an <b>ammeter</b> connected in series.",
+"<b>Potential difference</b> (V) between two points drives the current, measured in volts (V) with a <b>voltmeter</b> connected in parallel.",
+"The <b>electromotive force (e.m.f.)</b> of a cell is the p.d. across it when no current flows. Conventional current flows from + to −; electrons flow from − to +."
+],
+"s10-19-3": [
+"For a metal conductor at constant temperature, the current is proportional to the p.d.: <b>V = I R</b>.",
+"R is the <b>resistance</b>, in ohms (Ω). A bigger resistance lets less current through for the same p.d.",
+"The V–I graph of an ohmic conductor is a straight line through the origin; its gradient is R."
+],
+"s10-19-4": [
+"A longer wire has more resistance (R ∝ length).",
+"A thicker wire has less resistance (R ∝ 1 ÷ area of cross-section).",
+"Resistance also depends on the material (copper is low, nichrome is high) and rises with temperature for metals."
+],
+"s10-19-5": [
+"<b>Resistors</b> control the current in circuits. Fixed resistors have one value; variable resistors (rheostats) can be adjusted, as in volume controls.",
+"The value of a carbon resistor is shown by coloured bands: the first two give digits, the third the number of zeros (black 0, brown 1, red 2, orange 3, yellow 4, green 5, blue 6, violet 7, grey 8, white 9).",
+"Example: brown, black, red = 1, 0, two zeros = 1000 Ω = 1 kΩ."
+],
+"s10-19-6": [
+"<b>Series</b>: one path; the same current flows through each; R = R₁ + R₂ + … ; the p.d. is shared.",
+"<b>Parallel</b>: several paths; each has the same p.d.; 1/R = 1/R₁ + 1/R₂ ; the total resistance is less than the smallest one.",
+"House circuits are wired in parallel so each appliance gets the full mains voltage and can be switched on its own."
+],
+"s10-20-1": [
+"Members of a species differ: this is <b>variation</b>.",
+"<b>Continuous variation</b> has a range of values (height, weight). <b>Discontinuous variation</b> has clear groups (blood group, ability to roll the tongue).",
+"Variation comes from genes (inherited) and from the environment (food, climate)."
+],
+"s10-20-2": [
+"Gregor Mendel crossed pure tall and pure dwarf pea plants. All the first generation (F₁) were tall.",
+"Self-crossing F₁ gave F₂ with tall and dwarf plants in a 3 : 1 ratio.",
+"Tall (T) is <b>dominant</b>; dwarf (t) is <b>recessive</b> and shows only when two recessive alleles are present (tt)."
+],
+"s10-20-3": [
+"A <b>gene</b> is a section of DNA on a chromosome that controls a characteristic. Different forms of a gene are <b>alleles</b> (T and t).",
+"<b>Genotype</b> is the set of alleles (TT, Tt, tt). <b>Phenotype</b> is the visible feature (tall or dwarf).",
+"<b>Homozygous</b>: two same alleles (TT or tt). <b>Heterozygous</b>: two different alleles (Tt). Humans have 23 pairs of chromosomes."
+],
+"s10-20-4": [
+"Humans have one pair of sex chromosomes: females XX, males XY.",
+"All eggs carry X; half the sperm carry X and half carry Y.",
+"So the father’s sperm decides the sex of the child, and the chance of a boy or a girl is 1 : 1."
+],
+"s10-20-5": [
+"Some disorders are passed on by genes, e.g. thalassaemia (common in Sri Lanka), haemophilia, colour blindness, albinism.",
+"Blood tests before marriage help couples know their risk of having a child with thalassaemia.",
+"<b>Genetic engineering</b> moves useful genes into other organisms: bacteria that make human insulin, pest-resistant crops."
+],
+"s11-1-1": [
+"A <b>tissue</b> is a group of similar cells that work together for one function.",
+"<b>Meristematic tissue</b> divides to make new cells: at shoot and root tips (growth in length) and in the cambium (growth in girth).",
+"<b>Permanent tissues</b>: parenchyma (storage, thin walls), collenchyma (support in young stems), sclerenchyma (strong, thick walls), xylem (carries water and minerals up) and phloem (carries food)."
+],
+"s11-1-2": [
+"<b>Epithelial tissue</b> covers surfaces and lines tubes (skin, gut lining).",
+"<b>Connective tissue</b> joins and supports: bone, cartilage, blood, fat.",
+"<b>Muscle tissue</b> contracts: skeletal (voluntary), smooth (gut walls), cardiac (heart, never tires). <b>Nervous tissue</b> carries messages as impulses."
+],
+"s11-2-1": [
+"Green plants make glucose from carbon dioxide and water using light energy trapped by chlorophyll: <b>6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂</b>.",
+"The rate depends on <b>light intensity, CO₂ concentration and temperature</b> (and water and chlorophyll).",
+"The factor in shortest supply limits the rate (a <b>limiting factor</b>). Too high a temperature slows it because enzymes are damaged."
+],
+"s11-2-2": [
+"Glucose is the first product; it is soon changed to <b>starch</b> for storage, so we test leaves for starch.",
+"Starch test: boil the leaf in water (kills it), then in alcohol over a water bath (removes chlorophyll), rinse and add iodine. Blue-black means starch.",
+"Oxygen is the by-product: it relights a glowing splint."
+],
+"s11-2-3": [
+"It is the start of almost every food chain: all our food comes from it directly or indirectly.",
+"It releases the oxygen we breathe and removes carbon dioxide, helping to keep the balance of gases in the air.",
+"Fossil fuels (coal, oil) are energy stored by photosynthesis long ago."
+],
+"s11-3-1": [
+"A <b>mixture</b> has two or more substances not chemically joined; each keeps its own properties and the amounts can vary.",
+"<b>Homogeneous</b> mixtures look the same throughout (salt water, air, brass). <b>Heterogeneous</b> mixtures have visible parts (sand in water, soil).",
+"A <b>solution</b> is a homogeneous mixture of a solute in a solvent. Solubility depends on temperature, the nature of solute and solvent, and pressure (for gases)."
+],
+"s11-3-2": [
+"Mass fraction = mass of component ÷ total mass. As a percentage: × 100 (e.g. 5% salt by mass).",
+"Concentration in g dm⁻³ = mass of solute (g) ÷ volume of solution (dm³). 1 dm³ = 1000 cm³ = 1 L.",
+"Molar concentration in mol dm⁻³ = moles of solute ÷ volume in dm³ (moles = mass ÷ molar mass)."
+],
+"s11-3-3": [
+"<b>Filtration</b>: insoluble solid from liquid. <b>Evaporation / crystallisation</b>: dissolved solid from solution (crystallisation gives pure crystals).",
+"<b>Simple distillation</b>: a pure liquid from a solution. <b>Fractional distillation</b>: liquids with close boiling points (crude oil, alcohol from fermented liquid).",
+"<b>Paper chromatography</b> separates coloured substances; <b>solvent extraction</b> uses a second solvent (e.g. citronella oil). Sri Lanka makes salt by evaporating sea water in salterns (Hambantota, Puttalam)."
+],
+"s11-4-1": [
+"A wave carries energy without carrying matter. Mechanical waves need a medium.",
+"<b>Transverse</b>: particles vibrate at right angles to the wave direction (crests and troughs). <b>Longitudinal</b>: particles vibrate along the wave direction (compressions and rarefactions), e.g. sound.",
+"Wavelength λ, frequency f (Hz), amplitude; speed <b>v = f λ</b>."
+],
+"s11-4-2": [
+"EM waves need no medium and travel at 3 × 10⁸ m s⁻¹ in a vacuum. They are transverse.",
+"The spectrum from long to short wavelength: radio, microwave, infrared, visible light, ultraviolet, X-rays, gamma rays.",
+"Uses: radio/TV and phones (radio, microwaves), remote controls (IR), sterilising (UV), X-ray images, cancer treatment (gamma)."
+],
+"s11-4-3": [
+"Sound is made by vibrating objects and needs a medium; it is fastest in solids and cannot travel through a vacuum. In air it travels at about 340 m s⁻¹.",
+"<b>Pitch</b> depends on frequency; <b>loudness</b> on amplitude; <b>quality (timbre)</b> on the wave shape. Humans hear about 20 Hz – 20 kHz.",
+"Reflected sound is an <b>echo</b>. Ultrasound (above 20 kHz) is used in scanning babies, sonar and cleaning."
+],
+"s11-5-1": [
+"Laws of reflection: the angle of incidence equals the angle of reflection, and the incident ray, reflected ray and normal lie in one plane.",
+"A plane mirror image is virtual, upright, the same size, laterally inverted, and as far behind the mirror as the object is in front."
+],
+"s11-5-2": [
+"A <b>concave</b> mirror brings parallel rays together at the principal focus F (converging). A <b>convex</b> mirror spreads them out (diverging).",
+"Concave mirror images depend on the object position: beyond C → real, inverted, smaller; between F and the mirror → virtual, upright, magnified (shaving mirror).",
+"A convex mirror always gives a virtual, upright, smaller image with a wide view: used as vehicle side mirrors and at road bends."
+],
+"s11-5-3": [
+"Light bends when it passes from one medium into another because its speed changes. Going into a denser medium it bends towards the normal.",
+"Refractive index n = sin i ÷ sin r (Snell’s law). For glass n ≈ 1.5, for water n ≈ 1.33.",
+"Going from dense to less dense, beyond the <b>critical angle</b> all light is reflected: <b>total internal reflection</b> (optical fibres, diamonds sparkle)."
+],
+"s11-5-4": [
+"A <b>convex (converging)</b> lens is thicker in the middle and brings parallel rays to a focus. A <b>concave (diverging)</b> lens is thinner in the middle and spreads them out.",
+"Convex lens: object beyond 2F → real, inverted, smaller (camera, eye). Between F and 2F → real, inverted, larger (projector). Inside F → virtual, upright, magnified (magnifying glass).",
+"Short sight is corrected with a concave lens; long sight with a convex lens."
+],
+"s11-6-1": [
+"Digestion breaks large food molecules into small soluble ones that can be absorbed. Teeth and churning do it physically; <b>enzymes</b> do it chemically.",
+"Mouth: amylase (starch → maltose). Stomach: pepsin + HCl (proteins). Small intestine: bile emulsifies fats; pancreatic and intestinal enzymes finish digestion.",
+"Villi in the small intestine give a huge surface for absorption. The large intestine absorbs water."
+],
+"s11-6-2": [
+"Breathing in: the diaphragm contracts and flattens, the rib cage moves up and out, chest volume rises, pressure falls and air rushes in. Breathing out is the reverse.",
+"Gas exchange happens in the <b>alveoli</b>: thin walls, moist, huge surface area and many capillaries. O₂ diffuses into blood; CO₂ diffuses out.",
+"Cellular respiration releases energy: glucose + oxygen → carbon dioxide + water + energy (ATP). Without oxygen (anaerobic), muscles make lactic acid."
+],
+"s11-6-3": [
+"Excretion removes waste made by the body’s chemical reactions: CO₂ (lungs), urea and excess water and salts (kidneys), sweat (skin).",
+"Each kidney has about a million <b>nephrons</b>. Blood is filtered in the glomerulus; useful substances (glucose, water) are reabsorbed; the rest forms urine.",
+"Drink enough water and limit salt to protect the kidneys (kidney disease is common in parts of Sri Lanka)."
+],
+"s11-6-4": [
+"The heart has four chambers: two atria on top, two ventricles below. Valves stop blood flowing backwards.",
+"<b>Double circulation</b>: the right side pumps blood to the lungs (pulmonary); the left side pumps oxygenated blood to the body (systemic), so its wall is thicker.",
+"Arteries carry blood away from the heart (thick walls, high pressure); veins bring it back (valves); capillaries exchange materials with cells."
+],
+"s11-6-5": [
+"The <b>nervous system</b> (brain, spinal cord, nerves) sends fast electrical impulses. A <b>reflex</b> is a quick automatic response: receptor → sensory neuron → spinal cord → motor neuron → effector.",
+"The <b>endocrine system</b> releases hormones into the blood: insulin (lowers blood glucose), adrenaline (fight or flight), thyroxine (metabolism), growth hormone.",
+"<b>Homeostasis</b> keeps the internal environment steady: body temperature (~37 °C), blood glucose and water balance."
+],
+"s11-7-1": [
+"Acids give H⁺ ions in water. They taste sour, turn blue litmus red and have pH below 7.",
+"Strong acids (HCl, H₂SO₄, HNO₃) ionise fully; weak acids (vinegar/acetic acid, citric acid) only partly.",
+"Acids react with metals (→ salt + H₂), carbonates (→ salt + water + CO₂) and bases (→ salt + water)."
+],
+"s11-7-2": [
+"Bases are metal oxides and hydroxides that neutralise acids. Bases that dissolve in water are <b>alkalis</b> (NaOH, KOH, Ca(OH)₂, ammonia solution); they give OH⁻ ions.",
+"Alkalis feel soapy, turn red litmus blue, turn phenolphthalein pink and have pH above 7.",
+"pH scale 0–14: 7 is neutral. Each step down is ten times more acidic."
+],
+"s11-7-3": [
+"<b>Neutralisation</b>: acid + base → salt + water. HCl + NaOH → NaCl + H₂O. Really, H⁺ + OH⁻ → H₂O.",
+"A <b>salt</b> forms when the H of an acid is replaced by a metal (or ammonium) ion: chlorides from HCl, sulphates from H₂SO₄, nitrates from HNO₃.",
+"Uses: antacids for indigestion, lime (CaO) for acidic soil, baking soda for bee stings."
+],
+"s11-8-1": [
+"<b>Exothermic</b> reactions give out heat; the surroundings get warmer (burning, neutralisation, Mg + acid, dissolving NaOH).",
+"<b>Endothermic</b> reactions take in heat; the surroundings get colder (dissolving NH₄Cl, citric acid + baking soda, photosynthesis).",
+"Breaking bonds takes in energy; making bonds gives out energy. ΔH is negative for exothermic, positive for endothermic."
+],
+"s11-8-2": [
+"Heat change Q = m c θ, where m is the mass of solution (≈ volume in cm³ for water), c = 4.2 J g⁻¹ °C⁻¹ and θ the temperature change.",
+"Divide by the number of moles reacting to get kJ mol⁻¹. For a strong acid with a strong alkali the heat of neutralisation is about −57 kJ mol⁻¹.",
+"Use a polystyrene cup with a lid so little heat is lost."
+],
+"s11-9-1": [
+"<b>Temperature</b> measures how hot or cold a body is: it depends on the average kinetic energy of its particles.",
+"Scales: Celsius (ice 0 °C, steam 100 °C) and Kelvin, the SI unit: T(K) = θ(°C) + 273. 0 K is absolute zero.",
+"A clinical thermometer (35–42 °C) has a kink so the reading stays; normal body temperature is about 37 °C."
+],
+"s11-9-2": [
+"<b>Heat</b> is energy that flows from a hotter body to a colder one. Unit: joule.",
+"<b>Q = m c θ</b>. Specific heat capacity c is the heat needed to raise 1 kg by 1 °C. Water: 4200 J kg⁻¹ °C⁻¹ (very high).",
+"Because water heats up and cools down slowly, it is used in car radiators and the sea keeps coastal climates mild."
+],
+"s11-9-3": [
+"While a substance melts or boils its temperature stays constant even though heat is added: the energy, called <b>latent heat</b>, breaks the bonds between particles.",
+"Evaporation happens at any temperature, only at the surface, and causes cooling (sweating, clay pots).",
+"Boiling happens throughout the liquid at the boiling point, which falls when pressure is lower (water boils below 100 °C on a mountain)."
+],
+"s11-9-4": [
+"Most substances expand when heated because their particles vibrate more and move apart. Gases expand most, solids least.",
+"Gaps are left in railway lines and bridges; power lines sag in hot weather.",
+"Water is unusual: it expands when cooled from 4 °C to 0 °C, so ice floats and lakes freeze from the top."
+],
+"s11-9-5": [
+"<b>Conduction</b>: particles pass vibrations along, mainly in solids. Metals are good conductors; wood, plastic and air are insulators.",
+"<b>Convection</b>: in liquids and gases, warm fluid rises and cool fluid sinks, making currents (sea breezes, heating water in a pot).",
+"<b>Radiation</b>: infrared waves need no medium (heat from the Sun). Dull black surfaces absorb and emit well; shiny white ones reflect."
+],
+"s11-10-1": [
+"Electrical power is the rate of using electrical energy: <b>P = V I</b> (watts). Also P = I²R = V²/R.",
+"Appliances are labelled with their power rating, e.g. 230 V, 1000 W iron.",
+"Heating appliances (kettle, iron) have high power; LED bulbs and phone chargers have low power."
+],
+"s11-10-2": [
+"Energy used E = P × t. In joules: watts × seconds. For bills: kilowatts × hours = <b>kilowatt-hours (kWh)</b>, called \"units\".",
+"1 kWh = 3.6 × 10⁶ J. The electricity meter counts kWh.",
+"<b>Efficiency</b> = useful energy out ÷ energy in × 100%. LED bulbs are far more efficient than filament bulbs; save power by switching off and choosing efficient appliances."
+],
+"s11-10-3": [
+"Mains wiring has a live wire (brown), a neutral wire (blue) and an earth wire (green-yellow). Switches and fuses go in the live wire.",
+"A <b>fuse</b> or <b>MCB</b> cuts the circuit if the current is too large. An <b>RCCB</b> (trip switch) cuts it when current leaks to earth, protecting people from shock.",
+"The earth wire connects metal cases to the ground so a fault current flows safely away."
+],
+"s11-11-1": [
+"Semiconductors (silicon, germanium) conduct better than insulators but worse than metals; their conductivity rises with temperature.",
+"<b>Doping</b> adds impurities: phosphorus gives extra electrons (<b>n-type</b>); boron gives holes (<b>p-type</b>).",
+"Where p and n meet, a <b>depletion layer</b> forms. This p–n junction is the heart of a diode."
+],
+"s11-11-2": [
+"A diode lets current flow in one direction only. <b>Forward bias</b> (p to +): it conducts. <b>Reverse bias</b>: almost no current.",
+"A silicon diode needs about 0.7 V before it conducts. An LED gives light when forward biased."
+],
+"s11-11-3": [
+"Mains electricity is alternating current (AC). Many devices need direct current (DC). <b>Rectification</b> changes AC to DC using diodes.",
+"<b>Half-wave</b>: one diode passes only half of each cycle. <b>Full-wave</b> (bridge of four diodes or centre-tap): both halves are used.",
+"A capacitor across the output smooths the bumps into steadier DC."
+],
+"s11-11-4": [
+"A transistor has three terminals: <b>base, collector, emitter</b> (npn or pnp).",
+"A small base current controls a much larger collector current. So a transistor can act as a <b>switch</b> or an <b>amplifier</b>.",
+"With an LDR, a transistor switch can turn a lamp on automatically when it gets dark."
+],
+"s11-12-1": [
+"Two different metals in an electrolyte make a cell: chemical energy → electrical energy.",
+"The more reactive metal (e.g. Zn) loses electrons and is the negative <b>anode</b>; the less reactive one (Cu) is the positive <b>cathode</b>.",
+"The further apart the metals are in the activity series, the bigger the voltage. Dry cells and car batteries are practical cells."
+],
+"s11-12-2": [
+"<b>Electrolysis</b> uses electricity to decompose a molten or dissolved ionic compound: electrical energy → chemical energy.",
+"Positive ions (cations) go to the negative cathode and gain electrons; negative ions (anions) go to the positive anode and lose electrons.",
+"Water (with a little acid) gives H₂ at the cathode and O₂ at the anode, 2 : 1 by volume. Uses: electroplating, purifying copper, extracting reactive metals."
+],
+"s11-12-3": [
+"<b>Rusting</b> of iron needs both <b>oxygen and water</b>; salt speeds it up (coastal areas). Rust is hydrated iron(III) oxide.",
+"Prevention by a barrier: paint, oil, grease, plastic coating, tin plating.",
+"<b>Galvanising</b> (zinc coating) and <b>sacrificial protection</b> (blocks of Mg or Zn on ships and pipes) work because the more reactive metal corrodes instead of iron."
+],
+"s11-13-1": [
+"A magnet has a north and a south pole. Like poles repel; unlike poles attract.",
+"Magnetic field lines go from N to S outside the magnet; they are closest where the field is strongest (at the poles).",
+"Iron and steel are magnetic; iron is easily magnetised and loses it quickly (soft), steel keeps it (hard, permanent magnets)."
+],
+"s11-13-2": [
+"A current makes a magnetic field. Around a straight wire the field lines are circles (right-hand grip rule).",
+"A coil (solenoid) acts like a bar magnet. With an iron core it is an <b>electromagnet</b>: stronger with more turns and more current, and it can be switched off.",
+"A current-carrying wire in a magnetic field feels a force (Fleming’s left-hand rule). This is how an <b>electric motor</b> works."
+],
+"s11-13-3": [
+"Moving a magnet in a coil (or a coil in a field) induces a voltage: a changing magnetic field makes electricity. Faster movement, stronger magnet and more turns give more voltage.",
+"<b>Generators</b> (dynamos) use this to make AC electricity in power stations.",
+"A <b>transformer</b> changes AC voltage: Vs ÷ Vp = Ns ÷ Np. Step-up for transmission, step-down for homes and chargers."
+],
+"s11-14-1": [
+"<b>Hydrocarbons</b> contain only carbon and hydrogen. Main source: crude oil and natural gas.",
+"<b>Alkanes</b> (CₙH₂ₙ₊₂) have only single C–C bonds (saturated): methane CH₄, ethane C₂H₆, propane C₃H₈, butane C₄H₁₀ (LPG).",
+"<b>Alkenes</b> (CₙH₂ₙ) have a C=C double bond (unsaturated): ethene C₂H₄. They form a <b>homologous series</b> where each member differs by CH₂."
+],
+"s11-14-2": [
+"Ethene is a key raw material because its double bond reacts easily (addition reactions).",
+"Ethene + water → <b>ethanol</b> (C₂H₅OH), a fuel and solvent. Ethanol is also made by fermenting sugars with yeast.",
+"Ethene + hydrogen → ethane; ethene molecules joined together → polythene."
+],
+"s11-14-3": [
+"A <b>polymer</b> is a very large molecule made by joining many small <b>monomers</b>.",
+"Natural polymers: starch, cellulose, proteins, natural rubber. Synthetic: polythene, PVC, nylon, polystyrene.",
+"Most plastics are not biodegradable and pollute land and sea. Reduce, reuse and recycle them."
+],
+"s11-15-1": [
+"Organism → population (one species) → community (all species in an area) → ecosystem (community + non-living environment) → biosphere.",
+"Energy flows along <b>food chains</b>: producer → primary consumer → secondary consumer…; only about 10% passes to each next level.",
+"Interactions: competition, predation, mutualism (both benefit), commensalism (one benefits) and parasitism (one harmed)."
+],
+"s11-15-2": [
+"Materials are recycled. <b>Carbon cycle</b>: photosynthesis removes CO₂; respiration, decomposition and burning return it.",
+"<b>Nitrogen cycle</b>: bacteria fix N₂ (e.g. in legume root nodules), decomposers make ammonia, nitrifying bacteria make nitrates for plants, denitrifying bacteria return N₂.",
+"<b>Water cycle</b>: evaporation, transpiration, condensation, rain."
+],
+"s11-15-3": [
+"<b>Air</b>: CO₂ and methane (greenhouse effect, global warming), SO₂ and NOₓ (acid rain), CFCs (ozone depletion), smoke and dust.",
+"<b>Water</b>: sewage, fertilisers (eutrophication: algae blooms use up oxygen), oil, heavy metals. <b>Soil</b>: plastics, pesticides, e-waste.",
+"Some pesticides and heavy metals build up along food chains (<b>biomagnification</b>), harming top consumers most."
+],
+"s11-15-4": [
+"Modern lifestyles with little exercise, too much sugar, salt and fat, smoking and alcohol increase non-communicable diseases (diabetes, heart disease).",
+"<b>Sustainable development</b> meets today’s needs without harming the ability of future generations to meet theirs.",
+"Actions: renewable energy, protecting forests and wetlands, reduce–reuse–recycle, composting, saving water and electricity."
+]
+},
+"si": {
+"s10-1-1": [
+"කාබෝහයිඩ්‍රේට කාබන්, හයිඩ්‍රජන් සහ ඔක්සිජන්වලින් සෑදී ඇත. ඒවා ජීවීන්ට ප්‍රධාන ශක්ති ප්‍රභවයයි.",
+"<b>ඒකසැකරයිඩ</b> තනි සීනි ඒකක ය: ග්ලූකෝස්, ෆ්‍රක්ටෝස්, ගැලැක්ටෝස්.",
+"ඒකක දෙකක් එක් වී <b>ද්විසැකරයිඩයක්</b> (සුක්‍රෝස්, මෝල්ටෝස්, ලැක්ටෝස්) සෑදේ. ඒකක රාශියක් එක් වී <b>බහුසැකරයිඩයක්</b> (පිෂ්ටය, ග්ලයිකෝජන්, සෙලියුලෝස්) සෑදේ.",
+"ශාක පිෂ්ටය ගබඩා කරයි; සතුන් අක්මාවේ සහ පේශිවල ග්ලයිකෝජන් ගබඩා කරයි. සෙලියුලෝස් ශාක සෛල බිත්ති තනයි."
+],
+"s10-1-2": [
+"ප්‍රෝටීනවල C, H, O සහ N ද, සමහර විට S ද අඩංගු ය. ඒවායේ තැනුම් ඒකක <b>ඇමයිනෝ අම්ල</b> වේ.",
+"ඇමයිනෝ අම්ල වර්ග 20 ක් පමණ විවිධ අනුපිළිවෙළවලට එක් වී විවිධ ප්‍රෝටීන දහස් ගණනක් සාදයි.",
+"ප්‍රෝටීන ශරීරය ගොඩනඟා අලුත්වැඩියා කරයි, එන්සයිම සහ හෝමෝන (ඉන්සියුලින් වැනි), ප්‍රතිදේහ සහ හිමොග්ලොබින් සාදයි.",
+"<b>එන්සයිම</b> සෛලවල රසායනික ප්‍රතික්‍රියා වේගවත් කරන ප්‍රෝටීන වේ; උදා. ඇමයිලේස් පිෂ්ටය මෝල්ටෝස් බවට බිඳියි."
+],
+"s10-1-3": [
+"ලිපිඩ (මේද හා තෙල්) C, H සහ O අඩංගු වන අතර කාබෝහයිඩ්‍රේටවලට වඩා ඔක්සිජන් බෙහෙවින් අඩුය.",
+"සරල ලිපිඩයක් යනු <b>ග්ලිසරෝල්</b> එකක් <b>මේද අම්ල</b> තුනකට සම්බන්ධ වීමයි.",
+"ලිපිඩ ග්‍රෑමයකට කාබෝහයිඩ්‍රේටවලට වඩා දෙගුණයක ශක්තියක් දෙයි, ශරීරය පරිවරණය කරයි, ඉන්ද්‍රිය ආරක්ෂා කරයි, සෛල පටල සාදයි.",
+"මේද කාමර උෂ්ණත්වයේදී ඝන ය; තෙල් ද්‍රව ය. මේදය කඩදාසියක පාරභාසක ලපයක් ඉතිරි කරයි."
+],
+"s10-1-4": [
+"න්‍යෂ්ටික අම්ලවල (DNA සහ RNA) C, H, O, N සහ P ඇත. ඒවායේ ඒකක <b>නියුක්ලියෝටයිඩ</b> වේ.",
+"නියුක්ලියෝටයිඩයක් = පොස්ෆේට් කාණ්ඩයක් + කාබන් පහේ සීනියක් + නයිට්‍රජනීය භෂ්මයක්.",
+"DNA ද්විත්ව හෙලික්සයකි. එහි භෂ්ම A–T සහ C–G ලෙස යුගල වේ. එය ප්‍රවේණි තොරතුරු රැගෙන යයි.",
+"RNA සාමාන්‍යයෙන් තනි පොටක් වන අතර ප්‍රෝටීන සෑදීමට උදව් වේ."
+],
+"s10-1-5": [
+"ශරීරයෙන් 70% ක් පමණ ජලයයි. සෛල ප්‍රතික්‍රියා සිදු වන මාධ්‍යය එයයි.",
+"ජල අණුව <b>ධ්‍රැවීය</b> ය: ඔක්සිජන් මඳක් සෘණ (δ−) සහ හයිඩ්‍රජන් මඳක් ධන (δ+) වේ. අණු හයිඩ්‍රජන් බන්ධන මගින් ආකර්ෂණය වේ.",
+"මේ නිසා ජලය බොහෝ ද්‍රව්‍ය දිය කරයි, ඉහළ විශිෂ්ට තාප ධාරිතාවක් ඇත (ශරීර උෂ්ණත්වය ස්ථාවර කරයි), සංසක්ත ය (ශාකවල ජලය ඉහළ නැගීමට උදව් වේ)."
+],
+"s10-1-6": [
+"ඛනිජ යනු ශරීරයට කුඩා ප්‍රමාණවලින් අවශ්‍ය මූලද්‍රව්‍ය වේ. ඒවා ආහාර සහ ජලයෙන් ලැබේ.",
+"කැල්සියම්: අස්ථි සහ දත්. යකඩ: හිමොග්ලොබින් (ඌනතාවෙන් රක්තහීනතාව). අයඩින්: තයිරොක්සින් (ඌනතාවෙන් ගලගණ්ඩය).",
+"සෝඩියම් සහ පොටෑසියම්: ස්නායු ආවේග සහ ජල තුලනය. ශාකවලට N, P, K, Mg (හරිතප්‍රද සඳහා) අවශ්‍යයි."
+],
+"s10-1-7": [
+"විටමින් යනු සෞඛ්‍යයට ඉතා කුඩා ප්‍රමාණවලින් අවශ්‍ය කාබනික ද්‍රව්‍ය වේ.",
+"<b>මේදයේ දියවන</b>: A, D, E, K. <b>ජලයේ දියවන</b>: B කාණ්ඩය සහ C (ගබඩා නොවේ, දිනපතා අවශ්‍යයි).",
+"A ඌනතාව: රාත්‍රී අන්ධභාවය. D: රිකට්ස්. C: ස්කර්වි (විදුරුමස්වලින් ලේ ගැලීම). K: රුධිරය කැටි ගැසීම ප්‍රමාද වීම. B₁: බෙරිබෙරි."
+],
+"s10-2-1": [
+"<b>දුර</b> යනු ගමන් කළ මාර්ගයේ මුළු දිගයි. එයට විශාලත්වය පමණක් ඇත (අදිශයකි).",
+"<b>විස්ථාපනය</b> යනු ආරම්භයේ සිට අවසානය දක්වා දී ඇති දිශාවට ඇති සරල රේඛීය දුරයි. එයට විශාලත්වය සහ දිශාව ඇත (දෛශිකයකි).",
+"ඔබ පථයක් වටා ඇවිද නැවත පැමිණියහොත් දුර විශාල නමුත් විස්ථාපනය ශුන්‍යයි."
+],
+"s10-2-2": [
+"<b>වේගය</b> යනු ඒකක කාලයකදී ගමන් කළ දුරයි.",
+"සාමාන්‍ය වේගය = මුළු දුර ÷ මුළු කාලය. ඒකකය: m s⁻¹ (km h⁻¹ ද).",
+"වේගමානය එම මොහොතේ වේගය (ක්ෂණික වේගය) පෙන්වයි.",
+"km h⁻¹ m s⁻¹ බවට හැරවීමට 1000 න් ගුණ කර 3600 න් බෙදන්න (÷ 3.6)."
+],
+"s10-2-3": [
+"<b>ප්‍රවේගය</b> යනු ඒකක කාලයකදී විස්ථාපනයයි: සඳහන් දිශාවක වේගය. එය දෛශිකයකි.",
+"ප්‍රවේගය = විස්ථාපනය ÷ කාලය, ඒකකය m s⁻¹, දිශාවක් සමඟ (උදා. උතුරට 5 m s⁻¹).",
+"නියත වේගයෙන් වංගුවක් වටා යන මෝටර් රථයක ප්‍රවේගය වෙනස් වේ, මන්ද එහි දිශාව වෙනස් වන බැවිනි."
+],
+"s10-2-4": [
+"<b>ත්වරණය</b> යනු ඒකක කාලයකදී ප්‍රවේගයේ වෙනසයි.",
+"a = (v − u) ÷ t, මෙහි u ආරම්භක ප්‍රවේගය ද v අවසාන ප්‍රවේගය ද වේ. ඒකකය: m s⁻².",
+"වේගය අඩු වීම සෘණ ත්වරණයකි (මන්දනය).",
+"චලිත සමීකරණ: v = u + at සහ s = ut + ½at²."
+],
+"s10-2-5": [
+"විස්ථාපන–කාල ප්‍රස්තාරයක <b>අනුක්‍රමණය</b> (බෑවුම) ප්‍රවේගයයි.",
+"තිරස් රේඛාවක්: නිශ්චලව. සරල ආනත රේඛාවක්: ඒකාකාර ප්‍රවේගය.",
+"වඩ වඩා බෑවුම් වන වක්‍රයක්: වේගය වැඩි වේ. වඩ වඩා තිරස් වන වක්‍රයක්: වේගය අඩු වේ."
+],
+"s10-2-6": [
+"ප්‍රවේග–කාල ප්‍රස්තාරයක <b>අනුක්‍රමණය</b> ත්වරණයයි.",
+"<b>ප්‍රස්තාරය යට වර්ගඵලය</b> විස්ථාපනයයි.",
+"තිරස් රේඛාව: ඒකාකාර ප්‍රවේගය. ඉහළට ආනත: ඒකාකාර ත්වරණය. පහළට ආනත: ඒකාකාර මන්දනය."
+],
+"s10-2-7": [
+"නිදහසේ වැටෙන වස්තු (වායු ප්‍රතිරෝධය නැතිව) එකම ශීඝ්‍රතාවයකින් වේගවත් වේ: <b>g ≈ 10 m s⁻²</b> (9.8 m s⁻²).",
+"රික්තයක පිහාටුවක් සහ කාසියක් එකට වැටේ. වාතයේ වායු ප්‍රතිරෝධය පිහාටුව මන්දගාමී කරයි.",
+"නිශ්චලතාවයේ සිට වැටෙන වස්තුවක් සඳහා: v = gt සහ h = ½gt²."
+],
+"s10-3-1": [
+"පරමාණුවට ප්‍රෝටෝන (+) සහ නියුට්‍රෝන (ආරෝපණ නැති) සහිත කුඩා, බර <b>න්‍යෂ්ටියක්</b> ඇත. ඉලෙක්ට්‍රෝන (−) කවචවල ඒ වටා චලනය වේ.",
+"රදෆර්ඩ් න්‍යෂ්ටිය පෙන්වූ අතර, බෝර් ඉලෙක්ට්‍රෝන සූර්යයා වටා ග්‍රහලෝක මෙන් නියත ශක්ති මට්ටම්වල (කවචවල) ස්ථාපිත කළේය.",
+"<b>පරමාණුක ක්‍රමාංකය Z</b> = ප්‍රෝටෝන ගණන. <b>ස්කන්ධ ක්‍රමාංකය A</b> = ප්‍රෝටෝන + නියුට්‍රෝන. උදාසීන පරමාණුවක ප්‍රෝටෝන තරම්ම ඉලෙක්ට්‍රෝන ඇත."
+],
+"s10-3-2": [
+"ඉලෙක්ට්‍රෝන ඇතුළේ සිට කවච පුරවයි: පළමු කවචයට 2 ක්, දෙවැන්නට 8 ක්, තෙවැන්නට 8 ක් (පළමු මූලද්‍රව්‍ය 20 සඳහා).",
+"උදා: Na (Z = 11) 2, 8, 1 වේ. Cl (Z = 17) 2, 8, 7 වේ. Ca (Z = 20) 2, 8, 8, 2 වේ.",
+"බාහිරම කවචයේ ඉලෙක්ට්‍රෝන (<b>සංයුජතා ඉලෙක්ට්‍රෝන</b>) මූලද්‍රව්‍යයක් ප්‍රතික්‍රියා කරන ආකාරය තීරණය කරයි."
+],
+"s10-3-3": [
+"මූලද්‍රව්‍ය වැඩි වන පරමාණුක ක්‍රමාංක අනුපිළිවෙළට සකසා ඇත.",
+"තිරස් පේළි <b>ආවර්ත</b> වේ: ආවර්ත අංකය = ඉලෙක්ට්‍රෝන කවච ගණන.",
+"සිරස් තීරු <b>කාණ්ඩ</b> වේ: කාණ්ඩයක මූලද්‍රව්‍යවලට සමාන බාහිර ඉලෙක්ට්‍රෝන ගණනක් සහ සමාන ගුණ ඇත.",
+"මෙන්ඩලීෆ් පරමාණුක ස්කන්ධය අනුව මූලද්‍රව්‍ය සකසා, තවම සොයා නොගත් මූලද්‍රව්‍ය සඳහා හිඩැස් තැබීය."
+],
+"s10-3-4": [
+"<b>සමස්ථානික</b> යනු එකම මූලද්‍රව්‍යයේ (සමාන ප්‍රෝටෝන) වෙනස් නියුට්‍රෝන ගණන් සහිත, එනම් වෙනස් ස්කන්ධ ක්‍රමාංක සහිත පරමාණු වේ.",
+"උදා: කාබන්-12, කාබන්-13 සහ කාබන්-14; හයිඩ්‍රජන්, ඩියුටීරියම් සහ ට්‍රිටියම්.",
+"සමස්ථානිකවලට සමාන රසායනික ගුණ ඇත. සමහර ඒවා විකිරණශීලී වන අතර වෛද්‍ය විද්‍යාවේ, කාල නිර්ණයේ (C-14) සහ බලශක්තියේ භාවිත වේ."
+],
+"s10-3-5": [
+"ආවර්තයක් හරහා (වමේ සිට දකුණට) ලෝහමය ලක්ෂණ අඩු වන අතර පරමාණු කුඩා වේ.",
+"1 කාණ්ඩයේ (ක්ෂාර ලෝහ) පහළට ප්‍රතික්‍රියාශීලීත්වය වැඩි වේ: K, Na ට වඩා ද Na, Li ට වඩා ද ප්‍රබලව ප්‍රතික්‍රියා කරයි.",
+"17 කාණ්ඩයේ (හැලජන) පහළට ප්‍රතික්‍රියාශීලීත්වය අඩු වේ: F > Cl > Br. 18 කාණ්ඩයේ වායු කිසිසේත් ප්‍රතික්‍රියා නොකරයි."
+],
+"s10-3-6": [
+"<b>ලෝහ</b>: දිලිසෙන, තාපය හා විදුලිය හොඳින් සන්නයනය කරන, ආඝාතවර්ධ්‍ය සහ තන්‍ය, සාමාන්‍යයෙන් ඉහළ ද්‍රවාංක. ඒවා ධන අයන සාදයි.",
+"<b>අලෝහ</b>: අඳුරු, දුර්වල සන්නායක (මිනිරන් හැර), ඝන විට බිඳෙනසුලු. ඒවා සෘණ අයන සාදයි හෝ ඉලෙක්ට්‍රෝන හවුලේ තබා ගනී.",
+"<b>ලෝහාලෝහ</b> (B, Si) දෙකේම ගුණ දරයි. සිලිකන් ඉලෙක්ට්‍රොනික විද්‍යාවේ භාවිත වන අර්ධ සන්නායකයකි."
+],
+"s10-3-7": [
+"<b>සංයුජතාව</b> යනු මූලද්‍රව්‍යයක සංයෝජන හැකියාවයි: බොහෝ විට පරමාණුවක් දෙන, ගන්නා හෝ හවුලේ තබා ගන්නා ඉලෙක්ට්‍රෝන ගණන.",
+"සූත්‍රයක් ලිවීමට සංයුජතා මාරු කර (හරස් ක්‍රමය) සරල කරන්න: Al (3) සහ O (2) → Al₂O₃.",
+"මූලක කාණ්ඩයක් ලෙස ක්‍රියා කරයි: OH⁻ (1), NO₃⁻ (1), SO₄²⁻ (2), CO₃²⁻ (2), NH₄⁺ (1). උදා: Ca(OH)₂."
+],
+"s10-4-1": [
+"<b>බලයක්</b> යනු තල්ලුවක් හෝ ඇදීමකි. එයට චලිතය ආරම්භ කිරීමට හෝ නැවැත්වීමට, වේගය හෝ දිශාව වෙනස් කිරීමට, හෝ හැඩය වෙනස් කිරීමට හැකිය. ඒකකය: නිව්ටනය (N).",
+"තුලිත බල එකිනෙක අවලංගු කරයි: චලිතය වෙනස් නොවේ. අසමතුලිත බල චලිතය වෙනස් කරන සම්ප්‍රයුක්තයක් ලබා දෙයි.",
+"<b>නිව්ටන්ගේ පළමු නියමය</b>: සම්ප්‍රයුක්ත බලයක් ක්‍රියා නොකරන තුරු වස්තුවක් නිශ්චලව හෝ නියත ප්‍රවේගයෙන් චලනය වෙමින් පවතී. මෙම ප්‍රවණතාව <b>අවස්ථිතිය</b> වේ.",
+"මෝටර් රථය හදිසියේ නතර වූ විට ඔබේ සිරුර දිගටම චලනය වන බැවින් ආසන පටි ඔබව ආරක්ෂා කරයි."
+],
+"s10-4-2": [
+"වස්තුවක ත්වරණය සම්ප්‍රයුක්ත බලයට අනුලෝමව ද එහි ස්කන්ධයට ප්‍රතිලෝමව ද සමානුපාතික වේ.",
+"<b>F = m a</b>. නිව්ටනයක් යනු 1 kg කට 1 m s⁻² ත්වරණයක් ලබා දෙන බලයයි.",
+"එකම ත්වරණය ලබා ගැනීමට පටවන ලද ලොරියකට හිස් ලොරියකට වඩා විශාල බලයක් අවශ්‍යයි."
+],
+"s10-4-3": [
+"සෑම ක්‍රියාවකටම සමාන හා ප්‍රතිවිරුද්ධ ප්‍රතික්‍රියාවක් ඇත.",
+"බල දෙක <b>වෙනස්</b> වස්තු මත ක්‍රියා කරන බැවින් ඒවා එකිනෙක අවලංගු නොකරයි.",
+"උදා: රොකට්ටුවක් වායුව පහළට තල්ලු කරන අතර වායුව රොකට්ටුව ඉහළට තල්ලු කරයි; පිහිනන විට ඔබ ජලය පසුපසට තල්ලු කර ඉදිරියට යයි."
+],
+"s10-4-4": [
+"<b>ගම්‍යතාව</b> = ස්කන්ධය × ප්‍රවේගය, p = m v. ඒකකය: kg m s⁻¹. එය දෛශිකයකි.",
+"බර ලොරියකට සහ වේගවත් උණ්ඩයකට යන දෙකටම විශාල ගම්‍යතාවක් තිබිය හැකිය.",
+"සම්ප්‍රයුක්ත බලය ගම්‍යතාව වෙනස් වීමේ ශීඝ්‍රතාවට සමාන වේ: F = (mv − mu) ÷ t. සෙමින් නැවතීම (වායු බෑග, වැලි වළවල්) යනු කුඩා බලයකි."
+],
+"s10-4-5": [
+"<b>ස්කන්ධය</b> යනු වස්තුවක ඇති පදාර්ථ ප්‍රමාණයයි (kg). එය ස්ථානයෙන් ස්ථානයට වෙනස් නොවේ.",
+"<b>බර</b> යනු වස්තුවක් මත ගුරුත්ව බලයයි: W = m g (N). එය දුනු තරාදියකින් මනිනු ලැබේ.",
+"චන්ද්‍රයා මත g ආසන්න වශයෙන් 1.6 m s⁻² වන බැවින් ඔබේ බර හයෙන් එකක් පමණ වේ, නමුත් ස්කන්ධය එලෙසම පවතී."
+],
+"s10-5-1": [
+"<b>ඝර්ෂණය</b> යනු ස්පර්ශව ඇති පෘෂ්ඨ දෙකක් අතර චලිතයට විරුද්ධ වන බලයයි.",
+"සිනිඳු ලෙස පෙනෙන පෘෂ්ඨවල පවා එකිනෙකට පැටලෙන කුඩා උස්පහත් ඇත.",
+"ඝර්ෂණය පෘෂ්ඨය දිගේ, වස්තුව චලනය වන හෝ චලනය වීමට තැත් කරන දිශාවට ප්‍රතිවිරුද්ධව ක්‍රියා කරයි."
+],
+"s10-5-2": [
+"වස්තුව චලනය නොවන අතරතුර <b>ස්ථිතික ඝර්ෂණය</b> තල්ලුවට සමාන වන තෙක් වැඩි වේ.",
+"චලනය වීමට මොහොතකට පෙර ඇති උපරිම ස්ථිතික ඝර්ෂණය <b>සීමාකාරී ඝර්ෂණයයි</b>.",
+"චලනය වූ පසු <b>ගතික ඝර්ෂණය</b> ක්‍රියා කරයි. එය සීමාකාරී ඝර්ෂණයට වඩා මඳක් අඩු ය."
+],
+"s10-5-3": [
+"සීමාකාරී ඝර්ෂණය <b>පෘෂ්ඨවල ස්වභාවය</b> මත රඳා පවතී: රළු පෘෂ්ඨ වැඩි ඝර්ෂණයක් දෙයි.",
+"එය <b>අභිලම්බ ප්‍රතික්‍රියාව</b> (පෘෂ්ඨ එකිනෙකට තද වන ප්‍රමාණය) සමඟ වැඩි වේ.",
+"එය ස්පර්ශ වර්ගඵලය මත රඳා <b>නොපවතී</b>."
+],
+"s10-5-4": [
+"ප්‍රයෝජනවත්: ඇවිදීම, තිරිංග, ටයර් ග්‍රහණය, ලිවීම, දේවල් අල්ලා ගැනීම, ගිනිකූරු දැල්වීම.",
+"ගැටලු: යන්ත්‍ර කොටස් ගෙවී යාම, තාපය ලෙස ශක්තිය නාස්ති වීම, අඩු කාර්යක්ෂමතාව.",
+"ලිහිසි (තෙල්, ග්‍රීස්), බෝල බෙයාරිං, සිනිඳු පෘෂ්ඨ සහ ධාරා රේඛීය හැඩ මගින් ඝර්ෂණය අඩු කරන්න. කට්ට සහ රළු පතුල් මගින් එය වැඩි කරන්න."
+],
+"s10-6-1": [
+"<b>සෛලය</b> ජීවයේ මූලික ව්‍යුහාත්මක හා කෘත්‍යමය ඒකකයයි.",
+"රොබට් හුක් කිරල “සෛල” නිරීක්ෂණය කළේය (1665). ෂ්ලයිඩන් සහ ෂ්වාන් <b>සෛල වාදය</b> ඉදිරිපත් කළහ; සෛල සෑදෙන්නේ සෛලවලින් පමණක් බව වර්කෝ එකතු කළේය.",
+"සෛල වාදය: සියලු ජීවීන් සෛලවලින් සෑදී ඇත; සෛලය ජීවයේ ඒකකයයි; සියලු සෛල පවතින සෛලවලින් සෑදේ."
+],
+"s10-6-2": [
+"දෙකෙහිම සෛල පටලය, සෛලප්ලාස්මය, න්‍යෂ්ටිය, මයිටොකොන්ඩ්‍රියා සහ රයිබොසෝම ඇත.",
+"ශාක සෛලවල පමණක් <b>සෛල බිත්තිය</b> (සෙලියුලෝස්), <b>හරිතලව</b> සහ විශාල මධ්‍ය <b>රික්තකය</b> ඇත.",
+"සත්ත්ව සෛලවල තාරකකේන්ද්‍ර ඇති අතර සාමාන්‍යයෙන් වඩා වටකුරු හා කුඩා ය."
+],
+"s10-6-3": [
+"<b>න්‍යෂ්ටිය</b>: සෛලය පාලනය කරයි, DNA දරයි. <b>මයිටොකොන්ඩ්‍රියා</b>: ස්වායු ශ්වසනයෙන් ශක්තිය (ATP) නිදහස් කරයි.",
+"<b>හරිතලව</b>: ප්‍රභාසංශ්ලේෂණය. <b>රයිබොසෝම</b>: ප්‍රෝටීන සාදයි. <b>අන්තඃප්ලාස්මීය ජාලිකාව</b>: සෛලය තුළ ප්‍රවාහනය. <b>ගොල්ගි දේහය</b>: ඇසුරුම් කර ස්‍රාවය කරයි.",
+"<b>සෛල පටලය</b>: වරණීය පාරගම්‍ය, ඇතුළු වන සහ පිටවන දේ පාලනය කරයි. <b>රික්තකය</b>: සෛල යුෂ ගබඩා කර සෛලය ශක්තිමත්ව තබයි."
+],
+"s10-6-4": [
+"ජීවීන් <b>සෛල විභාජනය</b> මගින් නව සෛල සාදමින් වර්ධනය වේ.",
+"<b>අනුනනය</b> එකම වර්ණදේහ ගණනක් සහිත සර්වසම සෛල දෙකක් සාදයි: වර්ධනය, අලුත්වැඩියාව සහ අලිංගික ප්‍රජනනය සඳහා.",
+"<b>ඌනනය</b> අඩක් වර්ණදේහ සහිත සෛල හතරක් සාදයි: ජන්මාණු (ලිංගික සෛල)."
+],
+"s10-7-1": [
+"පරමාණු ග්‍රෑම්වලින් කිරීමට තරම් බර නැති බැවින් අපි ඒවා සම්මතයක් සමඟ සසඳමු: කාබන්-12 පරමාණුවක ස්කන්ධයෙන් දොළොස්වෙන් පංගුව.",
+"<b>සාපේක්ෂ පරමාණුක ස්කන්ධය (Ar)</b> = එක් පරමාණුවක ස්කන්ධය ÷ (C-12 පරමාණුවක ස්කන්ධයෙන් 1/12). එයට ඒකකයක් නැත.",
+"උදා: H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, Cl = 35.5, Ca = 40."
+],
+"s10-7-2": [
+"<b>සාපේක්ෂ අණුක ස්කන්ධය (Mr)</b> යනු සූත්‍රයේ සියලු පරමාණුවල සාපේක්ෂ පරමාණුක ස්කන්ධවල එකතුවයි.",
+"H₂O: 2 × 1 + 16 = 18. CO₂: 12 + 2 × 16 = 44.",
+"අයනික සංයෝග සඳහා එය සාපේක්ෂ සූත්‍ර ස්කන්ධය ලෙස හැඳින්වේ: NaCl = 23 + 35.5 = 58.5."
+],
+"s10-7-3": [
+"<b>ඇවගාඩ්‍රෝ නියතය</b> 6.022 × 10²³ කි. එය කාබන්-12 ග්‍රෑම් 12 ක ඇති පරමාණු ගණනයි.",
+"ඕනෑම ද්‍රව්‍යයක මෙම අංශු ගණනට එහි Ar හෝ Mr ට සමාන ග්‍රෑම් ස්කන්ධයක් ඇත.",
+"උදා: ජල අණු 6.022 × 10²³ ක බර ග්‍රෑම් 18 කි."
+],
+"s10-7-4": [
+"<b>මවුලයක්</b> යනු අංශු 6.022 × 10²³ ක් අඩංගු ද්‍රව්‍ය ප්‍රමාණයයි.",
+"<b>මවුලික ස්කන්ධය</b> = මවුලයක ග්‍රෑම් ස්කන්ධය (g mol⁻¹), සංඛ්‍යාත්මකව Ar හෝ Mr ට සමාන ය.",
+"මවුල ගණන n = ස්කන්ධය (g) ÷ මවුලික ස්කන්ධය. අංශු ගණන = n × 6.022 × 10²³."
+],
+"s10-8-1": [
+"සියලු ජීවීන් එක් සෛලයකින් (ඒකසෛලික, උදා. ඇමීබා, පැරමීසියම්) හෝ සෛල රාශියකින් (බහුසෛලික) සෑදී ඇත.",
+"බහුසෛලික ජීවීන්හි: සෛල → පටක → ඉන්ද්‍රිය → පද්ධති → ජීවියා.",
+"<b>පෝෂණය</b>: ස්වයංපෝෂීන් (ශාක) ප්‍රභාසංශ්ලේෂණයෙන් තම ආහාර සාදා ගනී; විෂමපෝෂීන් (සතුන්, දිලීර) සූදානම් ආහාර ලබා ගනී."
+],
+"s10-8-2": [
+"<b>ශ්වසනය</b> සෑම ජීවී සෛලයකම ආහාරවලින් ශක්තිය නිදහස් කරයි. ස්වායු: ග්ලූකෝස් + ඔක්සිජන් → කාබන් ඩයොක්සයිඩ් + ජලය + ශක්තිය.",
+"නිර්වායු ශ්වසනය (ඔක්සිජන් නැතිව) අඩු ශක්තියක් නිදහස් කරයි: යීස්ට් එතනෝල් සහ CO₂ සාදයි; පේශි ලැක්ටික් අම්ලය සාදයි.",
+"<b>බහිස්‍රාවය</b> ශරීරයේ රසායනික ප්‍රතික්‍රියාවලින් සෑදෙන අපද්‍රව්‍ය ඉවත් කරයි: CO₂ (පෙනහළු), යූරියා (වකුගඩු), දහඩිය (සම)."
+],
+"s10-8-3": [
+"<b>උත්තේජනය</b>: ජීවීන් වෙනස්කම් (උත්තේජක) හඳුනාගෙන ප්‍රතිචාර දක්වයි. ශාක ආලෝකය දෙසට වර්ධනය වේ (ප්‍රභානුවර්තනය).",
+"සතුන් ස්නායු පද්ධතිය සහ හෝමෝන මගින් සමායෝජනය කරයි.",
+"<b>චලනය</b>: සතුන් තැනින් තැනට ගමන් කරයි; ශාක කොටස් චලනය කරයි (නිදිකුම්බා කොළ ස්පර්ශ කළ විට හැකිළේ)."
+],
+"s10-8-4": [
+"<b>ප්‍රජනනය</b> නව පුද්ගලයන් සාදයි: අලිංගික (එක් දෙමාපියෙක්, සර්වසම දරුවන්) හෝ ලිංගික (දෙමාපියන් දෙදෙනෙක්, ජන්මාණු සංයෝජනය).",
+"<b>වර්ධනය</b> යනු නව සෛල සෑදීමෙන් ප්‍රමාණයේ හෝ වියළි ස්කන්ධයේ ස්ථිර වැඩිවීමකි.",
+"<b>විකසනය</b> යනු ජීවියා පරිණත වන විට ආකෘතියේ සහ කෘත්‍යයේ වෙනස්වීමයි (උදා. බිත්තරය → කීටයා → පිලවා → සමනලයා)."
+],
+"s10-9-1": [
+"<b>සම්ප්‍රයුක්තය</b> යනු එකට ක්‍රියා කරන සියලු බලවලට සමාන ප්‍රතිඵලයක් ඇති තනි බලයයි.",
+"එකම රේඛාවේ එකම දිශාවට ඇති බල එකතු වේ.",
+"ප්‍රතිවිරුද්ධ දිශාවලට නම් අඩු කරන්න: සම්ප්‍රයුක්තය විශාල බලයේ දිශාවට ක්‍රියා කරයි."
+],
+"s10-9-2": [
+"සමාන දිශාවේ සමාන්තර බල දෙකක සම්ප්‍රයුක්තය = ඒවායේ එකතුව වන අතර එය ඒවාට සමාන්තර ය.",
+"එය විශාල බලයට ආසන්න ලක්ෂ්‍යයක ක්‍රියා කරන අතර, එම ලක්ෂ්‍යය වටා F₁ × d₁ = F₂ × d₂ වේ.",
+"උදා: පොල්ලක් මත බරක් රැගෙන යන දෙදෙනෙකු බර මැද නොමැති නම් එය අසමානව බෙදා ගනී."
+],
+"s10-9-3": [
+"කෝණයක ඇති බල දෙකක් සඳහා <b>සමාන්තරාස්‍ර නියමය</b> භාවිත කරන්න: දෙකම එක් ලක්ෂ්‍යයක සිට සමාන්තරාස්‍රයක පාද දෙකක් ලෙස අඳින්න.",
+"එම ලක්ෂ්‍යයේ සිට ඇති විකර්ණය විශාලත්වයෙන් හා දිශාවෙන් සම්ප්‍රයුක්තයයි.",
+"90° දී R = √(F₁² + F₂²). කෝණය කුඩා වන තරමට සම්ප්‍රයුක්තය විශාල වේ."
+],
+"s10-10-1": [
+"පරමාණු පූර්ණ බාහිර කවචයක් (උච්ච වායුවක් මෙන්) ලබා ගැනීමට බන්ධනය වේ.",
+"ලෝහ පරමාණුවක් අලෝහ පරමාණුවකට ඉලෙක්ට්‍රෝන <b>ලබා දෙයි</b>. ලෝහය ධන අයනයක් ද, අලෝහය සෘණ අයනයක් ද වේ.",
+"ප්‍රතිවිරුද්ධ ආරෝපිත අයන අතර ප්‍රබල ආකර්ෂණය <b>අයනික බන්ධනයකි</b>. අයනික සංයෝග NaCl වැනි දැවැන්ත දැලිස් සාදයි."
+],
+"s10-10-2": [
+"අලෝහ පරමාණු බාහිර කවච පුරවා ගැනීමට ඉලෙක්ට්‍රෝන යුගල <b>හවුලේ තබා ගනී</b>. සෑම හවුල් යුගලයක්ම එක් සහසංයුජ බන්ධනයකි.",
+"ඒක බන්ධනය: H₂, Cl₂, H₂O, CH₄. ද්විත්ව බන්ධනය: O₂, CO₂. ත්‍රිත්ව බන්ධනය: N₂.",
+"සහසංයුජ ද්‍රව්‍ය සාමාන්‍යයෙන් අඩු ද්‍රවාංක සහිත අණු වේ; දියමන්ති සහ මිනිරන් දැවැන්ත සහසංයුජ දැලිස් වේ."
+],
+"s10-10-3": [
+"වෙනස් පරමාණු දෙකක් ඉලෙක්ට්‍රෝන හවුලේ තබා ගන්නා විට වැඩි විද්‍යුත් සෘණතාවක් ඇති පරමාණුව ඒවා ළඟට අදියි: බන්ධනය <b>ධ්‍රැවීය</b> වේ (δ+ සහ δ−).",
+"අණු අතර බල (අන්තර් අණුක බල) අණු තුළ ඇති බන්ධනවලට වඩා දුර්වල ය. ජල අණු අතර හයිඩ්‍රජන් බන්ධන ප්‍රබල උදාහරණයකි.",
+"ප්‍රබල අන්තර් අණුක බල යනු ඉහළ තාපාංකයි: ජලය කුඩා අණුවක් වුවද 100 °C දී නටයි."
+],
+"s10-10-4": [
+"<b>අයනික</b>: ඉහළ ද්‍රවාංක සහ තාපාංක, සාමාන්‍යයෙන් ජලයේ දිය වේ, දියවූ හෝ ද්‍රාවිත විට විදුලිය සන්නයනය කරයි (අයන චලනය විය හැක), ඝන ලෙස නොවේ.",
+"<b>සහසංයුජ අණු</b>: අඩු ද්‍රවාංක සහ තාපාංක, බොහොමයක් ද්‍රව හෝ වායු ය, සාමාන්‍යයෙන් විදුලිය සන්නයනය නොකරයි.",
+"මිනිරන් සහසංයුජ වුවද එහි ස්තර අතර නිදහස් ඉලෙක්ට්‍රෝන ඇති බැවින් විදුලිය සන්නයනය කරයි."
+],
+"s10-11-1": [
+"ලක්ෂ්‍යයක් වටා බලයක භ්‍රමණ ආචරණය එහි <b>ඝූර්ණයයි</b>: ඝූර්ණය = බලය × ආධාරකයේ සිට ලම්බ දුර. ඒකකය: N m.",
+"කුඩා බලයකින් විශාල ඝූර්ණයක් ලැබෙන පරිදි දොර හසුර සරනේරුවලින් දුරින් ඇත.",
+"ඝූර්ණ මූලධර්මය: තුලිත විට, මුළු දක්ෂිණාවර්ත ඝූර්ණය = මුළු වාමාවර්ත ඝූර්ණය."
+],
+"s10-11-2": [
+"<b>යුග්මයක්</b> යනු එකම රේඛාවේ ක්‍රියා නොකරන සමාන, ප්‍රතිවිරුද්ධ, සමාන්තර බල දෙකකි.",
+"යුග්මයක් වස්තුවක් කරකවයි පමණි; එය ගමන් නොකරවයි. යුග්මයේ ඝූර්ණය = එක් බලයක් × ඒවා අතර ලම්බ දුර.",
+"උදා: සුක්කානම කරකැවීම, කරාමයක්, ඉස්කුරුප්පු නියනක්, බෝතල් මූඩියක් විවෘත කිරීම."
+],
+"s10-12-1": [
+"වස්තුවක් මත සම්ප්‍රයුක්ත බලය සහ සම්ප්‍රයුක්ත ඝූර්ණය දෙකම ශුන්‍ය වූ විට එය <b>සමතුලිතතාවයේ</b> ඇත.",
+"බල දෙකක් යටතේ, ඒවා විශාලත්වයෙන් සමාන, දිශාවෙන් ප්‍රතිවිරුද්ධ සහ එකම රේඛාවේ විය යුතුය.",
+"උදා: නූලක එල්ලෙන ලාම්පුවක්: ඉහළට ආතතිය පහළට බරට සමාන ය."
+],
+"s10-12-2": [
+"සමතුලිත ඒකතලීය සමාන්තර බල තුනක් සඳහා: ඉහළට බලවල එකතුව = පහළට බලවල එකතුව.",
+"එසේම ඕනෑම ලක්ෂ්‍යයක් වටා ඝූර්ණ තුලනය වේ.",
+"උදා: බරක් සහිත ආධාරක දෙකක් මත ලෑල්ලක්; දුනු තරාදි දෙකකින් අල්ලා ඇති මීටර කෝදුවක්."
+],
+"s10-12-3": [
+"සමතුලිත සමාන්තර නොවන බල තුනක් සියල්ලම එක් ලක්ෂ්‍යයක් හරහා යා යුතුය (සංගාමී වේ).",
+"ඒවායින් ඕනෑම දෙකක සම්ප්‍රයුක්තය තුන්වැන්නට සමාන හා ප්‍රතිවිරුද්ධ වේ.",
+"හිසෙන් වලිගයට ඇඳ ඇති විට බල තුන සංවෘත ත්‍රිකෝණයක් සාදයි (බල ත්‍රිකෝණය)."
+],
+"s10-13-1": [
+"<b>වර්ගීකරණය</b> පොදු ලක්ෂණ අනුව ජීවීන් කාණ්ඩ කරයි. එය අධ්‍යයනය පහසු කරන අතර ඔවුන් අතර සම්බන්ධතා පෙන්වයි.",
+"කෘත්‍රිම වර්ගීකරණය පහසු ලක්ෂණ කිහිපයක් (වාසස්ථානය, පාද) භාවිත කරයි. ස්වාභාවික වර්ගීකරණය බොහෝ ලක්ෂණ සහ පරිණාමීය සම්බන්ධතා භාවිත කරයි.",
+"මට්ටම් (ටැක්සා): වසම, රාජධානිය, වංශය/කොට්ඨාසය, වර්ගය, ගෝත්‍රය, කුලය, ගණය, විශේෂය."
+],
+"s10-13-2": [
+"කාල් වූස් (1990) ජීවය වසම් තුනකට බෙදීය: <b>ආකියා</b>, <b>බැක්ටීරියා</b> සහ <b>යුකැරියා</b>.",
+"ආකියා සහ බැක්ටීරියා ප්‍රාග්න්‍යෂ්ටිකයන් ය (සත්‍ය න්‍යෂ්ටියක් නැත). යුකැරියාවේ සෛලවල න්‍යෂ්ටියක් ඇත.",
+"යුකැරියාවට රාජධානි හතරක් ඇත: ප්‍රොටිස්ටා, දිලීර (ෆංගයි), ප්ලාන්ටේ සහ ඇනිමේලියා."
+],
+"s10-13-3": [
+"පුෂ්ප රහිත, බීජ රහිත ශාක: පාසි (සත්‍ය මුල් නැත) සහ මීවන (මුල්, කඳ, කොළ සහ සනාල පටක සහිත). ඒවා බීජාණු මගින් ප්‍රජනනය කරයි.",
+"විවෘත බීජක (උදා. පයිනස්, සයිකස්) පලතුරක් තුළ නොවන නිරාවරණ බීජ ඇත.",
+"සපුෂ්ප ශාක (ආවෘත බීජක) පලතුරු තුළ බීජ ඇත. <b>ඒකබීජපත්‍රී</b>: එක් බීජපත්‍රයක්, සමාන්තර නාරටි, තන්තුමය මුල්. <b>ද්විබීජපත්‍රී</b>: බීජපත්‍ර දෙකක්, ජාලාකාර නාරටි, මුදුන් මුල."
+],
+"s10-13-4": [
+"අපෘෂ්ඨවංශීන්ට කොඳු ඇටයක් නැත: උදා. නිඩාරියා (හයිඩ්‍රා), පැතලි පණුවන්, ඇනලිඩා (ගැඩවිලා), මොලුස්කා (ගොළුබෙල්ලා), ආත්‍රපෝඩා (කෘමීන්, කකුළුවන්), එකයිනොඩර්මාටා (තරු මාළුවා).",
+"පෘෂ්ඨවංශීන්ට (කෝඩේටා වංශය) කොඳු ඇටයක් ඇත: මත්ස්‍යයින්, උභයජීවීන්, උරගයින්, පක්ෂීන්, ක්ෂීරපායීන්.",
+"ක්ෂීරපායීන්ට රෝම ඇත, පැටවුන්ට කිරි දෙයි, (බොහෝ විට) සජීවී පැටවුන් බිහි කරයි."
+],
+"s10-13-5": [
+"සෑම විශේෂයකටම කොටස් දෙකක විද්‍යාත්මක නාමයක් ඇත: <b>ගණය විශේෂය</b>, කැරොලස් ලිනේයස් විසින් හඳුන්වා දෙන ලදී.",
+"ගණය ලොකු අකුරකින් ද විශේෂය කුඩා අකුරකින් ද ආරම්භ වේ. ඇල අකුරින් මුද්‍රණය කරන්න, අතින් ලියන විට එක් එක් වචනය යටින් ඉරක් අඳින්න.",
+"උදා: මිනිසා <i>Homo sapiens</i>; පොල් <i>Cocos nucifera</i>; වී <i>Oryza sativa</i>."
+],
+"s10-14-1": [
+"බොහෝ ශාක මව් ශාකයේ කොටසකින් නව ශාක වවයි: මෙය <b>වර්ධක ප්‍රචාරණයයි</b>. තරුණ ශාක මව් ශාකයට සමාන ය.",
+"ස්වාභාවික: කඳ ආකන්ද (අල), රයිසෝම (ඉඟුරු), බල්බ (ළූණු), ධාවක (ගොටුකොළ), කොළ (අකපාන).",
+"කෘත්‍රිම: කැබලි, අතු බැඳීම, බද්ධ කිරීම සහ අංකුර බද්ධය, පටක රෝපණය. ඒවා ඉක්මනින් සමාන ශාක රාශියක් ලබා දී හොඳ ප්‍රභේද රකී."
+],
+"s10-14-2": [
+"පුෂ්පය ප්‍රජනක ඉන්ද්‍රියයි. <b>රේණු</b> (පරාගධානිය + සූත්‍රිකාව) පරාග සාදයි; <b>කාපලය</b> (කලංකය, කීලය, ඩිම්බකෝෂය) ඩිම්බ දරයි.",
+"<b>පරාගණය</b>: කෘමීන්, සුළඟ, ජලය හෝ පක්ෂීන් මගින් පරාග පරාගධානියේ සිට කලංකයට යයි.",
+"<b>සංසේචනය</b>: පරාග නාලයක් ඩිම්බය දක්වා වැඩී පුරුෂ ජන්මාණුව ඩිම්බ සෛලය සමඟ සංයෝජනය වේ. ඩිම්බය බීජය ද, ඩිම්බකෝෂය පලතුර ද වේ."
+],
+"s10-14-3": [
+"බීජයක් ප්‍රරෝහණය වීමට <b>ජලය, ඔක්සිජන් සහ සුදුසු උෂ්ණත්වයක්</b> අවශ්‍යයි.",
+"ජලය වර්ධනය වන කලලයට ගබඩා කළ ආහාර සීනි බවට බිඳ දමන එන්සයිම සක්‍රිය කරයි.",
+"මුලින්ම මූලාංකුරය (ළදරු මුල) ද, ඉන්පසු ප්‍රරෝහාංකුරය (ළදරු අංකුරය) ද එළියට එයි."
+],
+"s10-14-4": [
+"වෘෂණ ශුක්‍රාණු සහ ටෙස්ටොස්ටෙරෝන් හෝමෝනය සාදයි. ඩිම්බකෝෂ ඩිම්බ සහ ඊස්ට්‍රජන් හා ප්‍රොජෙස්ටරෝන් හෝමෝන සාදයි.",
+"<b>ඔසප් චක්‍රය</b> දින 28 ක් පමණ වේ: ගර්භාෂ ආස්තරය ඝන වේ, 14 වන දින පමණ ඩිම්බයක් නිදහස් වේ (ඩිම්බ මෝචනය), සංසේචනයක් නොවුවහොත් ආස්තරය බිඳී යයි (ඔසප් වීම).",
+"සංසේචනය ඩිම්බවාහිනියේ සිදු වේ; කලලය ගර්භාෂයේ වැඩී වැදෑමහ හරහා ආහාර සහ ඔක්සිජන් ලබා ගනී."
+],
+"s10-15-1": [
+"<b>පීඩනය</b> යනු ඒකක වර්ගඵලයක් මත ක්‍රියා කරන බලයයි: P = F ÷ A. ඒකකය: පැස්කල් (Pa) = N m⁻².",
+"තියුණු පිහියක කුඩා වර්ගඵලය විශාල පීඩනයක් දෙන බැවින් එය හොඳින් කපයි.",
+"ට්‍රැක්ටර් සහ අලින්ට පළල් පාද හෝ ටයර් ඇත: විශාල වර්ගඵලයක් කුඩා පීඩනයක් දෙන බැවින් ඒවා ගිලෙන්නේ නැත."
+],
+"s10-15-2": [
+"ද්‍රව පීඩනය ගැඹුර සහ ද්‍රවයේ ඝනත්වය සමඟ වැඩි වේ: <b>P = h ρ g</b>.",
+"දී ඇති ගැඹුරකදී එය සියලු දිශාවලට සමානව ක්‍රියා කරන අතර භාජනයේ හැඩය මත රඳා නොපවතී.",
+"වේලි බිත්ති පතුලේ ඝනකම වැඩි වන්නේ එබැවිනි."
+],
+"s10-15-3": [
+"සංවෘත ද්‍රවයකට යොදන පීඩනය ද්‍රවයේ සෑම කොටසකටම සමානව සම්ප්‍රේෂණය වේ.",
+"ද්‍රවස්ථිති මුද්‍රණ යන්ත්‍රයක කුඩා පිස්ටනයක් මත කුඩා බලයක් විශාල පිස්ටනයක් මත විශාල බලයක් දෙයි: F₂ = F₁ × A₂ ÷ A₁.",
+"යෙදීම්: ද්‍රවස්ථිති ජැක්, මෝටර් රථ තිරිංග, ද්‍රවස්ථිති එසවුම් සහ කැණීම් යන්ත්‍ර."
+],
+"s10-15-4": [
+"අප ඉහළින් ඇති වාතයේ බර <b>වායුගෝලීය පීඩනය</b> ඇති කරයි; මුහුදු මට්ටමේදී එය 100 000 Pa (වායුගෝලයක්) පමණ වේ.",
+"ඉහළ යන විට ඉහළින් ඇති වාතය අඩු බැවින් එය අඩු වේ.",
+"එය වායුපීඩනමානයකින් මනිනු ලැබේ. බීමේ බට, චූෂක කෝප්ප සහ සිරිංජ ක්‍රියා කරන්නේ වායු පීඩනය නිසා ය."
+],
+"s10-15-5": [
+"ද්‍රවයක් එහි ඇති වස්තුවක් ඉහළට තල්ලු කරයි: මෙය <b>උඩුකුරු තෙරපුමයි</b>. ජලයේදී වස්තුවක් සැහැල්ලු ලෙස පෙනේ.",
+"<b>ආකිමිඩීස් මූලධර්මය</b>: උඩුකුරු තෙරපුම = විස්ථාපිත ද්‍රවයේ බර.",
+"උඩුකුරු තෙරපුම එහි බරට සමාන වූ විට වස්තුවක් පාවේ. ද්‍රවයට වඩා අඩු ඝනත්වයක් ඇති වස්තු පාවේ; වැඩි ඝනත්ව ඇති ඒවා ගිලේ."
+],
+"s10-16-1": [
+"<b>භෞතික විපර්යාසයක්</b> නව ද්‍රව්‍යයක් නොසාදන අතර සාමාන්‍යයෙන් පහසුවෙන් ප්‍රතිවර්ත කළ හැකිය: ඉටි දිය වීම, ලුණු දිය වීම, ගල් කුඩු කිරීම.",
+"<b>රසායනික විපර්යාසයක්</b> නව ද්‍රව්‍ය සාදයි: දර දැවීම, යකඩ මලකඩ කෑම, ආහාර පිසීම.",
+"රසායනික විපර්යාසයක සලකුණු: වායුවක් පිට වීම, වර්ණ වෙනසක්, අවක්ෂේපයක් සෑදීම, තාපය හෝ ආලෝකය නිදහස් වීම හෝ අවශෝෂණය."
+],
+"s10-16-2": [
+"රසායනික සමීකරණයක් සූත්‍ර සමඟ ප්‍රතික්‍රියක → ඵල පෙන්වයි.",
+"පරමාණු නිර්මාණය හෝ විනාශ නොවන බැවින් <b>තුලිත සමීකරණයක</b> දෙපසම එක් එක් පරමාණුවේ සමාන ගණනක් ඇත.",
+"සූත්‍රවල ඉදිරියේ ඇති සංඛ්‍යා වෙනස් කරමින් තුලනය කරන්න, ඒවා තුළ ඇති කුඩා සංඛ්‍යා කිසිවිටෙක නොවේ."
+],
+"s10-16-3": [
+"<b>සංයෝජනය</b>: ද්‍රව්‍ය දෙකක් එකක් සාදයි. 2Mg + O₂ → 2MgO.",
+"<b>වියෝජනය</b>: එක් ද්‍රව්‍යයක් සරල ද්‍රව්‍යවලට බිඳේ. CaCO₃ → CaO + CO₂ (රත් කිරීමෙන්).",
+"<b>ඒක විස්ථාපනය</b>: වඩා ප්‍රතික්‍රියාශීලී මූලද්‍රව්‍යයක් අඩු ප්‍රතික්‍රියාශීලී එකක් ඉවත් කරයි. Zn + CuSO₄ → ZnSO₄ + Cu. <b>ද්විත්ව විස්ථාපනය</b>: අයන හවුල්කරුවන් මාරු කරයි, බොහෝ විට අවක්ෂේපයක් සාදයි. BaCl₂ + Na₂SO₄ → BaSO₄↓ + 2NaCl."
+],
+"s10-16-4": [
+"වාතය සමඟ: සෝඩියම් වහාම අඳුරු වේ; මැග්නීසියම් දීප්තිමත් සුදු දැල්ලකින් දැවේ; තඹ රත් කළ විට පමණක් සෙමින් අඳුරු වේ.",
+"ජලය සමඟ: Na සහ K ප්‍රචණ්ඩ ලෙස ප්‍රතික්‍රියා කර හයිඩ්‍රජන් සහ භස්මයක් ලබා දෙයි; Mg සීතල ජලය සමඟ ඉතා සෙමින් ද, හුමාලය සමඟ වේගයෙන් ද ප්‍රතික්‍රියා කරයි.",
+"තනුක අම්ල සමඟ: Mg > Zn > Fe හයිඩ්‍රජන් බුබුළු ලබා දෙයි (Mg සමඟ වේගවත්ම); තඹ ප්‍රතික්‍රියා නොකරයි."
+],
+"s10-16-5": [
+"වඩාත්ම සිට අඩුම ප්‍රතික්‍රියාශීලී දක්වා ලෝහ: K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Hg, Ag, Au.",
+"ශ්‍රේණියේ ඉහළ ලෝහයක් පහළ ලෝහයක් එහි ලවණ ද්‍රාවණයෙන් විස්ථාපනය කරයි.",
+"හයිඩ්‍රජන්ට පහළින් ඇති ලෝහ තනුක අම්ල සමඟ හයිඩ්‍රජන් නොදෙයි. ප්‍රතික්‍රියා නොකරන ලෝහ (Au, Ag) ස්වභාවයේ නිදහස්ව හමු වේ."
+],
+"s10-16-6": [
+"<b>ඔක්සිජන්</b>: පොටෑසියම් පර්මැංගනේට් රත් කරන්න, නැතහොත් මැංගනීස් ඩයොක්සයිඩ් වෙත හයිඩ්‍රජන් පෙරොක්සයිඩ් එක් කරන්න. දිලිසෙන පතුරක් නැවත දැල්වේ.",
+"<b>හයිඩ්‍රජන්</b>: තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සමඟ සින්ක්. “පොප්” හඬින් දැවේ. වාතයට වඩා සැහැල්ලුයි.",
+"<b>කාබන් ඩයොක්සයිඩ්</b>: තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සමඟ කැල්සියම් කාබනේට් (කිරිගරුඬ). හුණු දියර කිරි පැහැ කරයි; දැවීමට උදව් නොකරයි."
+],
+"s10-17-1": [
+"ප්‍රතික්‍රියාවක <b>ශීඝ්‍රතාව</b> යනු ප්‍රතික්‍රියක භාවිත වන හෝ ඵල සෑදෙන වේගයයි.",
+"ශීඝ්‍රතාව = ප්‍රමාණයේ වෙනස ÷ කාලය, උදා. තත්පරයකට එකතු වන වායු පරිමාව.",
+"ප්‍රතික්‍රියාවක් ආරම්භයේදී වේගවත්ම වන අතර ප්‍රතික්‍රියක භාවිත වන විට මන්දගාමී වේ."
+],
+"s10-17-2": [
+"ප්‍රතික්‍රියා කිරීමට අංශු ප්‍රමාණවත් ශක්තියකින් ගැටිය යුතුය. වඩා ඵලදායී ගැටුම් ලබා දෙන ඕනෑම දෙයක් ප්‍රතික්‍රියාව වේගවත් කරයි.",
+"ඉහළ <b>උෂ්ණත්වය</b>, ඉහළ <b>සාන්ද්‍රණය</b> (වායු සඳහා පීඩනය), විශාල <b>පෘෂ්ඨ වර්ගඵලය</b> (කැට වෙනුවට කුඩු) යන සියල්ල ශීඝ්‍රතාව වැඩි කරයි.",
+"<b>උත්ප්‍රේරකයක්</b> වැය නොවී ප්‍රතික්‍රියාවක් වේගවත් කරයි, උදා. හයිඩ්‍රජන් පෙරොක්සයිඩ් වියෝජනය සඳහා MnO₂."
+],
+"s10-18-1": [
+"බලයක් වස්තුවක් බලයේ දිශාවට චලනය කරන විට කාර්යය සිදු වේ.",
+"<b>W = F × s</b>. ඒකකය: ජූල් (J). 1 J = 1 N ක් 1 m චලනය වීම.",
+"බර බෑගයක් නිශ්චලව අල්ලාගෙන සිටීමෙන් එය මත කාර්යයක් සිදු නොවේ, එය චලනය නොවන බැවිනි."
+],
+"s10-18-2": [
+"<b>ශක්තිය</b> යනු කාර්යය කිරීමේ හැකියාවයි (J). ආකාර: චාලක, විභව, තාප, ආලෝක, ශබ්ද, විද්‍යුත්, රසායනික, න්‍යෂ්ටික.",
+"චාලක ශක්තිය Eₖ = ½ m v². ගුරුත්වාකර්ෂණ විභව ශක්තිය Eₚ = m g h.",
+"<b>ශක්තිය සංස්ථිතික වේ</b>: එය එක් ආකාරයකින් තවත් ආකාරයකට වෙනස් වන නමුත් කිසිවිටෙක නිර්මාණය හෝ විනාශ නොවේ."
+],
+"s10-18-3": [
+"<b>ක්ෂමතාව</b> යනු කාර්යය කිරීමේ හෝ ශක්තිය මාරු කිරීමේ ශීඝ්‍රතාවයි: P = W ÷ t. ඒකකය: වොට් (W) = J s⁻¹.",
+"එකම පඩිපෙළ නගින සිසුන් දෙදෙනෙක් එකම කාර්යය කරයි, නමුත් වේගවත් සිසුවාට වැඩි ක්ෂමතාවක් ඇත.",
+"1 kW = 1000 W. 60 W බල්බයක් සෑම තත්පරයකම ශක්තිය 60 J භාවිත කරයි."
+],
+"s10-19-1": [
+"ඇතිල්ලීමෙන් ඉලෙක්ට්‍රෝන එක් ද්‍රව්‍යයක සිට තවත් ද්‍රව්‍යයකට ගෙන යා හැකි අතර නිශ්චලව පවතින ආරෝපණ ඉතිරි වේ: <b>ස්ථිති විද්‍යුතය</b>. සමාන ආරෝපණ විකර්ෂණය වේ; අසමාන ආරෝපණ ආකර්ෂණය වේ.",
+"ආරෝපණ ප්‍රවාහයක් <b>විද්‍යුත් ධාරාවකි</b>. කම්බිවල එය ගෙන යන්නේ ඉලෙක්ට්‍රෝන ය.",
+"අකුණු ස්ථිති විද්‍යුතයේ විශාල විසර්ජනයකි."
+],
+"s10-19-2": [
+"<b>ධාරාව</b> (I) යනු ආරෝපණ ගලායාමේ ශීඝ්‍රතාවයි, ශ්‍රේණිගතව සම්බන්ධ කළ <b>ඇමීටරයකින්</b> ඇම්පියර් (A) වලින් මනිනු ලැබේ.",
+"ලක්ෂ්‍ය දෙකක් අතර <b>විභව අන්තරය</b> (V) ධාරාව ගලා යවයි, සමාන්තරව සම්බන්ධ කළ <b>වෝල්ට්මීටරයකින්</b> වෝල්ට් (V) වලින් මනිනු ලැබේ.",
+"කෝෂයක <b>විද්‍යුත් ගාමක බලය (වි.ගා.බ.)</b> යනු ධාරාවක් නොගලන විට එය හරහා ඇති වි.අ. ය. සම්මත ධාරාව + සිට − දක්වා ද ඉලෙක්ට්‍රෝන − සිට + දක්වා ද ගලයි."
+],
+"s10-19-3": [
+"නියත උෂ්ණත්වයේ ලෝහ සන්නායකයක් සඳහා ධාරාව වි.අ. ට සමානුපාතික වේ: <b>V = I R</b>.",
+"R යනු <b>ප්‍රතිරෝධයයි</b>, ඕම් (Ω) වලින්. එකම වි.අ. සඳහා විශාල ප්‍රතිරෝධයක් අඩු ධාරාවක් ගලා යාමට ඉඩ දෙයි.",
+"ඕමීය සන්නායකයක V–I ප්‍රස්තාරය මූලය හරහා යන සරල රේඛාවකි; එහි අනුක්‍රමණය R වේ."
+],
+"s10-19-4": [
+"දිග කම්බියකට වැඩි ප්‍රතිරෝධයක් ඇත (R ∝ දිග).",
+"ඝන කම්බියකට අඩු ප්‍රතිරෝධයක් ඇත (R ∝ 1 ÷ හරස්කඩ වර්ගඵලය).",
+"ප්‍රතිරෝධය ද්‍රව්‍යය මත ද රඳා පවතී (තඹ අඩු, නයික්‍රෝම් ඉහළ) සහ ලෝහ සඳහා උෂ්ණත්වය සමඟ වැඩි වේ."
+],
+"s10-19-5": [
+"<b>ප්‍රතිරෝධක</b> පරිපථවල ධාරාව පාලනය කරයි. අචල ප්‍රතිරෝධකවලට එක් අගයක් ඇත; විචල්‍ය ප්‍රතිරෝධක (ධාරා නියාමක) ශබ්ද පාලක මෙන් සීරු මාරු කළ හැකිය.",
+"කාබන් ප්‍රතිරෝධකයක අගය වර්ණ පටි මගින් පෙන්වයි: පළමු දෙක ඉලක්කම් ද, තුන්වැන්න බිංදු ගණන ද දෙයි (කළු 0, දුඹුරු 1, රතු 2, තැඹිලි 3, කහ 4, කොළ 5, නිල් 6, දම් 7, අළු 8, සුදු 9).",
+"උදා: දුඹුරු, කළු, රතු = 1, 0, බිංදු දෙකක් = 1000 Ω = 1 kΩ."
+],
+"s10-19-6": [
+"<b>ශ්‍රේණිගත</b>: එක් මාර්ගයක්; සෑම එකක් හරහාම එකම ධාරාව ගලයි; R = R₁ + R₂ + … ; වි.අ. බෙදී යයි.",
+"<b>සමාන්තර</b>: මාර්ග කිහිපයක්; සෑම එකකම එකම වි.අ.; 1/R = 1/R₁ + 1/R₂ ; මුළු ප්‍රතිරෝධය කුඩාම එකට වඩා අඩු ය.",
+"සෑම උපකරණයකටම පූර්ණ ප්‍රධාන වෝල්ටීයතාව ලැබෙන සේ සහ තනිව ක්‍රියාත්මක කළ හැකි සේ ගෘහ පරිපථ සමාන්තරව රැහැන් ගසා ඇත."
+],
+"s10-20-1": [
+"විශේෂයක සාමාජිකයන් එකිනෙකට වෙනස් ය: මෙය <b>විචලනයයි</b>.",
+"<b>සන්තතික විචලනයට</b> අගයන් පරාසයක් ඇත (උස, බර). <b>අසන්තතික විචලනයට</b> පැහැදිලි කාණ්ඩ ඇත (රුධිර ගණය, දිව රෝල් කිරීමේ හැකියාව).",
+"විචලනය ජාන (උරුම) සහ පරිසරය (ආහාර, දේශගුණය) මගින් ඇති වේ."
+],
+"s10-20-2": [
+"ග්‍රෙගර් මෙන්ඩල් පිරිසිදු උස සහ පිරිසිදු මිටි කඩල ශාක මුහුම් කළේය. පළමු පරම්පරාවේ (F₁) සියල්ල උස විය.",
+"F₁ ස්වයං මුහුම් කිරීමෙන් 3 : 1 අනුපාතයට උස සහ මිටි ශාක සහිත F₂ ලැබුණි.",
+"උස (T) <b>ප්‍රමුඛ</b> වේ; මිටි (t) <b>නිලීන</b> වන අතර නිලීන ඇලීල දෙකක් ඇති විට පමණක් (tt) පෙන්වයි."
+],
+"s10-20-3": [
+"<b>ජානයක්</b> යනු ලක්ෂණයක් පාලනය කරන වර්ණදේහයක ඇති DNA කොටසකි. ජානයක විවිධ ආකාර <b>ඇලීල</b> වේ (T සහ t).",
+"<b>ප්‍රවේණි රූපය</b> යනු ඇලීල කට්ටලයයි (TT, Tt, tt). <b>දෘශ්‍ය රූපය</b> යනු පෙනෙන ලක්ෂණයයි (උස හෝ මිටි).",
+"<b>සමයුග්මක</b>: සමාන ඇලීල දෙකක් (TT හෝ tt). <b>විෂමයුග්මක</b>: වෙනස් ඇලීල දෙකක් (Tt). මිනිසාට වර්ණදේහ යුගල 23 ක් ඇත."
+],
+"s10-20-4": [
+"මිනිසාට ලිංග වර්ණදේහ යුගලයක් ඇත: ස්ත්‍රීන් XX, පුරුෂයන් XY.",
+"සියලු ඩිම්බවල X ඇත; ශුක්‍රාණුවලින් අඩක X ද අඩක Y ද ඇත.",
+"එබැවින් දරුවාගේ ලිංගය තීරණය කරන්නේ පියාගේ ශුක්‍රාණුව වන අතර පිරිමි හෝ ගැහැනු දරුවෙකු ලැබීමේ සම්භාවිතාව 1 : 1 වේ."
+],
+"s10-20-5": [
+"සමහර ආබාධ ජාන මගින් සම්ප්‍රේෂණය වේ, උදා. තැලසීමියාව (ශ්‍රී ලංකාවේ බහුලයි), හිමොෆීලියාව, වර්ණ අන්ධතාව, ඇල්බිනිස්මය.",
+"විවාහයට පෙර රුධිර පරීක්ෂණ තැලසීමියාව සහිත දරුවෙකු ලැබීමේ අවදානම දැන ගැනීමට යුවළයන්ට උපකාරී වේ.",
+"<b>ප්‍රවේණි ඉංජිනේරු විද්‍යාව</b> ප්‍රයෝජනවත් ජාන වෙනත් ජීවීන් වෙත ගෙන යයි: මිනිස් ඉන්සියුලින් සාදන බැක්ටීරියා, පළිබෝධ ප්‍රතිරෝධී භෝග."
+],
+"s11-1-1": [
+"<b>පටකයක්</b> යනු එක් කාර්යයක් සඳහා එක්ව ක්‍රියා කරන සමාන සෛල සමූහයකි.",
+"<b>විභාජක පටකය</b> නව සෛල සෑදීමට බෙදේ: කඳ සහ මුල් අග්‍රවල (දිග වර්ධනය) සහ කැම්බියමේ (මහත වර්ධනය).",
+"<b>ස්ථිර පටක</b>: මෘදුස්තර (ගබඩා, තුනී බිත්ති), ස්ථූලකෝණාස්තර (ළපටි කඳේ ආධාරය), දෘඪස්තර (ශක්තිමත්, ඝන බිත්ති), ශෛලම (ජලය සහ ඛනිජ ඉහළට), පෝෂවාහ (ආහාර ගෙන යයි)."
+],
+"s11-1-2": [
+"<b>අපිච්ඡද පටකය</b> පෘෂ්ඨ ආවරණය කර නළ ආස්තරණය කරයි (සම, ආහාර මාර්ග ආස්තරය).",
+"<b>සම්බන්ධක පටකය</b> සම්බන්ධ කර ආධාර කරයි: අස්ථි, කාටිලේජ, රුධිරය, මේදය.",
+"<b>පේශි පටකය</b> සංකෝචනය වේ: කංකාල (ඉච්ඡානුග), සිනිඳු (ආහාර මාර්ග බිත්ති), හෘද (හදවත, කිසිදා වෙහෙස නොවේ). <b>ස්නායු පටකය</b> ආවේග ලෙස පණිවිඩ ගෙන යයි."
+],
+"s11-2-1": [
+"හරිත ශාක හරිතප්‍රදය මගින් ග්‍රහණය කරන ආලෝක ශක්තිය භාවිතයෙන් කාබන් ඩයොක්සයිඩ් සහ ජලයෙන් ග්ලූකෝස් සාදයි: <b>6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂</b>.",
+"ශීඝ්‍රතාව <b>ආලෝක තීව්‍රතාව, CO₂ සාන්ද්‍රණය සහ උෂ්ණත්වය</b> (සහ ජලය හා හරිතප්‍රදය) මත රඳා පවතී.",
+"අඩුවෙන්ම ඇති සාධකය ශීඝ්‍රතාව සීමා කරයි (<b>සීමාකාරී සාධකය</b>). එන්සයිම හානි වන බැවින් අධික උෂ්ණත්වය එය මන්දගාමී කරයි."
+],
+"s11-2-2": [
+"ග්ලූකෝස් පළමු ඵලයයි; ගබඩා කිරීම සඳහා එය ඉක්මනින් <b>පිෂ්ටය</b> බවට පත් වන බැවින් අපි කොළ පිෂ්ටය සඳහා පරීක්ෂා කරමු.",
+"පිෂ්ට පරීක්ෂාව: කොළය ජලයේ තම්බන්න (මරයි), ඉන්පසු ජල තාපකයක් මත මධ්‍යසාරයේ (හරිතප්‍රදය ඉවත් කරයි), සෝදා අයඩින් දමන්න. නිල්-කළු නම් පිෂ්ටය ඇත.",
+"ඔක්සිජන් අතුරු ඵලයයි: එය දිලිසෙන පතුරක් නැවත දල්වයි."
+],
+"s11-2-3": [
+"එය සෑම ආහාර දාමයකම පාහේ ආරම්භයයි: අපගේ සියලු ආහාර එයින් සෘජුව හෝ වක්‍රව පැමිණේ.",
+"එය අප ආශ්වාස කරන ඔක්සිජන් නිදහස් කර කාබන් ඩයොක්සයිඩ් ඉවත් කරමින් වාතයේ වායු තුලනය රැක ගැනීමට උපකාරී වේ.",
+"පොසිල ඉන්ධන (ගල් අඟුරු, තෙල්) බොහෝ කලකට පෙර ප්‍රභාසංශ්ලේෂණයෙන් ගබඩා වූ ශක්තියයි."
+],
+"s11-3-1": [
+"<b>මිශ්‍රණයක</b> රසායනිකව එක් නොවූ ද්‍රව්‍ය දෙකක් හෝ වැඩි ගණනක් ඇත; එක් එක් ද්‍රව්‍යය තම ගුණ රඳවා ගන්නා අතර ප්‍රමාණ වෙනස් විය හැකිය.",
+"<b>සමජාතීය</b> මිශ්‍රණ පුරාම එක සමාන ලෙස පෙනේ (ලුණු වතුර, වාතය, පිත්තල). <b>විෂමජාතීය</b> මිශ්‍රණවල පෙනෙන කොටස් ඇත (ජලයේ වැලි, පස).",
+"<b>ද්‍රාවණයක්</b> යනු ද්‍රාවකයක ද්‍රාව්‍යයක සමජාතීය මිශ්‍රණයකි. ද්‍රාව්‍යතාව උෂ්ණත්වය, ද්‍රාව්‍ය සහ ද්‍රාවකයේ ස්වභාවය, සහ පීඩනය (වායු සඳහා) මත රඳා පවතී."
+],
+"s11-3-2": [
+"ස්කන්ධ භාගය = සංඝටකයේ ස්කන්ධය ÷ මුළු ස්කන්ධය. ප්‍රතිශතයක් ලෙස: × 100 (උදා. ස්කන්ධයෙන් 5% ලුණු).",
+"g dm⁻³ වලින් සාන්ද්‍රණය = ද්‍රාව්‍යයේ ස්කන්ධය (g) ÷ ද්‍රාවණයේ පරිමාව (dm³). 1 dm³ = 1000 cm³ = 1 L.",
+"mol dm⁻³ වලින් මවුලික සාන්ද්‍රණය = ද්‍රාව්‍යයේ මවුල ÷ dm³ වලින් පරිමාව (මවුල = ස්කන්ධය ÷ මවුලික ස්කන්ධය)."
+],
+"s11-3-3": [
+"<b>පෙරීම</b>: ද්‍රවයෙන් අද්‍රාව්‍ය ඝනය. <b>වාෂ්පීකරණය / ස්ඵටිකීකරණය</b>: ද්‍රාවණයෙන් දිය වූ ඝනය (ස්ඵටිකීකරණය පිරිසිදු ස්ඵටික දෙයි).",
+"<b>සරල ආසවනය</b>: ද්‍රාවණයකින් පිරිසිදු ද්‍රවයක්. <b>භාගික ආසවනය</b>: ආසන්න තාපාංක ඇති ද්‍රව (බොරතෙල්, පැසුණු ද්‍රවයෙන් මධ්‍යසාරය).",
+"<b>කඩදාසි වර්ණලේඛනය</b> වර්ණවත් ද්‍රව්‍ය වෙන් කරයි; <b>ද්‍රාවක නිස්සාරණය</b> දෙවන ද්‍රාවකයක් භාවිත කරයි (උදා. පැඟිරි තෙල්). ශ්‍රී ලංකාව ලේවායවල මුහුදු ජලය වාෂ්ප කර ලුණු සාදයි (හම්බන්තොට, පුත්තලම)."
+],
+"s11-4-1": [
+"තරංගයක් පදාර්ථය ගෙන නොගොස් ශක්තිය ගෙන යයි. යාන්ත්‍රික තරංගවලට මාධ්‍යයක් අවශ්‍යයි.",
+"<b>තීර්යක්</b>: අංශු තරංග දිශාවට සෘජුකෝණිකව කම්පනය වේ (ශීර්ෂ සහ නිම්න). <b>අන්වායාම</b>: අංශු තරංග දිශාව දිගේ කම්පනය වේ (සම්පීඩන සහ විරලන), උදා. ශබ්දය.",
+"තරංග ආයාමය λ, සංඛ්‍යාතය f (Hz), විස්තාරය; වේගය <b>v = f λ</b>."
+],
+"s11-4-2": [
+"විද්‍යුත් චුම්බක තරංගවලට මාධ්‍යයක් අවශ්‍ය නැති අතර රික්තයේ 3 × 10⁸ m s⁻¹ වේගයෙන් ගමන් කරයි. ඒවා තීර්යක් වේ.",
+"දිගු සිට කෙටි තරංග ආයාමය දක්වා වර්ණාවලිය: රේඩියෝ, ක්ෂුද්‍ර තරංග, අධෝරක්ත, දෘශ්‍ය ආලෝකය, පාරජම්බුල, X කිරණ, ගැමා කිරණ.",
+"භාවිත: රේඩියෝ/රූපවාහිනී සහ දුරකථන (රේඩියෝ, ක්ෂුද්‍ර තරංග), දුරස්ථ පාලක (IR), ජීවාණුහරණය (UV), X කිරණ රූප, පිළිකා ප්‍රතිකාර (ගැමා)."
+],
+"s11-4-3": [
+"ශබ්දය කම්පනය වන වස්තු මගින් ඇති වන අතර මාධ්‍යයක් අවශ්‍යයි; ඝනවල වේගවත්ම වන අතර රික්තයක් හරහා ගමන් කළ නොහැක. වාතයේ 340 m s⁻¹ පමණ ගමන් කරයි.",
+"<b>තාරතාව</b> සංඛ්‍යාතය මත; <b>හඬ</b> විස්තාරය මත; <b>ගුණය</b> තරංග හැඩය මත රඳා පවතී. මිනිසාට 20 Hz – 20 kHz පමණ ඇසේ.",
+"පරාවර්තනය වූ ශබ්දය <b>ප්‍රතිරාවයකි</b>. අතිධ්වනිය (20 kHz ට වැඩි) කලල පරිලෝකනය, සෝනාර් සහ පිරිසිදු කිරීමට භාවිත වේ."
+],
+"s11-5-1": [
+"පරාවර්තන නියම: පතන කෝණය පරාවර්තන කෝණයට සමාන වන අතර පතන කිරණය, පරාවර්තිත කිරණය සහ අභිලම්බය එකම තලයක පිහිටයි.",
+"තල දර්පණ ප්‍රතිබිම්බය අතාත්වික, උඩුකුරු, එකම ප්‍රමාණයේ, පාර්ශ්වික ලෙස යටිකුරු වූ අතර වස්තුව ඉදිරියේ ඇති දුරටම දර්පණය පිටුපසින් ඇත."
+],
+"s11-5-2": [
+"<b>අවතල</b> දර්පණයක් සමාන්තර කිරණ ප්‍රධාන නාභිය F හි එකතු කරයි (අභිසාරී). <b>උත්තල</b> දර්පණයක් ඒවා විහිදුවයි (අපසාරී).",
+"අවතල දර්පණ ප්‍රතිබිම්බ වස්තුවේ පිහිටීම මත රඳා පවතී: C ට ඔබ්බෙන් → තාත්වික, යටිකුරු, කුඩා; F සහ දර්පණය අතර → අතාත්වික, උඩුකුරු, විශාලිත (රැවුල කපන දර්පණය).",
+"උත්තල දර්පණයක් සැමවිටම පුළුල් දසුනක් සහිත අතාත්වික, උඩුකුරු, කුඩා ප්‍රතිබිම්බයක් දෙයි: වාහනවල පැති දර්පණ ලෙස සහ මාර්ග වංගුවල භාවිත වේ."
+],
+"s11-5-3": [
+"ආලෝකය එක් මාධ්‍යයක සිට තවත් මාධ්‍යයකට යන විට එහි වේගය වෙනස් වන බැවින් නැමේ. ඝන මාධ්‍යයකට යන විට අභිලම්බය දෙසට නැමේ.",
+"වර්තනාංකය n = sin i ÷ sin r (ස්නෙල් නියමය). වීදුරු සඳහා n ≈ 1.5, ජලය සඳහා n ≈ 1.33.",
+"ඝන සිට අඩු ඝන මාධ්‍යයකට යන විට <b>අවධි කෝණයට</b> වඩා වැඩි නම් සියලු ආලෝකය පරාවර්තනය වේ: <b>පූර්ණ අභ්‍යන්තර පරාවර්තනය</b> (ප්‍රකාශ තන්තු, දියමන්ති දිදුලයි)."
+],
+"s11-5-4": [
+"<b>උත්තල (අභිසාරී)</b> කාචයක් මැදින් ඝන වන අතර සමාන්තර කිරණ නාභියකට ගෙන එයි. <b>අවතල (අපසාරී)</b> කාචයක් මැදින් තුනී වන අතර ඒවා විහිදුවයි.",
+"උත්තල කාචය: 2F ට ඔබ්බෙන් වස්තුව → තාත්වික, යටිකුරු, කුඩා (කැමරාව, ඇස). F සහ 2F අතර → තාත්වික, යටිකුරු, විශාල (ප්‍රක්ෂේපකය). F තුළ → අතාත්වික, උඩුකුරු, විශාලිත (විශාලන කාචය).",
+"අවිදුර දෘෂ්ටිය අවතල කාචයකින් ද, විදුර දෘෂ්ටිය උත්තල කාචයකින් ද නිවැරදි කෙරේ."
+],
+"s11-6-1": [
+"ජීර්ණය විශාල ආහාර අණු අවශෝෂණය කළ හැකි කුඩා ද්‍රාව්‍ය අණු බවට බිඳ දමයි. දත් සහ කැළඹීම භෞතිකව ද, <b>එන්සයිම</b> රසායනිකව ද එය සිදු කරයි.",
+"මුඛය: ඇමයිලේස් (පිෂ්ටය → මෝල්ටෝස්). ආමාශය: පෙප්සින් + HCl (ප්‍රෝටීන). කුඩා අන්ත්‍රය: පිත මේද ඉමල්සීකරණය කරයි; අග්න්‍යාශ සහ අන්ත්‍ර එන්සයිම ජීර්ණය අවසන් කරයි.",
+"කුඩා අන්ත්‍රයේ අංකුර අවශෝෂණය සඳහා විශාල පෘෂ්ඨයක් සපයයි. මහා අන්ත්‍රය ජලය අවශෝෂණය කරයි."
+],
+"s11-6-2": [
+"ආශ්වාසය: මහාප්‍රාචීරය සංකෝචනය වී පැතලි වේ, ඉළ ඇට කූඩුව ඉහළට සහ පිටතට යයි, පපුවේ පරිමාව වැඩි වේ, පීඩනය අඩු වී වාතය ඇතුළට ගලයි. ප්‍රශ්වාසය ප්‍රතිවිරුද්ධයයි.",
+"වායු හුවමාරුව <b>ගර්තිකාවල</b> සිදු වේ: තුනී බිත්ති, තෙත්, විශාල පෘෂ්ඨ වර්ගඵලය සහ බොහෝ කේශනාලිකා. O₂ රුධිරයට විසරණය වේ; CO₂ පිටතට විසරණය වේ.",
+"සෛලීය ශ්වසනය ශක්තිය නිදහස් කරයි: ග්ලූකෝස් + ඔක්සිජන් → කාබන් ඩයොක්සයිඩ් + ජලය + ශක්තිය (ATP). ඔක්සිජන් නොමැතිව (නිර්වායු), පේශි ලැක්ටික් අම්ලය සාදයි."
+],
+"s11-6-3": [
+"බහිස්‍රාවය සිරුරේ රසායනික ප්‍රතික්‍රියාවලින් සෑදෙන අපද්‍රව්‍ය ඉවත් කරයි: CO₂ (පෙනහළු), යූරියා සහ අතිරික්ත ජලය සහ ලවණ (වකුගඩු), දහඩිය (සම).",
+"සෑම වකුගඩුවකම <b>වෘක්කාණු</b> මිලියනයක් පමණ ඇත. රුධිරය ග්ලෝමරුලසයේ පෙරෙයි; ප්‍රයෝජනවත් ද්‍රව්‍ය (ග්ලූකෝස්, ජලය) ප්‍රතිශෝෂණය වේ; ඉතිරිය මුත්‍රා සාදයි.",
+"වකුගඩු ආරක්ෂා කර ගැනීමට ප්‍රමාණවත් ජලය පානය කර ලුණු සීමා කරන්න (ශ්‍රී ලංකාවේ සමහර ප්‍රදේශවල වකුගඩු රෝග බහුලයි)."
+],
+"s11-6-4": [
+"හදවතට කුටීර හතරක් ඇත: ඉහළින් කර්ණිකා දෙකක්, පහළින් කෝෂිකා දෙකක්. කපාට රුධිරය පසුපසට ගලා යාම වළක්වයි.",
+"<b>ද්විත්ව සංසරණය</b>: දකුණු පැත්ත පෙනහළුවලට රුධිරය පොම්ප කරයි (පුප්ඵුසීය); වම් පැත්ත ඔක්සිජනීකෘත රුධිරය සිරුරට පොම්ප කරයි (දේහ), එබැවින් එහි බිත්තිය ඝනයි.",
+"ධමනි හදවතේ සිට රුධිරය ගෙන යයි (ඝන බිත්ති, ඉහළ පීඩනය); ශිරා එය ආපසු ගෙන එයි (කපාට); කේශනාලිකා සෛල සමඟ ද්‍රව්‍ය හුවමාරු කරයි."
+],
+"s11-6-5": [
+"<b>ස්නායු පද්ධතිය</b> (මොළය, සුෂුම්නාව, ස්නායු) වේගවත් විද්‍යුත් ආවේග යවයි. <b>ප්‍රතීකයක්</b> යනු ඉක්මන් ස්වයංක්‍රීය ප්‍රතිචාරයකි: ප්‍රතිග්‍රාහකය → සංවේදක නියුරෝනය → සුෂුම්නාව → චාලක නියුරෝනය → කාරකය.",
+"<b>අන්තරාසර්ග පද්ධතිය</b> රුධිරයට හෝමෝන මුදා හරියි: ඉන්සියුලින් (රුධිර ග්ලූකෝස් අඩු කරයි), ඇඩ්‍රිනලින් (සටන් කිරීම හෝ පලා යාම), තයිරොක්සින් (පරිවෘත්තිය), වර්ධක හෝමෝනය.",
+"<b>සමස්ථිතිය</b> අභ්‍යන්තර පරිසරය ස්ථාවරව තබයි: ශරීර උෂ්ණත්වය (~37 °C), රුධිර ග්ලූකෝස් සහ ජල තුලනය."
+],
+"s11-7-1": [
+"අම්ල ජලයේදී H⁺ අයන ලබා දෙයි. ඒවා ඇඹුල් රසයක් ඇති, නිල් ලිට්මස් රතු කරන, pH 7 ට අඩු ඒවා වේ.",
+"ප්‍රබල අම්ල (HCl, H₂SO₄, HNO₃) සම්පූර්ණයෙන් අයනීකරණය වේ; දුබල අම්ල (විනාකිරි/ඇසිටික් අම්ලය, සිට්‍රික් අම්ලය) අර්ධ වශයෙන් පමණි.",
+"අම්ල ලෝහ (→ ලවණය + H₂), කාබනේට (→ ලවණය + ජලය + CO₂) සහ භස්ම (→ ලවණය + ජලය) සමඟ ප්‍රතික්‍රියා කරයි."
+],
+"s11-7-2": [
+"භස්ම යනු අම්ල උදාසීන කරන ලෝහ ඔක්සයිඩ සහ හයිඩ්‍රොක්සයිඩයි. ජලයේ දිය වන භස්ම <b>ක්ෂාර</b> වේ (NaOH, KOH, Ca(OH)₂, ඇමෝනියා ද්‍රාවණය); ඒවා OH⁻ අයන දෙයි.",
+"ක්ෂාර සබන් ගතියක් දැනෙන, රතු ලිට්මස් නිල් කරන, ෆීනෝල්ප්තලීන් රෝස පැහැ කරන, pH 7 ට වැඩි ඒවා වේ.",
+"pH පරිමාණය 0–14: 7 උදාසීනයි. පහළට එක් පියවරක් දස ගුණයකින් වඩා ආම්ලිකයි."
+],
+"s11-7-3": [
+"<b>උදාසීනකරණය</b>: අම්ලය + භස්මය → ලවණය + ජලය. HCl + NaOH → NaCl + H₂O. සැබවින්ම H⁺ + OH⁻ → H₂O.",
+"අම්ලයක H ලෝහ (හෝ ඇමෝනියම්) අයනයකින් ප්‍රතිස්ථාපනය වූ විට <b>ලවණයක්</b> සෑදේ: HCl වලින් ක්ලෝරයිඩ, H₂SO₄ වලින් සල්ෆේට, HNO₃ වලින් නයිට්‍රේට.",
+"භාවිත: අජීර්ණය සඳහා ප්‍රතිඅම්ල, ආම්ලික පස සඳහා හුණු (CaO), මී මැසි දෂ්ට කිරීම් සඳහා බේකිං සෝඩා."
+],
+"s11-8-1": [
+"<b>තාපදායක</b> ප්‍රතික්‍රියා තාපය පිට කරයි; වටපිටාව උණු වේ (දහනය, උදාසීනකරණය, Mg + අම්ලය, NaOH දිය කිරීම).",
+"<b>තාපාවශෝෂක</b> ප්‍රතික්‍රියා තාපය ලබා ගනී; වටපිටාව සිසිල් වේ (NH₄Cl දිය කිරීම, සිට්‍රික් අම්ලය + බේකිං සෝඩා, ප්‍රභාසංශ්ලේෂණය).",
+"බන්ධන බිඳීම ශක්තිය ලබා ගනී; බන්ධන සෑදීම ශක්තිය පිට කරයි. තාපදායක සඳහා ΔH සෘණ ද, තාපාවශෝෂක සඳහා ධන ද වේ."
+],
+"s11-8-2": [
+"තාප විපර්යාසය Q = m c θ, මෙහි m ද්‍රාවණයේ ස්කන්ධය (ජලය සඳහා cm³ වලින් පරිමාව ≈), c = 4.2 J g⁻¹ °C⁻¹, θ උෂ්ණත්ව වෙනස.",
+"kJ mol⁻¹ ලබා ගැනීමට ප්‍රතික්‍රියා කරන මවුල ගණනින් බෙදන්න. ප්‍රබල අම්ලයක් සහ ප්‍රබල ක්ෂාරයක් සඳහා උදාසීනකරණ තාපය −57 kJ mol⁻¹ පමණ වේ.",
+"තාපය අඩුවෙන් නැති වන සේ පියනක් සහිත පොලිස්ටයිරීන් කෝප්පයක් භාවිත කරන්න."
+],
+"s11-9-1": [
+"<b>උෂ්ණත්වය</b> වස්තුවක් කොතරම් උණු හෝ සීතල දැයි මනියි: එය එහි අංශුවල සාමාන්‍ය චාලක ශක්තිය මත රඳා පවතී.",
+"පරිමාණ: සෙල්සියස් (අයිස් 0 °C, හුමාලය 100 °C) සහ SI ඒකකය වන කෙල්වින්: T(K) = θ(°C) + 273. 0 K නිරපේක්ෂ ශුන්‍යයයි.",
+"සායනික උෂ්ණත්වමානයක (35–42 °C) පාඨාංකය රැඳී සිටීමට නැමීමක් ඇත; සාමාන්‍ය ශරීර උෂ්ණත්වය 37 °C පමණ වේ."
+],
+"s11-9-2": [
+"<b>තාපය</b> යනු උණු වස්තුවක සිට සීතල වස්තුවකට ගලා යන ශක්තියයි. ඒකකය: ජූල්.",
+"<b>Q = m c θ</b>. විශිෂ්ට තාප ධාරිතාව c යනු 1 kg ක් 1 °C කින් ඉහළ නැංවීමට අවශ්‍ය තාපයයි. ජලය: 4200 J kg⁻¹ °C⁻¹ (ඉතා ඉහළ).",
+"ජලය සෙමින් රත් වී සෙමින් සිසිල් වන බැවින් එය මෝටර් රථ විකිරකවල භාවිත වන අතර මුහුද වෙරළබඩ දේශගුණය මෘදුව තබයි."
+],
+"s11-9-3": [
+"ද්‍රව්‍යයක් දිය වන හෝ නටන අතරතුර තාපය එක් කළද එහි උෂ්ණත්වය නියතව පවතී: <b>ගුප්ත තාපය</b> ලෙස හැඳින්වෙන ශක්තිය අංශු අතර බන්ධන බිඳ දමයි.",
+"වාෂ්පීකරණය ඕනෑම උෂ්ණත්වයකදී, පෘෂ්ඨයේ පමණක් සිදු වන අතර සිසිලනය ඇති කරයි (දහඩිය දැමීම, මැටි කළ).",
+"නැටීම තාපාංකයේදී ද්‍රවය පුරා සිදු වන අතර පීඩනය අඩු විට එය අඩු වේ (කන්දක් මත ජලය 100 °C ට අඩුවෙන් නටයි)."
+],
+"s11-9-4": [
+"බොහෝ ද්‍රව්‍ය රත් කළ විට ප්‍රසාරණය වන්නේ ඒවායේ අංශු වැඩියෙන් කම්පනය වී ඈත් වන බැවිනි. වායු වැඩිපුරම ද, ඝන අඩුවෙන්ම ද ප්‍රසාරණය වේ.",
+"දුම්රිය මාර්ග සහ පාලම්වල පරතර තබයි; උණුසුම් කාලගුණයේදී විදුලි රැහැන් එල්ලා වැටේ.",
+"ජලය අසාමාන්‍යයි: 4 °C සිට 0 °C දක්වා සිසිල් කළ විට එය ප්‍රසාරණය වන බැවින් අයිස් පාවෙන අතර විල් ඉහළින් මිදේ."
+],
+"s11-9-5": [
+"<b>සන්නයනය</b>: අංශු කම්පන ඉදිරියට යවයි, ප්‍රධාන වශයෙන් ඝනවල. ලෝහ හොඳ සන්නායක වේ; ලී, ප්ලාස්ටික් සහ වාතය පරිවාරක වේ.",
+"<b>සංවහනය</b>: ද්‍රව සහ වායුවල උණු තරලය ඉහළ නැගී සීතල තරලය ගිලී ධාරා සාදයි (මුහුදු සුළං, භාජනයක ජලය රත් වීම).",
+"<b>විකිරණය</b>: අධෝරක්ත තරංගවලට මාධ්‍යයක් අවශ්‍ය නැත (සූර්යයාගෙන් තාපය). අඳුරු කළු පෘෂ්ඨ හොඳින් අවශෝෂණය හා විමෝචනය කරයි; දිලිසෙන සුදු ඒවා පරාවර්තනය කරයි."
+],
+"s11-10-1": [
+"විද්‍යුත් ක්ෂමතාව යනු විද්‍යුත් ශක්තිය භාවිත කිරීමේ ශීඝ්‍රතාවයි: <b>P = V I</b> (වොට්). P = I²R = V²/R ද වේ.",
+"උපකරණවල ක්ෂමතා අගය ලේබල් කර ඇත, උදා. 230 V, 1000 W ඉස්ත්‍රික්කය.",
+"තාපන උපකරණවල (කේතලය, ඉස්ත්‍රික්කය) ඉහළ ක්ෂමතාවක් ඇත; LED බල්බ සහ දුරකථන ආරෝපකවල අඩු ක්ෂමතාවක් ඇත."
+],
+"s11-10-2": [
+"භාවිත ශක්තිය E = P × t. ජූල්වලින්: වොට් × තත්පර. බිල්පත් සඳහා: කිලෝවොට් × පැය = <b>කිලෝවොට්-පැය (kWh)</b>, \"ඒකක\" ලෙස හැඳින්වේ.",
+"1 kWh = 3.6 × 10⁶ J. විදුලි මීටරය kWh ගණන් කරයි.",
+"<b>කාර්යක්ෂමතාව</b> = ප්‍රයෝජනවත් ප්‍රතිදාන ශක්තිය ÷ ආදාන ශක්තිය × 100%. LED බල්බ සූත්‍රිකා බල්බවලට වඩා බෙහෙවින් කාර්යක්ෂම ය; ක්‍රියාවිරහිත කිරීමෙන් සහ කාර්යක්ෂම උපකරණ තෝරා ගැනීමෙන් විදුලිය ඉතිරි කරන්න."
+],
+"s11-10-3": [
+"ප්‍රධාන රැහැන්වල සජීවී කම්බියක් (දුඹුරු), උදාසීන කම්බියක් (නිල්) සහ භූගත කම්බියක් (කොළ-කහ) ඇත. ස්විච සහ විලායක සජීවී කම්බියේ තබයි.",
+"<b>විලායකයක්</b> හෝ <b>MCB</b> ධාරාව අධික නම් පරිපථය කපා දමයි. <b>RCCB</b> (ට්‍රිප් ස්විචය) ධාරාව භූමියට කාන්දු වූ විට එය කපා දමා මිනිසුන් විදුලි සැර වැදීමෙන් ආරක්ෂා කරයි.",
+"භූගත කම්බිය ලෝහ ආවරණ පොළොවට සම්බන්ධ කරන බැවින් දෝෂ ධාරාවක් ආරක්ෂිතව ගලා යයි."
+],
+"s11-11-1": [
+"අර්ධ සන්නායක (සිලිකන්, ජර්මේනියම්) පරිවාරකවලට වඩා හොඳින් නමුත් ලෝහවලට වඩා දුර්වලව සන්නයනය කරයි; ඒවායේ සන්නායකතාව උෂ්ණත්වය සමඟ වැඩි වේ.",
+"<b>මාත්‍රණය</b> අපද්‍රව්‍ය එක් කරයි: පොස්පරස් අතිරේක ඉලෙක්ට්‍රෝන දෙයි (<b>n-වර්ගය</b>); බෝරෝන් කුහර දෙයි (<b>p-වර්ගය</b>).",
+"p සහ n හමු වන තැන <b>හායිත ස්තරයක්</b> සෑදේ. මෙම p–n සන්ධිය දියෝඩයක හදවතයි."
+],
+"s11-11-2": [
+"දියෝඩයක් එක් දිශාවකට පමණක් ධාරාව ගලා යාමට ඉඩ දෙයි. <b>පෙර නැඹුරුව</b> (p, + ට): එය සන්නයනය කරයි. <b>පසු නැඹුරුව</b>: ධාරාවක් පාහේ නැත.",
+"සිලිකන් දියෝඩයක් සන්නයනය කිරීමට පෙර 0.7 V පමණ අවශ්‍යයි. LED එකක් පෙර නැඹුරු වූ විට ආලෝකය දෙයි."
+],
+"s11-11-3": [
+"ප්‍රධාන විදුලිය ප්‍රත්‍යාවර්ත ධාරාවයි (AC). බොහෝ උපකරණවලට සරල ධාරාව (DC) අවශ්‍යයි. <b>සෘජුකරණය</b> දියෝඩ භාවිතයෙන් AC, DC බවට පරිවර්තනය කරයි.",
+"<b>අර්ධ තරංග</b>: එක් දියෝඩයක් එක් එක් චක්‍රයෙන් අඩක් පමණක් යවයි. <b>පූර්ණ තරංග</b> (දියෝඩ හතරක සේතුවක් හෝ මධ්‍ය තට්ටුවක්): අර්ධ දෙකම භාවිත වේ.",
+"ප්‍රතිදානය හරහා ඇති ධාරිත්‍රකයක් ගැටිති ස්ථාවර DC බවට සුමට කරයි."
+],
+"s11-11-4": [
+"ට්‍රාන්සිස්ටරයකට අග්‍ර තුනක් ඇත: <b>පාදම, සංග්‍රාහකය, විමෝචකය</b> (npn හෝ pnp).",
+"කුඩා පාදම ධාරාවක් බෙහෙවින් විශාල සංග්‍රාහක ධාරාවක් පාලනය කරයි. එබැවින් ට්‍රාන්සිස්ටරයකට <b>ස්විචයක්</b> හෝ <b>වර්ධකයක්</b> ලෙස ක්‍රියා කළ හැකිය.",
+"LDR එකක් සමඟ ට්‍රාන්සිස්ටර ස්විචයකට අඳුරු වූ විට ස්වයංක්‍රීයව ලාම්පුවක් දැල්විය හැකිය."
+],
+"s11-12-1": [
+"විද්‍යුත් විච්ඡේද්‍යයක ඇති වෙනස් ලෝහ දෙකක් කෝෂයක් සාදයි: රසායනික ශක්තිය → විද්‍යුත් ශක්තිය.",
+"වඩා ප්‍රතික්‍රියාශීලී ලෝහය (උදා. Zn) ඉලෙක්ට්‍රෝන අහිමි කර සෘණ <b>ඇනෝඩය</b> වේ; අඩු ප්‍රතික්‍රියාශීලී (Cu) ධන <b>කැතෝඩය</b> වේ.",
+"සක්‍රියතා ශ්‍රේණියේ ලෝහ අතර දුර වැඩි වන තරමට වෝල්ටීයතාව විශාල වේ. වියළි කෝෂ සහ මෝටර් රථ බැටරි ප්‍රායෝගික කෝෂ වේ."
+],
+"s11-12-2": [
+"<b>විද්‍යුත් විච්ඡේදනය</b> විලීන හෝ දිය කළ අයනික සංයෝගයක් වියෝජනය කිරීමට විදුලිය භාවිත කරයි: විද්‍යුත් ශක්තිය → රසායනික ශක්තිය.",
+"ධන අයන (කැටායන) සෘණ කැතෝඩයට ගොස් ඉලෙක්ට්‍රෝන ලබා ගනී; සෘණ අයන (ඇනායන) ධන ඇනෝඩයට ගොස් ඉලෙක්ට්‍රෝන අහිමි කරයි.",
+"ජලය (අම්ල ස්වල්පයක් සමඟ) කැතෝඩයේ H₂ ද ඇනෝඩයේ O₂ ද පරිමාවෙන් 2 : 1 ලෙස දෙයි. භාවිත: විද්‍යුත් ලෝහාලේපනය, තඹ පිරිසිදු කිරීම, ප්‍රතික්‍රියාශීලී ලෝහ නිස්සාරණය."
+],
+"s11-12-3": [
+"යකඩ <b>මලකඩ කෑමට</b> <b>ඔක්සිජන් සහ ජලය</b> දෙකම අවශ්‍යයි; ලුණු එය වේගවත් කරයි (වෙරළබඩ ප්‍රදේශ). මලකඩ සජලීය යකඩ(III) ඔක්සයිඩ් වේ.",
+"බාධකයකින් වැළැක්වීම: තීන්ත, තෙල්, ග්‍රීස්, ප්ලාස්ටික් ආලේපනය, ටින් ආලේපනය.",
+"<b>ගැල්වනයිස් කිරීම</b> (සින්ක් ආලේපනය) සහ <b>පූජා ආරක්ෂණය</b> (නැව් සහ නළවල Mg හෝ Zn කුට්ටි) ක්‍රියා කරන්නේ යකඩ වෙනුවට වඩා ප්‍රතික්‍රියාශීලී ලෝහය විඛාදනය වන බැවිනි."
+],
+"s11-13-1": [
+"චුම්බකයකට උත්තර සහ දක්ෂිණ ධ්‍රැවයක් ඇත. සමාන ධ්‍රැව විකර්ෂණය වේ; අසමාන ධ්‍රැව ආකර්ෂණය වේ.",
+"චුම්බක ක්ෂේත්‍ර රේඛා චුම්බකයෙන් පිටත N සිට S දක්වා යයි; ක්ෂේත්‍රය ප්‍රබලම තැන (ධ්‍රැවවල) ඒවා ළංවම ඇත.",
+"යකඩ සහ වානේ චුම්බක වේ; යකඩ පහසුවෙන් චුම්බක වී ඉක්මනින් එය අහිමි කරයි (මෘදු), වානේ එය රඳවා ගනී (දෘඪ, ස්ථිර චුම්බක)."
+],
+"s11-13-2": [
+"ධාරාවක් චුම්බක ක්ෂේත්‍රයක් සාදයි. සෘජු කම්බියක් වටා ක්ෂේත්‍ර රේඛා වෘත්ත වේ (දකුණු අත් ග්‍රහණ නීතිය).",
+"දඟරයක් (පරිනාලිකාව) දණ්ඩ චුම්බකයක් මෙන් ක්‍රියා කරයි. යකඩ හරයක් සමඟ එය <b>විද්‍යුත් චුම්බකයකි</b>: වැඩි පොටවල් සහ වැඩි ධාරාවක් සමඟ ප්‍රබල වන අතර එය ක්‍රියාවිරහිත කළ හැකිය.",
+"චුම්බක ක්ෂේත්‍රයක ධාරාවක් ගෙන යන කම්බියකට බලයක් දැනේ (ෆ්ලෙමින්ගේ වම් අත් නීතිය). <b>විදුලි මෝටරයක්</b> ක්‍රියා කරන්නේ මෙලෙසිනි."
+],
+"s11-13-3": [
+"දඟරයක චුම්බකයක් චලනය කිරීමෙන් (හෝ ක්ෂේත්‍රයක දඟරයක්) වෝල්ටීයතාවක් ප්‍රේරණය වේ: වෙනස් වන චුම්බක ක්ෂේත්‍රයක් විදුලිය සාදයි. වේගවත් චලනය, ප්‍රබල චුම්බකය සහ වැඩි පොටවල් වැඩි වෝල්ටීයතාවක් දෙයි.",
+"<b>ජනක යන්ත්‍ර</b> (ඩයිනමෝ) බලාගාරවල AC විදුලිය නිපදවීමට මෙය භාවිත කරයි.",
+"<b>පරිණාමකයක්</b> AC වෝල්ටීයතාව වෙනස් කරයි: Vs ÷ Vp = Ns ÷ Np. සම්ප්‍රේෂණය සඳහා අධිකර, නිවාස සහ ආරෝපක සඳහා අවකර."
+],
+"s11-14-1": [
+"<b>හයිඩ්‍රොකාබනවල</b> කාබන් සහ හයිඩ්‍රජන් පමණක් ඇත. ප්‍රධාන ප්‍රභවය: බොරතෙල් සහ ස්වාභාවික වායුව.",
+"<b>ඇල්කේනවල</b> (CₙH₂ₙ₊₂) තනි C–C බන්ධන පමණක් ඇත (සංතෘප්ත): මෙතේන් CH₄, ඊතේන් C₂H₆, ප්‍රොපේන් C₃H₈, බියුටේන් C₄H₁₀ (LPG).",
+"<b>ඇල්කීනවල</b> (CₙH₂ₙ) C=C ද්විත්ව බන්ධනයක් ඇත (අසංතෘප්ත): එතීන් C₂H₄. ඒවා එක් එක් සාමාජිකයා CH₂ කින් වෙනස් වන <b>සමජාතීය ශ්‍රේණියක්</b> සාදයි."
+],
+"s11-14-2": [
+"එහි ද්විත්ව බන්ධනය පහසුවෙන් ප්‍රතික්‍රියා කරන බැවින් (ආකලන ප්‍රතික්‍රියා) එතීන් ප්‍රධාන අමුද්‍රව්‍යයකි.",
+"එතීන් + ජලය → <b>එතනෝල්</b> (C₂H₅OH), ඉන්ධනයක් සහ ද්‍රාවකයක්. සීනි යීස්ට් සමඟ පැසවීමෙන් ද එතනෝල් සෑදේ.",
+"එතීන් + හයිඩ්‍රජන් → ඊතේන්; එතීන් අණු එකට එක් වීම → පොලිතීන්."
+],
+"s11-14-3": [
+"<b>බහුඅවයවිකයක්</b> යනු කුඩා <b>ඒකඅවයවික</b> බොහොමයක් එක් කිරීමෙන් සෑදෙන ඉතා විශාල අණුවකි.",
+"ස්වාභාවික බහුඅවයවික: පිෂ්ටය, සෙලියුලෝස්, ප්‍රෝටීන, ස්වාභාවික රබර්. කෘත්‍රිම: පොලිතීන්, PVC, නයිලෝන්, පොලිස්ටයිරීන්.",
+"බොහෝ ප්ලාස්ටික් ජෛව හායනය නොවන අතර ගොඩබිම සහ මුහුද දූෂණය කරයි. ඒවා අඩු කරන්න, නැවත භාවිත කරන්න, ප්‍රතිචක්‍රීකරණය කරන්න."
+],
+"s11-15-1": [
+"ජීවියා → ගහනය (එක් විශේෂයක්) → ප්‍රජාව (ප්‍රදේශයක සියලු විශේෂ) → පරිසර පද්ධතිය (ප්‍රජාව + අජීවී පරිසරය) → ජෛවගෝලය.",
+"ශක්තිය <b>ආහාර දාම</b> දිගේ ගලයි: නිෂ්පාදකයා → ප්‍රාථමික පාරිභෝගිකයා → ද්විතීයික පාරිභෝගිකයා…; එක් එක් ඊළඟ මට්ටමට ගමන් කරන්නේ 10% පමණ පමණි.",
+"අන්තර්ක්‍රියා: තරඟය, විලෝපනය, අන්‍යෝන්‍යවාදය (දෙපසම වාසි), සහභෝජිතාව (එක් අයෙකුට වාසි) සහ පරපෝෂිතාව (එක් අයෙකුට හානි)."
+],
+"s11-15-2": [
+"ද්‍රව්‍ය ප්‍රතිචක්‍රීකරණය වේ. <b>කාබන් චක්‍රය</b>: ප්‍රභාසංශ්ලේෂණය CO₂ ඉවත් කරයි; ශ්වසනය, වියෝජනය සහ දහනය එය ආපසු ලබා දෙයි.",
+"<b>නයිට්‍රජන් චක්‍රය</b>: බැක්ටීරියා N₂ තිර කරයි (උදා. රනිල ශාකවල මුල් ගැටිතිවල), වියෝජක ඇමෝනියා සාදයි, නයිට්‍රීකාරක බැක්ටීරියා ශාක සඳහා නයිට්‍රේට සාදයි, විනයිට්‍රීකාරක බැක්ටීරියා N₂ ආපසු දෙයි.",
+"<b>ජල චක්‍රය</b>: වාෂ්පීකරණය, උත්ස්වේදනය, ඝනීභවනය, වර්ෂාව."
+],
+"s11-15-3": [
+"<b>වාතය</b>: CO₂ සහ මෙතේන් (හරිතාගාර ආචරණය, ගෝලීය උණුසුම), SO₂ සහ NOₓ (අම්ල වැසි), CFC (ඕසෝන් ක්ෂය), දුම සහ දූවිලි.",
+"<b>ජලය</b>: අපජලය, පොහොර (සුපෝෂණය: ඇල්ගී පිපීම ඔක්සිජන් වැය කරයි), තෙල්, බැර ලෝහ. <b>පස</b>: ප්ලාස්ටික්, පළිබෝධනාශක, ඉලෙක්ට්‍රොනික අපද්‍රව්‍ය.",
+"සමහර පළිබෝධනාශක සහ බැර ලෝහ ආහාර දාම දිගේ එකතු වේ (<b>ජෛව විශාලනය</b>), ඉහළම පාරිභෝගිකයන්ට වැඩිපුරම හානි කරයි."
+],
+"s11-15-4": [
+"අඩු ව්‍යායාම, අධික සීනි, ලුණු සහ මේද, දුම්පානය සහ මත්පැන් සහිත නවීන ජීවන රටා බෝ නොවන රෝග (දියවැඩියාව, හෘද රෝග) වැඩි කරයි.",
+"<b>තිරසාර සංවර්ධනය</b> අනාගත පරම්පරාවලට ඔවුන්ගේ අවශ්‍යතා සපුරා ගැනීමේ හැකියාවට හානි නොකර අද අවශ්‍යතා සපුරාලයි.",
+"ක්‍රියාමාර්ග: පුනර්ජනනීය ශක්තිය, වනාන්තර සහ තෙත්බිම් ආරක්ෂා කිරීම, අඩු කිරීම–නැවත භාවිතය–ප්‍රතිචක්‍රීකරණය, කොම්පෝස්ට් කිරීම, ජලය සහ විදුලිය ඉතිරි කිරීම."
+]
+},
+"ta": {
+"s10-1-1": [
+"காபோவைதரேற்றுகள் காபன், ஐதரசன், ஒட்சிசன் ஆகியவற்றால் ஆனவை. அவை உயிரினங்களின் முதன்மைச் சக்தி மூலமாகும்.",
+"<b>ஒருசக்கரைட்டுகள்</b> தனி வெல்ல அலகுகள்: குளுக்கோசு, பிரக்டோசு, கலக்டோசு.",
+"இரண்டு அலகுகள் இணைந்து <b>இருசக்கரைட்டு</b> (சுக்குரோசு, மோல்ற்றோசு, இலக்ரோசு) உருவாகிறது. பல அலகுகள் இணைந்து <b>பல்சக்கரைட்டு</b> (மாப்பொருள், கிளைக்கோசன், செலுலோசு) உருவாகிறது.",
+"தாவரங்கள் மாப்பொருளைச் சேமிக்கின்றன; விலங்குகள் ஈரலிலும் தசைகளிலும் கிளைக்கோசனைச் சேமிக்கின்றன. செலுலோசு தாவரக் கலச்சுவர்களை உருவாக்குகிறது."
+],
+"s10-1-2": [
+"புரதங்களில் C, H, O, N உம் சில வேளை S உம் உள்ளன. அவற்றின் கட்டமைப்பு அலகுகள் <b>அமினோவமிலங்கள்</b>.",
+"ஏறத்தாழ 20 வகை அமினோவமிலங்கள் வெவ்வேறு வரிசைகளில் இணைந்து ஆயிரக்கணக்கான புரதங்களை உருவாக்குகின்றன.",
+"புரதங்கள் உடலைக் கட்டியெழுப்பிப் பழுதுபார்க்கின்றன; நொதியங்கள், ஓமோன்கள் (இன்சுலின் போன்றவை), பிறபொருளெதிரிகள், ஈமோகுளோபின் ஆகியவற்றை உருவாக்குகின்றன.",
+"<b>நொதியங்கள்</b> கலங்களில் இரசாயனத் தாக்கங்களை விரைவுபடுத்தும் புரதங்கள்; எ.கா. அமிலேசு மாப்பொருளை மோல்ற்றோசாக உடைக்கிறது."
+],
+"s10-1-3": [
+"இலிப்பிட்டுகளில் (கொழுப்புகள், எண்ணெய்கள்) C, H, O உள்ளன; காபோவைதரேற்றுகளை விட ஒட்சிசன் மிகக் குறைவு.",
+"எளிய இலிப்பிட்டு ஒரு <b>கிளிசரோல்</b> மூன்று <b>கொழுப்பமிலங்களுடன்</b> இணைந்தது.",
+"இலிப்பிட்டுகள் ஒரு கிராமுக்குக் காபோவைதரேற்றை விட இருமடங்கு சக்தி தருகின்றன; உடலைக் காவலிடுகின்றன; உறுப்புகளைப் பாதுகாக்கின்றன; கலமென்சவ்வுகளை உருவாக்குகின்றன.",
+"கொழுப்புகள் அறை வெப்பநிலையில் திண்மம்; எண்ணெய்கள் திரவம். கொழுப்பு தாளில் ஒளிகசியும் கறையை விடும்."
+],
+"s10-1-4": [
+"கருவமிலங்களில் (DNA, RNA) C, H, O, N, P உள்ளன. அவற்றின் அலகுகள் <b>நியூக்கிளியோரைட்டுகள்</b>.",
+"நியூக்கிளியோரைட்டு = பொசுபேற்றுக் கூட்டம் + ஐந்து காபன் வெல்லம் + நைதரசன் மூலம்.",
+"DNA இரட்டைச் சுருளி. அதன் மூலங்கள் A–T, C–G எனச் சோடியாகின்றன. அது பரம்பரைத் தகவல்களைக் காவுகிறது.",
+"RNA பொதுவாக ஒற்றை இழை; புரதங்களை உருவாக்க உதவுகிறது."
+],
+"s10-1-5": [
+"உடலின் ஏறத்தாழ 70% நீர். கலத் தாக்கங்கள் நிகழும் ஊடகம் அதுவே.",
+"நீர் மூலக்கூறு <b>முனைவுள்ளது</b>: ஒட்சிசன் சற்று மறை (δ−), ஐதரசன்கள் சற்று நேர் (δ+). மூலக்கூறுகள் ஐதரசன் பிணைப்புகளால் கவர்கின்றன.",
+"இதனால் நீர் பல பொருட்களைக் கரைக்கிறது; உயர் தன்வெப்பக் கொள்ளளவு கொண்டது (உடல் வெப்பநிலையை நிலைப்படுத்தும்); ஒட்டற்பண்புடையது (தாவரங்களில் நீர் மேலேற உதவும்)."
+],
+"s10-1-6": [
+"கனியுப்புகள் உடலுக்குச் சிறிய அளவில் தேவையான மூலகங்கள். அவை உணவிலிருந்தும் நீரிலிருந்தும் கிடைக்கின்றன.",
+"கல்சியம்: எலும்புகள், பற்கள். இரும்பு: ஈமோகுளோபின் (குறைபாடு குருதிச்சோகை). அயடின்: தைரொட்சின் (குறைபாடு கழுத்துக்கழலை).",
+"சோடியம், பொற்றாசியம்: நரம்புக் கணத்தாக்கங்கள், நீர்ச் சமநிலை. தாவரங்களுக்கு N, P, K, Mg (பச்சையத்துக்கு) தேவை."
+],
+"s10-1-7": [
+"விற்றமின்கள் ஆரோக்கியத்துக்கு மிகச் சிறிய அளவில் தேவையான சேதனப் பொருட்கள்.",
+"<b>கொழுப்பில் கரைவன</b>: A, D, E, K. <b>நீரில் கரைவன</b>: B கூட்டம், C (சேமிக்கப்படாது, நாளாந்தம் தேவை).",
+"A குறைபாடு: மாலைக்கண். D: என்புருக்கி. C: ஸ்கேர்வி (முரசிலிருந்து குருதிப்பெருக்கு). K: குருதி உறைதல் தாமதம். B₁: பெரிபெரி."
+],
+"s10-2-1": [
+"<b>தூரம்</b> பயணித்த பாதையின் மொத்த நீளம். அதற்குப் பருமன் மட்டுமே உண்டு (எண்ணி).",
+"<b>இடப்பெயர்ச்சி</b> தொடக்கத்திலிருந்து முடிவு வரையான குறித்த திசையிலான நேர்கோட்டுத் தூரம். அதற்குப் பருமனும் திசையும் உண்டு (காவி).",
+"ஓடுபாதையைச் சுற்றி நடந்து திரும்பினால் தூரம் அதிகம், இடப்பெயர்ச்சி பூச்சியம்."
+],
+"s10-2-2": [
+"<b>கதி</b> அலகு நேரத்தில் பயணித்த தூரம்.",
+"சராசரிக் கதி = மொத்தத் தூரம் ÷ மொத்த நேரம். அலகு: m s⁻¹ (km h⁻¹ உம்).",
+"கதிமானி அந்தக் கணத்தின் கதியைக் (கணக் கதி) காட்டுகிறது.",
+"km h⁻¹ ஐ m s⁻¹ ஆக மாற்ற 1000 ஆல் பெருக்கி 3600 ஆல் வகுக்க (÷ 3.6)."
+],
+"s10-2-3": [
+"<b>வேகம்</b> அலகு நேரத்தில் இடப்பெயர்ச்சி: குறித்த திசையிலான கதி. அது காவி.",
+"வேகம் = இடப்பெயர்ச்சி ÷ நேரம், அலகு m s⁻¹, திசையுடன் (எ.கா. வடக்கே 5 m s⁻¹).",
+"மாறாக் கதியில் வளைவைச் சுற்றும் காரின் வேகம் மாறுகிறது, ஏனெனில் அதன் திசை மாறுகிறது."
+],
+"s10-2-4": [
+"<b>ஆர்முடுகல்</b> அலகு நேரத்தில் வேக மாற்றம்.",
+"a = (v − u) ÷ t, இங்கு u ஆரம்ப வேகம், v இறுதி வேகம். அலகு: m s⁻².",
+"வேகம் குறைதல் மறை ஆர்முடுகல் (அமர்முடுகல்).",
+"இயக்கச் சமன்பாடுகள்: v = u + at, s = ut + ½at²."
+],
+"s10-2-5": [
+"இடப்பெயர்ச்சி–நேர வரைபில் <b>படித்திறன்</b> (சாய்வு) வேகம்.",
+"கிடைக் கோடு: ஓய்வு. நேரான சாய்வுக் கோடு: சீரான வேகம்.",
+"மேலும் செங்குத்தாகும் வளைவு: வேகம் கூடுகிறது. தட்டையாகும் வளைவு: வேகம் குறைகிறது."
+],
+"s10-2-6": [
+"வேக–நேர வரைபில் <b>படித்திறன்</b> ஆர்முடுகல்.",
+"<b>வரைபின் கீழுள்ள பரப்பு</b> இடப்பெயர்ச்சி.",
+"கிடைக் கோடு: சீரான வேகம். மேல்நோக்கிச் சாய்வு: சீரான ஆர்முடுகல். கீழ்நோக்கிச் சாய்வு: சீரான அமர்முடுகல்."
+],
+"s10-2-7": [
+"சுயாதீனமாக விழும் பொருட்கள் (வளித்தடை இல்லாமல்) ஒரே வீதத்தில் வேகமெடுக்கின்றன: <b>g ≈ 10 m s⁻²</b> (9.8 m s⁻²).",
+"வெற்றிடத்தில் இறகும் நாணயமும் ஒன்றாக விழுகின்றன. வளியில் வளித்தடை இறகை மெதுவாக்குகிறது.",
+"ஓய்விலிருந்து விழும் பொருளுக்கு: v = gt, h = ½gt²."
+],
+"s10-3-1": [
+"அணுவில் புரோத்தன்களும் (+) நியூத்திரன்களும் (ஏற்றமில்லை) கொண்ட சிறிய, பாரமான <b>கரு</b> உண்டு. இலத்திரன்கள் (−) கூடுகளில் அதைச் சுற்றி இயங்குகின்றன.",
+"இரதபோர்ட் கருவைக் காட்டினார்; போர் இலத்திரன்களைச் சூரியனைச் சுற்றும் கோள்கள் போல நிலையான சக்தி மட்டங்களில் (கூடுகளில்) அமைத்தார்.",
+"<b>அணுவெண் Z</b> = புரோத்தன்களின் எண்ணிக்கை. <b>திணிவெண் A</b> = புரோத்தன்கள் + நியூத்திரன்கள். நடுநிலை அணுவில் புரோத்தன்களின் எண்ணிக்கையளவு இலத்திரன்கள் உண்டு."
+],
+"s10-3-2": [
+"இலத்திரன்கள் உள்ளிருந்து கூடுகளை நிரப்புகின்றன: முதல் கூடு 2, இரண்டாவது 8, மூன்றாவது 8 (முதல் 20 மூலகங்களுக்கு).",
+"எ.கா.: Na (Z = 11) 2, 8, 1. Cl (Z = 17) 2, 8, 7. Ca (Z = 20) 2, 8, 8, 2.",
+"வெளிக்கூட்டிலுள்ள இலத்திரன்கள் (<b>வலுவளவு இலத்திரன்கள்</b>) மூலகம் தாக்கமடையும் விதத்தைத் தீர்மானிக்கின்றன."
+],
+"s10-3-3": [
+"மூலகங்கள் அணுவெண் ஏறுவரிசையில் ஒழுங்குபடுத்தப்பட்டுள்ளன.",
+"கிடை நிரைகள் <b>ஆவர்த்தனங்கள்</b>: ஆவர்த்தன எண் = இலத்திரன் கூடுகளின் எண்ணிக்கை.",
+"நிலைக்குத்து நிரல்கள் <b>கூட்டங்கள்</b>: ஒரு கூட்டத்திலுள்ள மூலகங்களுக்கு ஒரே எண்ணிக்கையான வெளி இலத்திரன்களும் ஒத்த இயல்புகளும் உண்டு.",
+"மெண்டலீவ் அணுத்திணிவின்படி மூலகங்களை ஒழுங்குபடுத்தி, கண்டுபிடிக்கப்படாத மூலகங்களுக்கு இடைவெளி விட்டார்."
+],
+"s10-3-4": [
+"<b>சமதானிகள்</b> ஒரே மூலகத்தின் (ஒரே புரோத்தன்கள்) வெவ்வேறு நியூத்திரன் எண்ணிக்கை, ஆகவே வெவ்வேறு திணிவெண்கள் கொண்ட அணுக்கள்.",
+"எ.கா.: காபன்-12, காபன்-13, காபன்-14; ஐதரசன், தியூற்றீரியம், திரித்தியம்.",
+"சமதானிகளுக்கு ஒரே இரசாயன இயல்புகள் உண்டு. சில கதிரியக்கமுள்ளவை; மருத்துவம், காலக்கணிப்பு (C-14), சக்தி ஆகியவற்றில் பயன்படுகின்றன."
+],
+"s10-3-5": [
+"ஆவர்த்தனத்தில் (இடமிருந்து வலம்) உலோக இயல்பு குறைகிறது; அணுக்கள் சிறிதாகின்றன.",
+"கூட்டம் 1 இல் (காரவுலோகங்கள்) கீழ்நோக்கித் தாக்குதிறன் கூடுகிறது: K, Na ஐ விடவும் Na, Li ஐ விடவும் வலுவாகத் தாக்கமடைகின்றன.",
+"கூட்டம் 17 இல் (அலசன்கள்) கீழ்நோக்கித் தாக்குதிறன் குறைகிறது: F > Cl > Br. கூட்டம் 18 வாயுக்கள் அரிதாகவே தாக்கமடைகின்றன."
+],
+"s10-3-6": [
+"<b>உலோகங்கள்</b>: மினுமினுப்பு, வெப்பம், மின்சாரத்தைச் சிறப்பாகக் கடத்தும், தகடாக்கலும் இழுபடுதன்மையும், பொதுவாக உயர் உருகுநிலை. நேர் அயன்களை உருவாக்கும்.",
+"<b>அல்லுலோகங்கள்</b>: மங்கல், மோசமான கடத்திகள் (காரீயம் தவிர), திண்மமாக இருக்கும்போது நொருங்கும். மறை அயன்களை உருவாக்கும் அல்லது இலத்திரன்களைப் பகிரும்.",
+"<b>உலோகப்போலிகள்</b> (B, Si) இரண்டின் இயல்புகளையும் கொண்டவை. சிலிக்கன் இலத்திரனியலில் பயன்படும் குறைகடத்தி."
+],
+"s10-3-7": [
+"<b>வலுவளவு</b> மூலகத்தின் சேரும் திறன்: பெரும்பாலும் அணு கொடுக்கும், பெறும் அல்லது பகிரும் இலத்திரன்களின் எண்ணிக்கை.",
+"சூத்திரம் எழுத வலுவளவுகளை மாற்றிவைத்து (குறுக்கு முறை) எளிதாக்குக: Al (3), O (2) → Al₂O₃.",
+"மூலிகங்கள் கூட்டமாகச் செயற்படுகின்றன: OH⁻ (1), NO₃⁻ (1), SO₄²⁻ (2), CO₃²⁻ (2), NH₄⁺ (1). எ.கா.: Ca(OH)₂."
+],
+"s10-4-1": [
+"<b>விசை</b> தள்ளல் அல்லது இழுத்தல். அது இயக்கத்தைத் தொடங்க, நிறுத்த, கதியை அல்லது திசையை மாற்ற, அல்லது வடிவத்தை மாற்ற முடியும். அலகு: நியூற்றன் (N).",
+"சமநிலை விசைகள் ஒன்றையொன்று நீக்குகின்றன: இயக்கம் மாறாது. சமநிலையற்ற விசைகள் இயக்கத்தை மாற்றும் விளையுளைத் தருகின்றன.",
+"<b>நியூற்றனின் முதல் விதி</b>: விளையுள் விசை தாக்காதவரை பொருள் ஓய்விலோ மாறா வேகத்திலோ இருக்கும். இந்தப் போக்கு <b>சடத்துவம்</b>.",
+"கார் திடீரென நிற்கும்போது உங்கள் உடல் தொடர்ந்து இயங்குவதால் இருக்கைப் பட்டிகள் உங்களைப் பாதுகாக்கின்றன."
+],
+"s10-4-2": [
+"பொருளின் ஆர்முடுகல் விளையுள் விசைக்கு நேர்விகிதசமமும் அதன் திணிவுக்கு நேர்மாறு விகிதசமமுமாகும்.",
+"<b>F = m a</b>. ஒரு நியூற்றன் 1 kg க்கு 1 m s⁻² ஆர்முடுகலைத் தரும் விசை.",
+"அதே ஆர்முடுகலைப் பெற ஏற்றப்பட்ட லொறிக்கு வெற்று லொறியை விடப் பெரிய விசை தேவை."
+],
+"s10-4-3": [
+"ஒவ்வொரு தாக்கத்துக்கும் சமனானதும் எதிரானதுமான மறுதாக்கம் உண்டு.",
+"இரண்டு விசைகளும் <b>வெவ்வேறு</b> பொருட்களில் தாக்குவதால் ஒன்றையொன்று நீக்குவதில்லை.",
+"எ.கா.: ஏவுகணை வாயுவைக் கீழே தள்ள, வாயு ஏவுகணையை மேலே தள்ளுகிறது; நீந்தும்போது நீரைப் பின்னே தள்ளி முன்னோக்கிச் செல்கிறீர்கள்."
+],
+"s10-4-4": [
+"<b>உந்தம்</b> = திணிவு × வேகம், p = m v. அலகு: kg m s⁻¹. அது காவி.",
+"பாரமான லொறியும் வேகமான துப்பாக்கிக் குண்டும் பெரிய உந்தத்தைக் கொண்டிருக்கலாம்.",
+"விளையுள் விசை உந்த மாற்ற வீதத்துக்குச் சமம்: F = (mv − mu) ÷ t. மெதுவாக நிறுத்துவது (காற்றுப்பைகள், மணல் குழிகள்) சிறிய விசையைக் குறிக்கும்."
+],
+"s10-4-5": [
+"<b>திணிவு</b> பொருளிலுள்ள சடப்பொருளின் அளவு (kg). இடத்துக்கு இடம் மாறாது.",
+"<b>நிறை</b> பொருளின் மீதான புவியீர்ப்பு விசை: W = m g (N). விற்றராசினால் அளக்கப்படுகிறது.",
+"சந்திரனில் g ஏறத்தாழ 1.6 m s⁻²; ஆகவே உங்கள் நிறை ஏறத்தாழ ஆறில் ஒன்றாகும், திணிவு அதேதான்."
+],
+"s10-5-1": [
+"<b>உராய்வு</b> தொடுகையிலுள்ள இரு மேற்பரப்புகளுக்கிடையே இயக்கத்தை எதிர்க்கும் விசை.",
+"வழுவழுப்பாகத் தோன்றும் மேற்பரப்புகளிலும் ஒன்றோடொன்று சிக்கும் சிறு மேடுபள்ளங்கள் உண்டு.",
+"உராய்வு மேற்பரப்பின் வழியே, பொருள் இயங்கும் அல்லது இயங்க முயலும் திசைக்கு எதிராகத் தாக்குகிறது."
+],
+"s10-5-2": [
+"பொருள் இயங்காதவரை <b>நிலையியல் உராய்வு</b> தள்ளலுக்குச் சமமாக அதிகரிக்கிறது.",
+"இயங்குவதற்குச் சற்று முன்னுள்ள அதிகூடிய நிலையியல் உராய்வு <b>எல்லை உராய்வு</b>.",
+"இயங்கியதும் <b>இயக்க உராய்வு</b> தாக்குகிறது. அது எல்லை உராய்வை விடச் சற்றுக் குறைவு."
+],
+"s10-5-3": [
+"எல்லை உராய்வு <b>மேற்பரப்புகளின் இயல்பில்</b> தங்கியுள்ளது: கரடுமுரடான மேற்பரப்புகள் கூடிய உராய்வைத் தரும்.",
+"அது <b>செவ்வன் மறுதாக்கத்துடன்</b> (மேற்பரப்புகள் எவ்வளவு அழுத்துகின்றன) கூடுகிறது.",
+"அது தொடுகைப் பரப்பில் தங்கியிருப்பதில்லை."
+],
+"s10-5-4": [
+"பயனுள்ளது: நடத்தல், நிறுத்திகள், சில்லுப் பிடிப்பு, எழுதுதல், பொருட்களைப் பிடித்தல், தீக்குச்சி பற்றவைத்தல்.",
+"பிரச்சினைகள்: இயந்திரப் பாகங்கள் தேய்தல், வெப்பமாகச் சக்தி வீணாதல், குறைந்த வினைத்திறன்.",
+"உயவுப்பொருள் (எண்ணெய், கிறீஸ்), பந்துத் தாங்கிகள், வழுவழுப்பான மேற்பரப்பு, ஓட்டவடிவம் மூலம் உராய்வைக் குறைக்கலாம். அச்சுப் பள்ளங்கள், கரடுமுரடான அடிப்பாகம் மூலம் கூட்டலாம்."
+],
+"s10-6-1": [
+"<b>கலம்</b> உயிரின் அடிப்படைக் கட்டமைப்பு, தொழிற்பாட்டு அலகு.",
+"இரொபேட் ஹூக் தக்கைக் \"கலங்களை\" அவதானித்தார் (1665). சிலைடன், சுவான் <b>கலக் கொள்கையை</b> முன்வைத்தனர்; கலங்கள் கலங்களிலிருந்து மட்டுமே தோன்றுகின்றன என விர்க்கோ சேர்த்தார்.",
+"கலக் கொள்கை: எல்லா உயிரினங்களும் கலங்களால் ஆனவை; கலம் உயிரின் அலகு; எல்லாக் கலங்களும் இருக்கும் கலங்களிலிருந்து தோன்றுகின்றன."
+],
+"s10-6-2": [
+"இரண்டிலும் கலமென்சவ்வு, குழியவுரு, கரு, இழைமணிகள், இரைபோசோம்கள் உள்ளன.",
+"தாவரக் கலங்களில் மட்டுமே <b>கலச்சுவர்</b> (செலுலோசு), <b>பச்சையவுருமணிகள்</b>, பெரிய மையப் <b>புன்வெற்றிடம்</b> உண்டு.",
+"விலங்குக் கலங்களில் புன்மையத்திகள் உண்டு; பொதுவாக வட்டமானவை, சிறியவை."
+],
+"s10-6-3": [
+"<b>கரு</b>: கலத்தைக் கட்டுப்படுத்தும், DNA கொண்டது. <b>இழைமணிகள்</b>: காற்றுச் சுவாசம் சக்தியை (ATP) வெளியிடுகிறது.",
+"<b>பச்சையவுருமணிகள்</b>: ஒளித்தொகுப்பு. <b>இரைபோசோம்கள்</b>: புரதம் தொகுக்கும். <b>அகக்கலவுருச் சிறுவலை</b>: கலத்தினுள் கடத்தல். <b>கொல்கியுடல்</b>: பொதியிட்டுச் சுரக்கும்.",
+"<b>கலமென்சவ்வு</b>: தேர்ந்து புகவிடும், உள்ளே வருவதையும் வெளியேறுவதையும் கட்டுப்படுத்தும். <b>புன்வெற்றிடம்</b>: கலச்சாற்றைச் சேமித்துக் கலத்தை விறைப்பாக்கும்."
+],
+"s10-6-4": [
+"உயிரினங்கள் <b>கலப்பிரிவு</b> மூலம் புதிய கலங்களை உருவாக்கி வளர்கின்றன.",
+"<b>இழையுருப்பிரிவு</b> ஒரே நிறமூர்த்த எண்ணிக்கையுடைய ஒத்த இரு கலங்களை உருவாக்கும்: வளர்ச்சி, பழுதுபார்ப்பு, இலிங்கமில் இனப்பெருக்கத்துக்கு.",
+"<b>ஒடுக்கற்பிரிவு</b> அரைவாசி நிறமூர்த்தங்களுடைய நான்கு கலங்களை உருவாக்கும்: புணரிகள் (பாலணுக்கள்)."
+],
+"s10-7-1": [
+"அணுக்களைக் கிராமில் நிறுக்க முடியாத அளவு இலேசானவை; ஆகவே நியமத்துடன் ஒப்பிடுகிறோம்: காபன்-12 அணுவின் திணிவின் பன்னிரண்டில் ஒன்று.",
+"<b>சார் அணுத்திணிவு (Ar)</b> = ஒரு அணுவின் திணிவு ÷ (C-12 அணுத்திணிவின் 1/12). அலகு இல்லை.",
+"எ.கா.: H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, Cl = 35.5, Ca = 40."
+],
+"s10-7-2": [
+"<b>சார் மூலக்கூற்றுத் திணிவு (Mr)</b> சூத்திரத்திலுள்ள எல்லா அணுக்களின் சார் அணுத்திணிவுகளின் கூட்டுத்தொகை.",
+"H₂O: 2 × 1 + 16 = 18. CO₂: 12 + 2 × 16 = 44.",
+"அயன் சேர்வைகளுக்கு அது சார் சூத்திரத் திணிவு: NaCl = 23 + 35.5 = 58.5."
+],
+"s10-7-3": [
+"<b>அவகாதரோ மாறிலி</b> 6.022 × 10²³. அது 12 g காபன்-12 இலுள்ள அணுக்களின் எண்ணிக்கை.",
+"எந்தப் பொருளினதும் இத்தொகைத் துணிக்கைகளுக்கு அதன் Ar அல்லது Mr க்குச் சமமான கிராம் திணிவு உண்டு.",
+"எ.கா.: 6.022 × 10²³ நீர் மூலக்கூறுகளின் திணிவு 18 g."
+],
+"s10-7-4": [
+"<b>மூல்</b> 6.022 × 10²³ துணிக்கைகளைக் கொண்ட பதார்த்தத்தின் அளவு.",
+"<b>மூலர் திணிவு</b> = ஒரு மூலின் கிராம் திணிவு (g mol⁻¹), எண்ணளவில் Ar அல்லது Mr க்குச் சமம்.",
+"மூல் எண்ணிக்கை n = திணிவு (g) ÷ மூலர் திணிவு. துணிக்கைகள் = n × 6.022 × 10²³."
+],
+"s10-8-1": [
+"எல்லா உயிரினங்களும் ஒரு கலத்தால் (தனிக்கல, எ.கா. அமீபா, பரமேசியம்) அல்லது பல கலங்களால் (பல்கல) ஆனவை.",
+"பல்கல உயிரினங்களில்: கலங்கள் → இழையங்கள் → அங்கங்கள் → தொகுதிகள் → உயிரினம்.",
+"<b>போசணை</b>: தற்போசணிகள் (தாவரங்கள்) ஒளித்தொகுப்பால் தம் உணவைத் தயாரிக்கின்றன; பிறபோசணிகள் (விலங்குகள், பூஞ்சணங்கள்) ஆக்கப்பட்ட உணவை எடுக்கின்றன."
+],
+"s10-8-2": [
+"<b>சுவாசம்</b> ஒவ்வொரு உயிர்க்கலத்திலும் உணவிலிருந்து சக்தியை வெளியிடுகிறது. காற்றுச் சுவாசம்: குளுக்கோசு + ஒட்சிசன் → காபனீரொட்சைட்டு + நீர் + சக்தி.",
+"காற்றின்றிய சுவாசம் (ஒட்சிசன் இல்லாமல்) குறைந்த சக்தியை வெளியிடுகிறது: மதுவம் எதனோலையும் CO₂ ஐயும் உருவாக்கும்; தசைகள் இலக்ரிக்கமிலத்தை உருவாக்கும்.",
+"<b>கழிவகற்றல்</b> உடலின் இரசாயனத் தாக்கங்கள் உருவாக்கும் கழிவுகளை அகற்றும்: CO₂ (நுரையீரல்), யூரியா (சிறுநீரகம்), வியர்வை (தோல்)."
+],
+"s10-8-3": [
+"<b>உறுத்துணர்ச்சி</b>: உயிரினங்கள் மாற்றங்களை (தூண்டல்களை) உணர்ந்து துலங்குகின்றன. தாவரங்கள் ஒளியை நோக்கி வளர்கின்றன (ஒளித்திருப்பம்).",
+"விலங்குகள் நரம்புத் தொகுதி, ஓமோன்கள் மூலம் இணைக்கின்றன.",
+"<b>அசைவு</b>: விலங்குகள் இடம்விட்டு இடம் நகர்கின்றன; தாவரங்கள் பகுதிகளை அசைக்கின்றன (தொட்டாற்சிணுங்கி இலைகள் தொட்டால் மடிகின்றன)."
+],
+"s10-8-4": [
+"<b>இனப்பெருக்கம்</b> புதிய தனியன்களை உருவாக்குகிறது: இலிங்கமில் (ஒரு பெற்றோர், ஒத்த சந்ததி) அல்லது இலிங்க (இரு பெற்றோர், புணரிகள் இணைதல்).",
+"<b>வளர்ச்சி</b> புதிய கலங்களை உருவாக்குவதால் பருமனிலோ உலர் திணிவிலோ ஏற்படும் நிலையான அதிகரிப்பு.",
+"<b>விருத்தி</b> உயிரினம் முதிரும்போது வடிவத்திலும் தொழிலிலும் ஏற்படும் மாற்றம் (எ.கா. முட்டை → குடம்பி → கூட்டுப்புழு → வண்ணத்துப்பூச்சி)."
+],
+"s10-9-1": [
+"<b>விளையுள்</b> ஒன்றாகத் தாக்கும் எல்லா விசைகளுக்கும் சமமான விளைவுள்ள தனி விசை.",
+"ஒரே கோட்டில் ஒரே திசையிலுள்ள விசைகள் கூடுகின்றன.",
+"எதிர்த் திசைகளில் கழிக்கவும்: விளையுள் பெரிய விசையின் திசையில் தாக்கும்."
+],
+"s10-9-2": [
+"ஒத்த இரு சமாந்தர விசைகளின் விளையுள் = அவற்றின் கூட்டுத்தொகை; அவற்றுக்குச் சமாந்தரம்.",
+"அது பெரிய விசைக்கு அருகிலுள்ள புள்ளியில் தாக்குகிறது; அப்புள்ளியைச் சுற்றி F₁ × d₁ = F₂ × d₂.",
+"எ.கா.: கம்பில் சுமையைக் காவும் இருவர் சுமை நடுவில் இல்லாவிடின் சமனின்றிப் பகிர்வர்."
+],
+"s10-9-3": [
+"கோணத்திலுள்ள இரு விசைகளுக்கு <b>இணைகர விதியைப்</b> பயன்படுத்துக: இரண்டையும் ஒரு புள்ளியிலிருந்து இணைகரத்தின் இரு பக்கங்களாக வரைக.",
+"அப்புள்ளியிலிருந்து வரையும் மூலைவிட்டம் பருமனிலும் திசையிலும் விளையுள்.",
+"90° இல் R = √(F₁² + F₂²). கோணம் சிறிதாக விளையுள் பெரிதாகும்."
+],
+"s10-10-1": [
+"அணுக்கள் நிறைந்த வெளிக்கூட்டைப் (சடத்துவ வாயு போல) பெறப் பிணைகின்றன.",
+"உலோக அணு அல்லுலோக அணுவுக்கு இலத்திரன்களைக் <b>கொடுக்கிறது</b>. உலோகம் நேர் அயனாகவும் அல்லுலோகம் மறை அயனாகவும் மாறுகின்றன.",
+"எதிர் ஏற்ற அயன்களுக்கிடையிலான வலுவான கவர்ச்சி <b>அயன் பிணைப்பு</b>. அயன் சேர்வைகள் NaCl போன்ற பாரிய சாலகங்களை உருவாக்குகின்றன."
+],
+"s10-10-2": [
+"அல்லுலோக அணுக்கள் வெளிக்கூடுகளை நிரப்ப இலத்திரன் சோடிகளைப் <b>பகிர்கின்றன</b>. ஒவ்வொரு பகிர்ந்த சோடியும் ஒரு பங்கீட்டுவலுப் பிணைப்பு.",
+"ஒற்றைப் பிணைப்பு: H₂, Cl₂, H₂O, CH₄. இரட்டைப் பிணைப்பு: O₂, CO₂. மும்மைப் பிணைப்பு: N₂.",
+"பங்கீட்டுவலுப் பொருட்கள் பொதுவாகக் குறைந்த உருகுநிலையுள்ள மூலக்கூறுகள்; வைரமும் காரீயமும் பாரிய பங்கீட்டுவலுச் சாலகங்கள்."
+],
+"s10-10-3": [
+"வெவ்வேறு இரு அணுக்கள் இலத்திரன்களைப் பகிரும்போது கூடிய மின்னெதிர்த்தன்மையுடைய அணு அவற்றை அருகே இழுக்கிறது: பிணைப்பு <b>முனைவுள்ளது</b> (δ+, δ−).",
+"மூலக்கூறுகளுக்கிடையிலான விசைகள் (மூலக்கூற்றிடை விசைகள்) மூலக்கூறுகளுக்குள்ளிருக்கும் பிணைப்புகளை விட வலுக்குறைந்தவை. நீர் மூலக்கூறுகளுக்கிடையிலான ஐதரசன் பிணைப்புகள் வலுவான உதாரணம்.",
+"வலுவான மூலக்கூற்றிடை விசைகள் உயர் கொதிநிலையைக் குறிக்கும்: நீர் சிறிய மூலக்கூறாயினும் 100 °C இல் கொதிக்கிறது."
+],
+"s10-10-4": [
+"<b>அயன்</b>: உயர் உருகு, கொதிநிலைகள், பொதுவாக நீரில் கரையும், உருகிய அல்லது கரைந்த நிலையில் மின்சாரத்தைக் கடத்தும் (அயன்கள் இயங்கலாம்), திண்மமாக அல்ல.",
+"<b>பங்கீட்டுவலு மூலக்கூறுகள்</b>: குறைந்த உருகு, கொதிநிலைகள், பல திரவங்கள் அல்லது வாயுக்கள், பொதுவாக மின்சாரத்தைக் கடத்தா.",
+"காரீயம் பங்கீட்டுவலு ஆயினும் அதன் அடுக்குகளுக்கிடையே சுயாதீன இலத்திரன்கள் இருப்பதால் மின்சாரத்தைக் கடத்தும்."
+],
+"s10-11-1": [
+"ஒரு புள்ளியைச் சுற்றிய விசையின் திருப்பல் விளைவு அதன் <b>திருப்புதிறன்</b>: திருப்புதிறன் = விசை × சுழலிடத்திலிருந்து செங்குத்துத் தூரம். அலகு: N m.",
+"சிறிய விசை பெரிய திருப்புதிறனைத் தரும்படி கதவுப் பிடி கீலிலிருந்து தூரத்தில் உள்ளது.",
+"திருப்புதிறன் தத்துவம்: சமநிலையில் மொத்த வலஞ்சுழித் திருப்புதிறன் = மொத்த இடஞ்சுழித் திருப்புதிறன்."
+],
+"s10-11-2": [
+"<b>விசையிணை</b> ஒரே கோட்டில் தாக்காத சமனான, எதிரான, சமாந்தர இரு விசைகள்.",
+"விசையிணை பொருளைச் சுழற்றும் மட்டுமே; நகர்த்தாது. இணையின் திருப்புதிறன் = ஒரு விசை × அவற்றுக்கிடையிலான செங்குத்துத் தூரம்.",
+"எ.கா.: சுக்கானைத் திருப்புதல், குழாய், திருகாணிச் சுரை, போத்தல் மூடியைத் திறத்தல்."
+],
+"s10-12-1": [
+"பொருளின் மீதான விளையுள் விசையும் விளையுள் திருப்புதிறனும் பூச்சியமாகும்போது அது <b>சமநிலையில்</b> உள்ளது.",
+"இரு விசைகளின் கீழ் அவை பருமனில் சமனானவை, திசையில் எதிரானவை, ஒரே கோட்டிலானவையாக இருக்க வேண்டும்.",
+"எ.கா.: நூலில் தொங்கும் விளக்கு: மேல்நோக்கிய இழுவிசை கீழ்நோக்கிய நிறைக்குச் சமம்."
+],
+"s10-12-2": [
+"சமநிலையிலுள்ள ஒருதள சமாந்தர மூன்று விசைகளுக்கு: மேல்நோக்கிய விசைகளின் கூட்டு = கீழ்நோக்கிய விசைகளின் கூட்டு.",
+"மேலும், எந்தப் புள்ளியைச் சுற்றியும் திருப்புதிறன்கள் சமனாகும்.",
+"எ.கா.: சுமையுடன் இரு தாங்கிகளில் பலகை; இரு விற்றராசுகளால் பிடிக்கப்பட்ட மீற்றர் அளவுகோல்."
+],
+"s10-12-3": [
+"சமநிலையிலுள்ள சமாந்தரமில்லா மூன்று விசைகளும் ஒரு புள்ளியூடாகச் செல்ல வேண்டும் (ஒருங்கிசைவானவை).",
+"அவற்றில் ஏதேனும் இரண்டின் விளையுள் மூன்றாவதுக்குச் சமனானதும் எதிரானதுமாகும்.",
+"தலையிலிருந்து வாலுக்கு வரைய மூன்று விசைகளும் மூடிய முக்கோணத்தை உருவாக்குகின்றன (விசை முக்கோணம்)."
+],
+"s10-13-1": [
+"<b>வகைப்பாடு</b> பொது இயல்புகளின்படி உயிரினங்களைக் குழுவாக்குகிறது. கற்பதை எளிதாக்கி அவற்றின் தொடர்பைக் காட்டுகிறது.",
+"செயற்கை வகைப்பாடு சில எளிய இயல்புகளைப் (வாழிடம், கால்கள்) பயன்படுத்துகிறது. இயற்கை வகைப்பாடு பல இயல்புகளையும் கூர்ப்புத் தொடர்புகளையும் பயன்படுத்துகிறது.",
+"மட்டங்கள்: ஆட்சி, இராச்சியம், கணம்/பிரிவு, வகுப்பு, வரிசை, குடும்பம், சாதி, இனம்."
+],
+"s10-13-2": [
+"கார்ல் வூஸ் (1990) உயிரை மூன்று ஆட்சிகளாகப் பிரித்தார்: <b>ஆக்கியா</b>, <b>பற்றீரியா</b>, <b>யூகரியா</b>.",
+"ஆக்கியாவும் பற்றீரியாவும் புரோக்கரியோட்டுகள் (உண்மைக் கரு இல்லை). யூகரியாக் கலங்களில் கரு உண்டு.",
+"யூகரியாவில் நான்கு இராச்சியங்கள்: புரொட்டிஸ்டா, பங்கை, பிளான்டே, அனிமேலியா."
+],
+"s10-13-3": [
+"பூக்காத, விதையற்ற தாவரங்கள்: பாசிகள் (உண்மை வேர்கள் இல்லை), பன்னங்கள் (வேர், தண்டு, இலை, கலனிழையம் உண்டு). வித்திகளால் இனம்பெருக்கும்.",
+"வித்துமூடியிலிகள் (எ.கா. பைன், சைக்கசு) பழத்தினுள் இல்லாத திறந்த விதைகளைக் கொண்டவை.",
+"பூக்கும் தாவரங்கள் (வித்துமூடியுளிகள்) பழங்களினுள் விதைகளைக் கொண்டவை. <b>ஒருவித்திலை</b>: ஒரு வித்திலை, சமாந்தர நரம்புகள், நார்வேர்கள். <b>இருவித்திலை</b>: இரு வித்திலைகள், வலை நரம்புகள், ஆணிவேர்."
+],
+"s10-13-4": [
+"முள்ளந்தண்டிலிகளுக்கு முதுகெலும்பு இல்லை: எ.கா. நிடேரியா (ஐதரா), தட்டைப்புழுக்கள், அனெலிடா (மண்புழு), மொலஸ்கா (நத்தை), ஆத்ரோப்போடா (பூச்சிகள், நண்டுகள்), எக்கைனோடேர்மேற்றா (நட்சத்திர மீன்).",
+"முள்ளந்தண்டுளிகளுக்கு (கோடேற்றா கணம்) முதுகெலும்பு உண்டு: மீன்கள், ஈரூடகவாழிகள், ஊர்வன, பறவைகள், முலையூட்டிகள்.",
+"முலையூட்டிகளுக்கு மயிர் உண்டு; குட்டிகளுக்குப் பால் ஊட்டும்; (பெரும்பாலும்) உயிருள்ள குட்டிகளை ஈனும்."
+],
+"s10-13-5": [
+"ஒவ்வொரு இனத்துக்கும் இருபகுதி அறிவியற் பெயர் உண்டு: <b>சாதி இனம்</b>; கரோலஸ் லின்னேயஸ் அறிமுகப்படுத்தினார்.",
+"சாதி பெரிய எழுத்திலும் இனம் சிறிய எழுத்திலும் தொடங்கும். சாய்வெழுத்தில் அச்சிடுக; கையால் எழுதும்போது ஒவ்வொரு சொல்லையும் அடிக்கோடிடுக.",
+"எ.கா.: மனிதன் <i>Homo sapiens</i>; தென்னை <i>Cocos nucifera</i>; நெல் <i>Oryza sativa</i>."
+],
+"s10-14-1": [
+"பல தாவரங்கள் பெற்றோரின் ஒரு பகுதியிலிருந்து புதிய தாவரங்களை வளர்க்கின்றன: இது <b>பதியமுறை இனப்பெருக்கம்</b>. இளம் தாவரங்கள் பெற்றோருக்கு ஒத்தவை.",
+"இயற்கை: தண்டுக் கிழங்குகள் (உருளைக்கிழங்கு), வேர்த்தண்டு (இஞ்சி), குமிழ் (வெங்காயம்), ஓடிகள் (வல்லாரை), இலைகள் (பிரயோபில்லம்).",
+"செயற்கை: துண்டங்கள், பதிவைத்தல், ஒட்டுதல், அரும்பொட்டல், இழைய வளர்ப்பு. விரைவில் பல ஒத்த தாவரங்களைத் தந்து நல்ல வகைகளைப் பேணுகின்றன."
+],
+"s10-14-2": [
+"பூ இனப்பெருக்க அங்கம். <b>கேசரங்கள்</b> (மகரந்தக்கூடு + இழை) மகரந்தத்தை உருவாக்கும்; <b>சூலகம்</b> (சூலகமுடி, சூலகத்தண்டு, சூலகப்பை) சூல்வித்துகளைக் கொண்டது.",
+"<b>மகரந்தச் சேர்க்கை</b>: பூச்சிகள், காற்று, நீர், பறவைகளால் மகரந்தம் மகரந்தக்கூட்டிலிருந்து சூலகமுடிக்குச் செல்கிறது.",
+"<b>கருக்கட்டல்</b>: மகரந்தக் குழாய் சூல்வித்து வரை வளர்ந்து ஆண் புணரி முட்டையுடன் இணைகிறது. சூல்வித்து விதையாகவும் சூலகப்பை பழமாகவும் மாறுகின்றன."
+],
+"s10-14-3": [
+"விதை முளைக்க <b>நீர், ஒட்சிசன், பொருத்தமான வெப்பநிலை</b> தேவை.",
+"நீர் சேமித்த உணவை வளரும் முளையத்துக்காக வெல்லமாக உடைக்கும் நொதியங்களைச் செயற்படுத்துகிறது.",
+"முதலில் முளைவேர் (இளம் வேர்), பின் முளைத்தண்டு (இளம் தண்டு) வெளிவருகின்றன."
+],
+"s10-14-4": [
+"விதைகள் விந்துகளையும் தெஸ்தெஸ்தரோன் ஓமோனையும் உருவாக்குகின்றன. சூலகங்கள் முட்டைகளையும் ஈஸ்ட்ரஜன், புரோஜெஸ்ரரோன் ஓமோன்களையும் உருவாக்குகின்றன.",
+"<b>மாதவிடாய் வட்டம்</b> ஏறத்தாழ 28 நாள்கள்: கருப்பை உட்படை தடிக்கிறது, 14 ஆம் நாளளவில் முட்டை வெளியேறுகிறது (சூல்முட்டை வெளியேற்றம்), கருக்கட்டல் இல்லாவிடின் படை உதிர்கிறது (மாதவிடாய்).",
+"கருக்கட்டல் பலோப்பியன் குழாயில் நிகழ்கிறது; முளையம் கருப்பையில் வளர்ந்து சூல்வித்தகம் வழியாக உணவும் ஒட்சிசனும் பெறுகிறது."
+],
+"s10-15-1": [
+"<b>அமுக்கம்</b> அலகுப் பரப்பில் தாக்கும் விசை: P = F ÷ A. அலகு: பஸ்கல் (Pa) = N m⁻².",
+"கூரிய கத்தியின் சிறிய பரப்பு பெரிய அமுக்கத்தைத் தருவதால் நன்றாக வெட்டுகிறது.",
+"உழவு இயந்திரங்களுக்கும் யானைகளுக்கும் அகன்ற கால்கள் அல்லது சில்லுகள்: பெரிய பரப்பு சிறிய அமுக்கத்தைத் தருவதால் அவை அமிழ்வதில்லை."
+],
+"s10-15-2": [
+"திரவ அமுக்கம் ஆழத்துடனும் திரவ அடர்த்தியுடனும் கூடுகிறது: <b>P = h ρ g</b>.",
+"குறித்த ஆழத்தில் எல்லாத் திசைகளிலும் சமமாகத் தாக்குகிறது; கொள்கலனின் வடிவத்தில் தங்கியிருப்பதில்லை.",
+"அதனால்தான் அணைச் சுவர்கள் அடியில் தடிப்பானவை."
+],
+"s10-15-3": [
+"மூடிய திரவத்துக்குப் பிரயோகிக்கப்படும் அமுக்கம் திரவத்தின் எல்லாப் பகுதிகளுக்கும் சமமாகக் கடத்தப்படுகிறது.",
+"நீரியல் அமுக்கியில் சிறிய முசலத்தின் மீதான சிறிய விசை பெரிய முசலத்தில் பெரிய விசையைத் தருகிறது: F₂ = F₁ × A₂ ÷ A₁.",
+"பயன்கள்: நீரியல் தூக்கிகள், வாகன நிறுத்திகள், நீரியல் உயர்த்திகள், அகழ்வு இயந்திரங்கள்."
+],
+"s10-15-4": [
+"எமக்கு மேலுள்ள வளியின் நிறை <b>வளிமண்டல அமுக்கத்தை</b> உண்டாக்குகிறது; கடல் மட்டத்தில் ஏறத்தாழ 100 000 Pa (1 வளிமண்டலம்).",
+"உயரச் செல்லச் செல்ல மேலுள்ள வளி குறைவதால் அது குறைகிறது.",
+"அது பாரமானியால் அளக்கப்படுகிறது. குடிக்கும் குழாய், உறிஞ்சு கிண்ணம், ஊசிக்குழாய் ஆகியவை வளியமுக்கத்தால் வேலை செய்கின்றன."
+],
+"s10-15-5": [
+"திரவம் அதிலுள்ள பொருளை மேலே தள்ளுகிறது: இது <b>மேலுதைப்பு</b>. நீரில் பொருள் இலேசாகத் தோன்றும்.",
+"<b>ஆக்கிமிடீசின் தத்துவம்</b>: மேலுதைப்பு = இடம்பெயர்ந்த திரவத்தின் நிறை.",
+"மேலுதைப்பு நிறைக்குச் சமமாகும்போது பொருள் மிதக்கும். திரவத்தை விட அடர்த்தி குறைந்தவை மிதக்கும்; கூடியவை அமிழும்."
+],
+"s10-16-1": [
+"<b>பௌதிக மாற்றம்</b> புதிய பொருளை உருவாக்காது; பொதுவாக எளிதில் மீளச்செய்யலாம்: மெழுகு உருகல், உப்புக் கரைதல், கல் நொருக்கல்.",
+"<b>இரசாயன மாற்றம்</b> புதிய பொருட்களை உருவாக்குகிறது: விறகு எரிதல், இரும்பு துருப்பிடித்தல், சமைத்தல்.",
+"இரசாயன மாற்றத்தின் அடையாளங்கள்: வாயு வெளியேறல், நிற மாற்றம், வீழ்படிவு உருவாதல், வெப்பம் அல்லது ஒளி வெளியேறல்/உறிஞ்சப்படல்."
+],
+"s10-16-2": [
+"இரசாயனச் சமன்பாடு சூத்திரங்களுடன் தாக்கிகள் → விளைவுகளைக் காட்டுகிறது.",
+"அணுக்கள் உருவாக்கப்படுவதோ அழிக்கப்படுவதோ இல்லை; ஆகவே <b>சமன்செய்த சமன்பாட்டில்</b> இருபுறமும் ஒவ்வொரு அணுவும் சம எண்ணிக்கையில் உள்ளது.",
+"சூத்திரங்களுக்கு முன்னுள்ள எண்களை மாற்றிச் சமன்செய்க; உள்ளேயுள்ள சிறிய எண்களை ஒருபோதும் அல்ல."
+],
+"s10-16-3": [
+"<b>சேர்க்கை</b>: இரு பொருட்கள் ஒன்றாகின்றன. 2Mg + O₂ → 2MgO.",
+"<b>பிரிகை</b>: ஒரு பொருள் எளியவையாக உடைகிறது. CaCO₃ → CaO + CO₂ (வெப்பமாக்கலில்).",
+"<b>தனி இடப்பெயர்ச்சி</b>: தாக்குதிறன் கூடிய மூலகம் குறைந்ததை வெளியேற்றுகிறது. Zn + CuSO₄ → ZnSO₄ + Cu. <b>இரட்டை இடப்பெயர்ச்சி</b>: அயன்கள் பங்காளிகளை மாற்றுகின்றன, அடிக்கடி வீழ்படிவு உருவாகிறது. BaCl₂ + Na₂SO₄ → BaSO₄↓ + 2NaCl."
+],
+"s10-16-4": [
+"வளியுடன்: சோடியம் உடனே மங்குகிறது; மகனீசியம் பிரகாசமான வெண்சுவாலையுடன் எரிகிறது; செப்பு வெப்பமாக்கும்போது மட்டும் மெதுவாகக் கருக்கிறது.",
+"நீருடன்: Na, K தீவிரமாகத் தாக்கமடைந்து ஐதரசனும் காரமும் தருகின்றன; Mg குளிர்நீருடன் மிக மெதுவாகவும் நீராவியுடன் வேகமாகவும் தாக்கமடைகிறது.",
+"ஐதான அமிலங்களுடன்: Mg > Zn > Fe ஐதரசன் குமிழ்களைத் தருகின்றன (Mg உடன் மிக வேகம்); செப்பு தாக்கமடைவதில்லை."
+],
+"s10-16-5": [
+"மிகக் கூடியதிலிருந்து குறைந்த தாக்குதிறன் வரை: K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Hg, Ag, Au.",
+"தொடரில் மேலுள்ள உலோகம் கீழுள்ளதை அதன் உப்புக் கரைசலிலிருந்து இடம்பெயர்க்கும்.",
+"ஐதரசனுக்குக் கீழுள்ள உலோகங்கள் ஐதான அமிலங்களுடன் ஐதரசனைத் தருவதில்லை. தாக்கமற்ற உலோகங்கள் (Au, Ag) இயற்கையில் சுயாதீனமாகக் காணப்படுகின்றன."
+],
+"s10-16-6": [
+"<b>ஒட்சிசன்</b>: பொற்றாசியம் பரமங்கனேற்றை வெப்பமாக்குக, அல்லது மங்கனீசீரொட்சைட்டுக்கு ஐதரசன் பரவொட்சைட்டு சேர்க்கவும். கனன்றெரியும் குச்சி மீண்டும் எரியும்.",
+"<b>ஐதரசன்</b>: ஐதான ஐதரோகுளோரிக்கமிலத்துடன் நாகம். \"பொப்\" ஒலியுடன் எரியும். வளியை விட இலேசானது.",
+"<b>காபனீரொட்சைட்டு</b>: ஐதான ஐதரோகுளோரிக்கமிலத்துடன் கல்சியம் காபனேற்று (சலவைக்கல்). சுண்ணாம்பு நீரைப் பால்நிறமாக்கும்; எரிதலுக்கு உதவாது."
+],
+"s10-17-1": [
+"தாக்கத்தின் <b>வீதம்</b> தாக்கிகள் பயன்படும் அல்லது விளைவுகள் உருவாகும் வேகம்.",
+"வீதம் = அளவு மாற்றம் ÷ நேரம், எ.கா. செக்கனுக்குச் சேகரிக்கப்படும் வாயுக் கனவளவு.",
+"தாக்கம் தொடக்கத்தில் மிக வேகமானது; தாக்கிகள் பயன்படப் பயன்பட மெதுவாகிறது."
+],
+"s10-17-2": [
+"தாக்கமடையத் துணிக்கைகள் போதிய சக்தியுடன் மோத வேண்டும். பயனுள்ள மோதல்களைக் கூட்டும் எதுவும் தாக்கத்தை விரைவுபடுத்தும்.",
+"உயர் <b>வெப்பநிலை</b>, உயர் <b>செறிவு</b> (வாயுக்களுக்கு அமுக்கம்), பெரிய <b>மேற்பரப்பு</b> (கட்டிகளுக்குப் பதில் தூள்) யாவும் வீதத்தைக் கூட்டுகின்றன.",
+"<b>ஊக்கி</b> பயன்படுத்தப்படாமல் தாக்கத்தை விரைவுபடுத்துகிறது, எ.கா. ஐதரசன் பரவொட்சைட்டுப் பிரிகைக்கு MnO₂."
+],
+"s10-18-1": [
+"விசை பொருளை விசையின் திசையில் நகர்த்தும்போது வேலை செய்யப்படுகிறது.",
+"<b>W = F × s</b>. அலகு: யூல் (J). 1 J = 1 N 1 m நகர்தல்.",
+"பாரமான பையை அசையாமல் பிடித்திருப்பது அதன் மீது வேலை செய்யாது; ஏனெனில் அது நகர்வதில்லை."
+],
+"s10-18-2": [
+"<b>சக்தி</b> வேலை செய்யும் ஆற்றல் (J). வடிவங்கள்: இயக்க, அழுத்த, வெப்ப, ஒளி, ஒலி, மின், இரசாயன, அணுக்கரு.",
+"இயக்கச் சக்தி Eₖ = ½ m v². ஈர்ப்பு அழுத்தச் சக்தி Eₚ = m g h.",
+"<b>சக்தி காக்கப்படுகிறது</b>: ஒரு வடிவிலிருந்து இன்னொன்றுக்கு மாறுகிறது, உருவாக்கப்படுவதோ அழிக்கப்படுவதோ இல்லை."
+],
+"s10-18-3": [
+"<b>வலு</b> வேலை செய்யும் அல்லது சக்தி மாற்றும் வீதம்: P = W ÷ t. அலகு: வாற்று (W) = J s⁻¹.",
+"ஒரே படிக்கட்டில் ஏறும் இரு மாணவர்கள் ஒரே வேலையைச் செய்கின்றனர்; வேகமானவருக்குக் கூடிய வலு.",
+"1 kW = 1000 W. 60 W குமிழ் ஒவ்வொரு செக்கனும் 60 J சக்தி பயன்படுத்துகிறது."
+],
+"s10-19-1": [
+"உரசுவதால் இலத்திரன்கள் ஒரு பொருளிலிருந்து இன்னொன்றுக்குச் செல்லலாம்; நிலையான ஏற்றங்கள் விடப்படுகின்றன: <b>நிலைமின்</b>. ஒத்த ஏற்றங்கள் தள்ளும்; ஒவ்வாதவை கவரும்.",
+"ஏற்றங்களின் பாய்ச்சல் <b>மின்னோட்டம்</b>. கம்பிகளில் இலத்திரன்கள் அதைக் காவுகின்றன.",
+"மின்னல் நிலைமின்னின் பாரிய இறக்கம்."
+],
+"s10-19-2": [
+"<b>மின்னோட்டம்</b> (I) ஏற்றப் பாய்ச்சல் வீதம்; தொடராக இணைத்த <b>அம்பியர்மானியால்</b> அம்பியரில் (A) அளக்கப்படுகிறது.",
+"இரு புள்ளிகளுக்கிடையிலான <b>அழுத்த வேறுபாடு</b> (V) மின்னோட்டத்தைச் செலுத்துகிறது; சமாந்தரமாக இணைத்த <b>வோல்ற்றுமானியால்</b> வோல்ற்றில் (V) அளக்கப்படுகிறது.",
+"கலத்தின் <b>மின்னியக்க விசை (மி.இ.வி.)</b> மின்னோட்டம் பாயாதபோது அதன் குறுக்கேயுள்ள அ.வே. வழக்கமான மின்னோட்டம் + இலிருந்து − க்கு; இலத்திரன்கள் − இலிருந்து + க்கு."
+],
+"s10-19-3": [
+"மாறா வெப்பநிலையிலுள்ள உலோகக் கடத்திக்கு மின்னோட்டம் அ.வே. க்கு விகிதசமம்: <b>V = I R</b>.",
+"R என்பது <b>தடை</b>, ஓமில் (Ω). அதே அ.வே. க்குப் பெரிய தடை குறைந்த மின்னோட்டத்தையே அனுமதிக்கும்.",
+"ஓம் கடத்தியின் V–I வரைபு உற்பத்தி வழியான நேர்கோடு; அதன் படித்திறன் R."
+],
+"s10-19-4": [
+"நீண்ட கம்பிக்குக் கூடிய தடை (R ∝ நீளம்).",
+"தடித்த கம்பிக்குக் குறைந்த தடை (R ∝ 1 ÷ குறுக்குவெட்டுப் பரப்பு).",
+"தடை பொருளிலும் தங்கியுள்ளது (செப்பு குறைவு, நைக்குரோம் கூடுதல்); உலோகங்களுக்கு வெப்பநிலையுடன் கூடுகிறது."
+],
+"s10-19-5": [
+"<b>தடையிகள்</b> சுற்றுகளில் மின்னோட்டத்தைக் கட்டுப்படுத்துகின்றன. நிலைத் தடையிகளுக்கு ஒரு பெறுமானம்; மாறும் தடையிகளைச் (தடைமாற்றி) சீராக்கலாம், ஒலிக் கட்டுப்பாடு போல.",
+"காபன் தடையியின் பெறுமானம் நிறப் பட்டிகளால் காட்டப்படுகிறது: முதல் இரண்டும் இலக்கங்கள், மூன்றாவது பூச்சியங்களின் எண்ணிக்கை (கறுப்பு 0, பழுப்பு 1, சிவப்பு 2, செம்மஞ்சள் 3, மஞ்சள் 4, பச்சை 5, நீலம் 6, ஊதா 7, சாம்பல் 8, வெள்ளை 9).",
+"எ.கா.: பழுப்பு, கறுப்பு, சிவப்பு = 1, 0, இரு பூச்சியங்கள் = 1000 Ω = 1 kΩ."
+],
+"s10-19-6": [
+"<b>தொடர்</b>: ஒரே பாதை; ஒவ்வொன்றினூடாகவும் அதே மின்னோட்டம்; R = R₁ + R₂ + … ; அ.வே. பகிரப்படுகிறது.",
+"<b>சமாந்தரம்</b>: பல பாதைகள்; ஒவ்வொன்றுக்கும் அதே அ.வே.; 1/R = 1/R₁ + 1/R₂ ; மொத்தத் தடை மிகச் சிறியதை விடக் குறைவு.",
+"ஒவ்வொரு உபகரணமும் முழு வழங்கல் வோல்ற்றளவைப் பெற்றுத் தனியே இயக்கப்படக்கூடியதாக வீட்டுச் சுற்றுகள் சமாந்தரமாக இணைக்கப்படுகின்றன."
+],
+"s10-20-1": [
+"ஓர் இனத்தின் உறுப்பினர்கள் வேறுபடுகின்றனர்: இது <b>வேறுபாடு</b>.",
+"<b>தொடர் வேறுபாடு</b> பெறுமான வீச்சைக் கொண்டது (உயரம், நிறை). <b>தொடரில் வேறுபாடு</b> தெளிவான குழுக்களைக் கொண்டது (குருதி வகை, நாக்கைச் சுருட்டும் ஆற்றல்).",
+"வேறுபாடு பரம்பரையலகுகளாலும் (பாரம்பரியம்) சூழலாலும் (உணவு, காலநிலை) ஏற்படுகிறது."
+],
+"s10-20-2": [
+"கிரெகர் மெண்டல் தூய உயர, தூய குட்டைப் பட்டாணித் தாவரங்களைக் கலப்புச் செய்தார். முதல் சந்ததி (F₁) அனைத்தும் உயரமானவை.",
+"F₁ ஐத் தற்கலப்புச் செய்ய F₂ இல் உயர, குட்டைத் தாவரங்கள் 3 : 1 விகிதத்தில் தோன்றின.",
+"உயரம் (T) <b>ஆட்சியுடையது</b>; குட்டை (t) <b>பின்னிடைவானது</b>; இரு பின்னிடைவு எதிருருக்கள் இருக்கும்போது மட்டும் (tt) வெளிப்படும்."
+],
+"s10-20-3": [
+"<b>பரம்பரையலகு</b> ஓர் இயல்பைக் கட்டுப்படுத்தும் நிறமூர்த்தத்திலுள்ள DNA பகுதி. அதன் வெவ்வேறு வடிவங்கள் <b>எதிருருக்கள்</b> (T, t).",
+"<b>பரம்பரைத் தோற்றவமைப்பு</b> எதிருருத் தொகுதி (TT, Tt, tt). <b>புறத்தோற்றவமைப்பு</b> வெளித்தெரியும் இயல்பு (உயரம் அல்லது குட்டை).",
+"<b>ஓரினநுகம்</b>: ஒத்த இரு எதிருருக்கள் (TT அல்லது tt). <b>பல்லினநுகம்</b>: வேறுபட்ட இரு எதிருருக்கள் (Tt). மனிதருக்கு 23 சோடி நிறமூர்த்தங்கள்."
+],
+"s10-20-4": [
+"மனிதருக்கு ஒரு சோடி பால் நிறமூர்த்தங்கள்: பெண்கள் XX, ஆண்கள் XY.",
+"எல்லா முட்டைகளும் X கொண்டவை; விந்துகளில் அரைவாசி X, அரைவாசி Y.",
+"ஆகவே தந்தையின் விந்து குழந்தையின் பாலைத் தீர்மானிக்கிறது; ஆண் அல்லது பெண் குழந்தைக்கான வாய்ப்பு 1 : 1."
+],
+"s10-20-5": [
+"சில கோளாறுகள் பரம்பரையலகுகளால் கடத்தப்படுகின்றன, எ.கா. தலசீமியா (இலங்கையில் பொதுவானது), குருதியுறையாமை, நிறக்குருடு, வெண்தோல்.",
+"திருமணத்துக்கு முன் குருதிப் பரிசோதனை தலசீமியா உள்ள குழந்தை பிறக்கும் அபாயத்தை அறியத் தம்பதியருக்கு உதவும்.",
+"<b>பரம்பரைப் பொறியியல்</b> பயனுள்ள பரம்பரையலகுகளைப் பிற உயிரினங்களுக்கு மாற்றுகிறது: மனித இன்சுலினை உருவாக்கும் பற்றீரியா, பீடை எதிர்ப்புப் பயிர்கள்."
+],
+"s11-1-1": [
+"<b>இழையம்</b> ஒரு தொழிலுக்காக இணைந்து செயற்படும் ஒத்த கலங்களின் கூட்டம்.",
+"<b>பிரியிழையம்</b> புதிய கலங்களை உருவாக்கப் பிரிகிறது: தண்டு, வேர் நுனிகளில் (நீள வளர்ச்சி), மாறிழையத்தில் (தடிப்பு வளர்ச்சி).",
+"<b>நிலையிழையங்கள்</b>: புடைக்கலவிழையம் (சேமிப்பு, மெல்லிய சுவர்), ஒட்டுக்கலவிழையம் (இளம் தண்டில் தாங்கல்), வல்லருகுக்கலவிழையம் (வலிமை, தடித்த சுவர்), காழ் (நீரும் கனியுப்புகளும் மேலே), உரியம் (உணவு கடத்தல்)."
+],
+"s11-1-2": [
+"<b>மேலணியிழையம்</b> மேற்பரப்புகளை மூடிக் குழாய்களை உள்வரிசைப்படுத்துகிறது (தோல், குடல் உட்படை).",
+"<b>தொடுப்பிழையம்</b> இணைத்துத் தாங்குகிறது: என்பு, கசியிழையம், குருதி, கொழுப்பு.",
+"<b>தசையிழையம்</b> சுருங்குகிறது: வன்கூட்டுத்தசை (இச்சையுள்ள), மழமழப்புத்தசை (குடற்சுவர்), இதயத்தசை (களைப்படையாது). <b>நரம்பிழையம்</b> கணத்தாக்கங்களாகச் செய்திகளைக் கடத்துகிறது."
+],
+"s11-2-1": [
+"பச்சைத் தாவரங்கள் பச்சையம் பிடிக்கும் ஒளிச்சக்தியால் காபனீரொட்சைட்டு, நீரிலிருந்து குளுக்கோசை உருவாக்குகின்றன: <b>6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂</b>.",
+"வீதம் <b>ஒளிச்செறிவு, CO₂ செறிவு, வெப்பநிலை</b> (நீர், பச்சையம்) ஆகியவற்றில் தங்கியுள்ளது.",
+"மிகக் குறைவாக உள்ள காரணி வீதத்தைக் கட்டுப்படுத்துகிறது (<b>எல்லைப்படுத்தும் காரணி</b>). நொதியங்கள் சேதமடைவதால் அதிக வெப்பநிலை அதை மெதுவாக்குகிறது."
+],
+"s11-2-2": [
+"குளுக்கோசு முதல் விளைவு; சேமிப்புக்காக அது விரைவில் <b>மாப்பொருளாக</b> மாற்றப்படுவதால் இலைகளை மாப்பொருளுக்குச் சோதிக்கிறோம்.",
+"மாப்பொருள் சோதனை: இலையை நீரில் கொதிக்கவைத்து (கொல்லும்), பின் நீர்த்தொட்டியில் அற்ககோலில் (பச்சையத்தை அகற்றும்), கழுவி அயடீன் இடுக. நீல-கறுப்பு மாப்பொருளைக் காட்டும்.",
+"ஒட்சிசன் பக்க விளைவு: கனன்ற குச்சியை மீண்டும் எரிக்கும்."
+],
+"s11-2-3": [
+"அது ஏறத்தாழ எல்லா உணவுச் சங்கிலிகளினதும் தொடக்கம்: எமது உணவு யாவும் நேரடியாகவோ மறைமுகமாகவோ அதிலிருந்து வருகிறது.",
+"நாம் சுவாசிக்கும் ஒட்சிசனை வெளியிட்டுக் காபனீரொட்சைட்டை அகற்றி வளியின் வாயுச் சமநிலையைப் பேண உதவுகிறது.",
+"புதைபடிவ எரிபொருள்கள் (நிலக்கரி, எண்ணெய்) நீண்ட காலத்துக்கு முன் ஒளித்தொகுப்பால் சேமிக்கப்பட்ட சக்தி."
+],
+"s11-3-1": [
+"<b>கலவையில்</b> இரசாயன ரீதியாக இணையாத இரண்டு அல்லது கூடுதல் பொருட்கள் உள்ளன; ஒவ்வொன்றும் தன் இயல்புகளைப் பேணுகிறது; அளவுகள் மாறலாம்.",
+"<b>ஏகவினக்</b> கலவைகள் எங்கும் ஒரேமாதிரித் தோன்றும் (உப்பு நீர், வளி, பித்தளை). <b>பல்லினக்</b> கலவைகளில் தெரியும் பகுதிகள் உண்டு (நீரில் மணல், மண்).",
+"<b>கரைசல்</b> கரைப்பானில் கரையத்தின் ஏகவினக் கலவை. கரைதிறன் வெப்பநிலை, கரையம், கரைப்பானின் இயல்பு, அமுக்கம் (வாயுக்களுக்கு) ஆகியவற்றில் தங்கியுள்ளது."
+],
+"s11-3-2": [
+"திணிவுப் பின்னம் = கூறின் திணிவு ÷ மொத்தத் திணிவு. சதவீதமாக: × 100 (எ.கா. திணிவால் 5% உப்பு).",
+"g dm⁻³ இல் செறிவு = கரையத்தின் திணிவு (g) ÷ கரைசலின் கனவளவு (dm³). 1 dm³ = 1000 cm³ = 1 L.",
+"mol dm⁻³ இல் மூலர்ச் செறிவு = கரையத்தின் மூல் ÷ dm³ இல் கனவளவு (மூல் = திணிவு ÷ மூலர்த் திணிவு)."
+],
+"s11-3-3": [
+"<b>வடித்தல்</b>: திரவத்திலிருந்து கரையாத திண்மம். <b>ஆவியாக்கல் / பளிங்காக்கல்</b>: கரைசலிலிருந்து கரைந்த திண்மம் (பளிங்காக்கல் தூய பளிங்குகளைத் தரும்).",
+"<b>எளிய காய்ச்சிவடித்தல்</b>: கரைசலிலிருந்து தூய திரவம். <b>பகுதிபடக் காய்ச்சிவடித்தல்</b>: நெருங்கிய கொதிநிலைத் திரவங்கள் (மசகெண்ணெய், நொதித்த திரவத்திலிருந்து அற்ககோல்).",
+"<b>தாள் நிறப்பகுப்பு</b> நிறப் பொருட்களைப் பிரிக்கிறது; <b>கரைப்பான் பிரித்தெடுத்தல்</b> இரண்டாம் கரைப்பானைப் பயன்படுத்துகிறது (எ.கா. சிற்றோனெல்லா எண்ணெய்). இலங்கை உப்பளங்களில் கடல்நீரை ஆவியாக்கி உப்பு உற்பத்தி செய்கிறது (அம்பாந்தோட்டை, புத்தளம்)."
+],
+"s11-4-1": [
+"அலை சடப்பொருளைக் காவாமல் சக்தியைக் காவுகிறது. பொறிமுறை அலைகளுக்கு ஊடகம் தேவை.",
+"<b>குறுக்கலை</b>: துணிக்கைகள் அலைத்திசைக்குச் செங்குத்தாக அதிர்கின்றன (முடிகள், தாழிகள்). <b>நெட்டாங்கலை</b>: துணிக்கைகள் அலைத்திசையில் அதிர்கின்றன (நெருக்கங்கள், ஐதாக்கங்கள்), எ.கா. ஒலி.",
+"அலைநீளம் λ, அதிர்வெண் f (Hz), வீச்சம்; வேகம் <b>v = f λ</b>."
+],
+"s11-4-2": [
+"மின்காந்த அலைகளுக்கு ஊடகம் தேவையில்லை; வெற்றிடத்தில் 3 × 10⁸ m s⁻¹ இல் செல்கின்றன. அவை குறுக்கலைகள்.",
+"நீண்டதிலிருந்து குறுகிய அலைநீளம் வரை நிறமாலை: வானொலி, நுண்ணலை, அகச்சிவப்பு, கட்புலனாகும் ஒளி, புறவூதா, X கதிர், காமாக் கதிர்.",
+"பயன்கள்: வானொலி/தொலைக்காட்சி, தொலைபேசி (வானொலி, நுண்ணலை), தொலைக்கட்டுப்படுத்தி (IR), கிருமியழித்தல் (UV), X கதிர்ப் படங்கள், புற்றுநோய்ச் சிகிச்சை (காமா)."
+],
+"s11-4-3": [
+"ஒலி அதிரும் பொருட்களால் உண்டாகிறது, ஊடகம் தேவை; திண்மங்களில் வேகம் கூடியது; வெற்றிடத்தில் செல்லாது. வளியில் ஏறத்தாழ 340 m s⁻¹.",
+"<b>சுருதி</b> அதிர்வெண்ணிலும், <b>உரப்பு</b> வீச்சத்திலும், <b>பண்பு</b> அலை வடிவத்திலும் தங்கியுள்ளன. மனிதர் ஏறத்தாழ 20 Hz – 20 kHz கேட்பர்.",
+"தெறித்த ஒலி <b>எதிரொலி</b>. கழியொலி (20 kHz க்கு மேல்) கருவை வருடல், சோனார், சுத்திகரிப்புக்குப் பயன்படுகிறது."
+],
+"s11-5-1": [
+"தெறிப்பு விதிகள்: படுகோணம் தெறிகோணத்துக்குச் சமம்; படுகதிர், தெறிகதிர், செவ்வன் ஒரே தளத்தில் உள்ளன.",
+"தள ஆடி விம்பம் மாய, நிமிர்ந்த, அதே பருமன், பக்க நேர்மாறல் கொண்டது; பொருள் முன்னுள்ள தூரத்திலேயே ஆடிக்குப் பின்னால் உள்ளது."
+],
+"s11-5-2": [
+"<b>குழிவாடி</b> சமாந்தரக் கதிர்களைத் தலைமைக் குவியம் F இல் ஒருங்கச்செய்கிறது. <b>குவிவாடி</b> அவற்றை விரிக்கிறது.",
+"குழிவாடி விம்பங்கள் பொருள் நிலையில் தங்கும்: C க்கு அப்பால் → மெய், தலைகீழ், சிறியது; F க்கும் ஆடிக்கும் இடையே → மாய, நிமிர்ந்த, பெரிதாக்கப்பட்டது (சவர ஆடி).",
+"குவிவாடி எப்போதும் பரந்த பார்வையுடன் மாய, நிமிர்ந்த, சிறிய விம்பத்தைத் தரும்: வாகனப் பக்க ஆடி, வீதி வளைவுகளில் பயன்படுகிறது."
+],
+"s11-5-3": [
+"ஒளி ஓர் ஊடகத்திலிருந்து இன்னொன்றுக்குச் செல்லும்போது அதன் வேகம் மாறுவதால் வளைகிறது. அடர்த்தியான ஊடகத்துள் செல்லும்போது செவ்வனை நோக்கி வளைகிறது.",
+"முறிவுச்சுட்டி n = sin i ÷ sin r (சினெலின் விதி). கண்ணாடிக்கு n ≈ 1.5, நீருக்கு n ≈ 1.33.",
+"அடர்த்தியிலிருந்து ஐதான ஊடகத்துக்குச் செல்லும்போது <b>அவதிக்கோணத்துக்கு</b> மேல் எல்லா ஒளியும் தெறிக்கிறது: <b>முழு அகத்தெறிப்பு</b> (ஒளியிழைகள், வைரம் மின்னுதல்)."
+],
+"s11-5-4": [
+"<b>குவிவு (ஒருங்கு)</b> வில்லை நடுவில் தடித்தது, சமாந்தரக் கதிர்களைக் குவியத்துக்குக் கொண்டுவருகிறது. <b>குழிவு (விரி)</b> வில்லை நடுவில் மெல்லியது, அவற்றை விரிக்கிறது.",
+"குவிவு வில்லை: 2F க்கு அப்பால் → மெய், தலைகீழ், சிறியது (கமரா, கண்). F – 2F இடையே → மெய், தலைகீழ், பெரியது (படவீழ்த்தி). F க்குள் → மாய, நிமிர்ந்த, பெரிதாக்கப்பட்டது (உருப்பெருக்கி).",
+"கிட்டப்பார்வை குழிவு வில்லையாலும் தூரப்பார்வை குவிவு வில்லையாலும் சரிசெய்யப்படுகின்றன."
+],
+"s11-6-1": [
+"சமிபாடு பெரிய உணவு மூலக்கூறுகளை உறிஞ்சக்கூடிய சிறிய கரையும் மூலக்கூறுகளாக உடைக்கிறது. பற்களும் கலக்குதலும் பௌதிகமாகவும் <b>நொதியங்கள்</b> இரசாயனமாகவும் செய்கின்றன.",
+"வாய்: அமிலேசு (மாப்பொருள் → மோல்ற்றோசு). இரைப்பை: பெப்சின் + HCl (புரதம்). சிறுகுடல்: பித்தம் கொழுப்பைக் குழம்பாக்கும்; சதையி, குடல் நொதியங்கள் சமிபாட்டை முடிக்கும்.",
+"சிறுகுடலின் விரலிகள் உறிஞ்சலுக்குப் பெரிய மேற்பரப்பைத் தருகின்றன. பெருங்குடல் நீரை உறிஞ்சுகிறது."
+],
+"s11-6-2": [
+"உட்சுவாசம்: பிரிமென்றகடு சுருங்கித் தட்டையாகிறது, விலாக்கூடு மேலும் வெளியும் அசைகிறது, நெஞ்சறைக் கனவளவு கூடி அமுக்கம் குறைந்து வளி உட்செல்கிறது. வெளிச்சுவாசம் நேர்மாறானது.",
+"வாயுப் பரிமாற்றம் <b>சிற்றறைகளில்</b> நிகழ்கிறது: மெல்லிய சுவர், ஈரம், பெரிய மேற்பரப்பு, பல மயிர்த்துளைக்குழாய்கள். O₂ குருதிக்குள் பரவுகிறது; CO₂ வெளியே பரவுகிறது.",
+"கலச் சுவாசம் சக்தியை வெளியிடுகிறது: குளுக்கோசு + ஒட்சிசன் → காபனீரொட்சைட்டு + நீர் + சக்தி (ATP). ஒட்சிசன் இன்றி (காற்றின்றிய), தசைகள் இலக்ரிக்கமிலத்தை உருவாக்குகின்றன."
+],
+"s11-6-3": [
+"கழிவகற்றல் உடலின் இரசாயனத் தாக்கங்களின் கழிவுகளை அகற்றுகிறது: CO₂ (நுரையீரல்), யூரியா, மிகை நீர், உப்புகள் (சிறுநீரகம்), வியர்வை (தோல்).",
+"ஒவ்வொரு சிறுநீரகத்திலும் ஏறத்தாழ ஒரு மில்லியன் <b>சிறுநீர்த்திகள்</b> உள்ளன. குருதி கலன்கோளத்தில் வடிக்கப்படுகிறது; பயனுள்ளவை (குளுக்கோசு, நீர்) மீள உறிஞ்சப்படுகின்றன; மீதி சிறுநீராகிறது.",
+"சிறுநீரகங்களைப் பாதுகாக்கப் போதிய நீர் அருந்தி உப்பைக் குறைக்கவும் (இலங்கையின் சில பகுதிகளில் சிறுநீரக நோய் பொதுவானது)."
+],
+"s11-6-4": [
+"இதயத்துக்கு நான்கு அறைகள்: மேலே இரு சோணையறைகள், கீழே இரு இதயவறைகள். வால்வுகள் குருதி பின்னோக்கிப் பாய்வதைத் தடுக்கின்றன.",
+"<b>இரட்டைச் சுற்றோட்டம்</b>: வலப்பக்கம் குருதியை நுரையீரலுக்கு உந்துகிறது; இடப்பக்கம் ஒட்சிசனேற்றிய குருதியை உடலுக்கு உந்துகிறது; ஆகவே அதன் சுவர் தடிப்பானது.",
+"நாடிகள் இதயத்திலிருந்து குருதியைக் கொண்டுசெல்கின்றன (தடித்த சுவர், உயர் அமுக்கம்); நாளங்கள் திருப்பிக் கொண்டுவருகின்றன (வால்வுகள்); மயிர்த்துளைக்குழாய்கள் கலங்களுடன் பொருள்களைப் பரிமாறுகின்றன."
+],
+"s11-6-5": [
+"<b>நரம்புத் தொகுதி</b> (மூளை, முண்ணாண், நரம்புகள்) வேகமான மின் கணத்தாக்கங்களை அனுப்புகிறது. <b>தெறிவினை</b> விரைவான தன்னிச்சைத் துலங்கல்: வாங்கி → புலன் நரம்புக்கலம் → முண்ணாண் → இயக்க நரம்புக்கலம் → விளைவுகாட்டி.",
+"<b>அகஞ்சுரக்கும் தொகுதி</b> ஓமோன்களைக் குருதிக்குள் வெளியிடுகிறது: இன்சுலின் (குருதிக் குளுக்கோசைக் குறைக்கும்), அதிரினலின் (சண்டை அல்லது ஓட்டம்), தைரொட்சின் (அனுசேபம்), வளர்ச்சி ஓமோன்.",
+"<b>உடற்சமநிலை</b> அகச்சூழலை நிலையாக வைக்கிறது: உடல் வெப்பநிலை (~37 °C), குருதிக் குளுக்கோசு, நீர்ச் சமநிலை."
+],
+"s11-7-1": [
+"அமிலங்கள் நீரில் H⁺ அயன்களைத் தருகின்றன. புளிப்புச் சுவை, நீலப் பாசிச்சாயத்தைச் சிவப்பாக்கும், pH 7 க்குக் கீழ்.",
+"வன்னமிலங்கள் (HCl, H₂SO₄, HNO₃) முழுமையாக அயனாக்கமடைகின்றன; மென்னமிலங்கள் (வினாகிரி/அசற்றிக்கமிலம், சித்திரிக்கமிலம்) பகுதியாக மட்டும்.",
+"அமிலங்கள் உலோகங்கள் (→ உப்பு + H₂), காபனேற்றுகள் (→ உப்பு + நீர் + CO₂), மூலங்கள் (→ உப்பு + நீர்) உடன் தாக்கமடைகின்றன."
+],
+"s11-7-2": [
+"மூலங்கள் அமிலங்களை நடுநிலையாக்கும் உலோக ஒட்சைட்டுகளும் ஐதரொட்சைட்டுகளும். நீரில் கரையும் மூலங்கள் <b>காரங்கள்</b> (NaOH, KOH, Ca(OH)₂, அமோனியாக் கரைசல்); அவை OH⁻ அயன்களைத் தருகின்றன.",
+"காரங்கள் சவர்க்காரம் போல் உணரப்படும், சிவப்புப் பாசிச்சாயத்தை நீலமாக்கும், பீனோல்ப்தலீனை இளஞ்சிவப்பாக்கும், pH 7 க்கு மேல்.",
+"pH அளவுகோல் 0–14: 7 நடுநிலை. ஒவ்வொரு படி கீழும் பத்து மடங்கு அமிலத்தன்மை கூடியது."
+],
+"s11-7-3": [
+"<b>நடுநிலையாக்கல்</b>: அமிலம் + மூலம் → உப்பு + நீர். HCl + NaOH → NaCl + H₂O. உண்மையில் H⁺ + OH⁻ → H₂O.",
+"அமிலத்தின் H உலோக (அல்லது அமோனியம்) அயனால் பிரதியிடப்படும்போது <b>உப்பு</b> உருவாகிறது: HCl இலிருந்து குளோரைட்டு, H₂SO₄ இலிருந்து சல்பேற்று, HNO₃ இலிருந்து நைத்திரேற்று.",
+"பயன்கள்: அஜீரணத்துக்கு அமில நீக்கிகள், அமில மண்ணுக்குச் சுண்ணாம்பு (CaO), தேனீக் கொட்டுக்குச் சமையல் சோடா."
+],
+"s11-8-1": [
+"<b>புறவெப்பத்</b> தாக்கங்கள் வெப்பத்தை வெளியிடுகின்றன; சூழல் சூடாகிறது (எரிதல், நடுநிலையாக்கல், Mg + அமிலம், NaOH கரைத்தல்).",
+"<b>அகவெப்பத்</b> தாக்கங்கள் வெப்பத்தை உறிஞ்சுகின்றன; சூழல் குளிர்கிறது (NH₄Cl கரைத்தல், சித்திரிக்கமிலம் + சமையல் சோடா, ஒளித்தொகுப்பு).",
+"பிணைப்பு உடைதல் சக்தியை உறிஞ்சும்; பிணைப்பு உருவாதல் சக்தியை வெளியிடும். புறவெப்பத்துக்கு ΔH மறை, அகவெப்பத்துக்கு நேர்."
+],
+"s11-8-2": [
+"வெப்ப மாற்றம் Q = m c θ; m கரைசலின் திணிவு (நீருக்கு cm³ இல் கனவளவு ≈), c = 4.2 J g⁻¹ °C⁻¹, θ வெப்பநிலை மாற்றம்.",
+"kJ mol⁻¹ பெறத் தாக்கமடையும் மூல்களால் வகுக்கவும். வன்னமிலம், வன்காரத்துக்கு நடுநிலையாக்கல் வெப்பம் ஏறத்தாழ −57 kJ mol⁻¹.",
+"வெப்ப இழப்பைக் குறைக்க மூடியுடன் பொலிஸ்ரைரீன் குவளையைப் பயன்படுத்துக."
+],
+"s11-9-1": [
+"<b>வெப்பநிலை</b> பொருள் எவ்வளவு சூடு அல்லது குளிர் என அளக்கிறது: அதன் துணிக்கைகளின் சராசரி இயக்கச் சக்தியில் தங்கியுள்ளது.",
+"அளவுத்திட்டங்கள்: செல்சியஸ் (பனி 0 °C, நீராவி 100 °C), SI அலகான கெல்வின்: T(K) = θ(°C) + 273. 0 K தனிப்பூச்சியம்.",
+"மருத்துவ வெப்பமானியில் (35–42 °C) வாசிப்பு நிலைக்க ஒரு மடிப்பு உண்டு; சாதாரண உடல் வெப்பநிலை ஏறத்தாழ 37 °C."
+],
+"s11-9-2": [
+"<b>வெப்பம்</b> சூடான பொருளிலிருந்து குளிர்ந்ததுக்குப் பாயும் சக்தி. அலகு: யூல்.",
+"<b>Q = m c θ</b>. தன்வெப்பக் கொள்ளளவு c என்பது 1 kg ஐ 1 °C உயர்த்தத் தேவையான வெப்பம். நீர்: 4200 J kg⁻¹ °C⁻¹ (மிக உயர்வு).",
+"நீர் மெதுவாகச் சூடாகி மெதுவாகக் குளிர்வதால் வாகனக் கதிர்வீசியில் பயன்படுகிறது; கடல் கரையோரக் காலநிலையை மிதமாக வைக்கிறது."
+],
+"s11-9-3": [
+"பொருள் உருகும்போதும் கொதிக்கும்போதும் வெப்பம் சேர்த்தாலும் வெப்பநிலை மாறாது: <b>மறைவெப்பம்</b> எனப்படும் சக்தி துணிக்கைகளுக்கிடையிலான பிணைப்புகளை உடைக்கிறது.",
+"ஆவியாதல் எந்த வெப்பநிலையிலும் மேற்பரப்பில் மட்டும் நிகழ்ந்து குளிர்ச்சியை உண்டாக்குகிறது (வியர்த்தல், மட்பானை).",
+"கொதித்தல் கொதிநிலையில் திரவம் முழுவதும் நிகழ்கிறது; அமுக்கம் குறைந்தால் அது குறைகிறது (மலையில் நீர் 100 °C க்குக் கீழ் கொதிக்கும்)."
+],
+"s11-9-4": [
+"பெரும்பாலான பொருட்கள் வெப்பமாக்கும்போது துணிக்கைகள் கூடுதலாக அதிர்ந்து விலகுவதால் விரிவடைகின்றன. வாயுக்கள் அதிகம், திண்மங்கள் குறைவு.",
+"புகையிரதத் தண்டவாளங்களிலும் பாலங்களிலும் இடைவெளிகள் விடப்படுகின்றன; வெப்பக் காலத்தில் மின்கம்பிகள் தொய்கின்றன.",
+"நீர் விதிவிலக்கானது: 4 °C இலிருந்து 0 °C க்குக் குளிர்விக்கும்போது விரிவடைகிறது; ஆகவே பனிக்கட்டி மிதக்கிறது, ஏரிகள் மேலிருந்து உறைகின்றன."
+],
+"s11-9-5": [
+"<b>கடத்தல்</b>: துணிக்கைகள் அதிர்வுகளைக் கடத்துகின்றன, முக்கியமாகத் திண்மங்களில். உலோகங்கள் நல்ல கடத்திகள்; மரம், பிளாஸ்ரிக், வளி காவலிகள்.",
+"<b>மேற்காவுகை</b>: திரவங்கள், வாயுக்களில் சூடான பாய்மம் மேலெழுந்து குளிர்ந்தது இறங்கி ஓட்டங்களை உருவாக்குகிறது (கடற்காற்று, பானையில் நீர் சூடாதல்).",
+"<b>கதிர்வீசல்</b>: அகச்சிவப்பு அலைகளுக்கு ஊடகம் தேவையில்லை (சூரிய வெப்பம்). மங்கிய கறுப்பு மேற்பரப்புகள் நன்றாக உறிஞ்சி வெளியிடும்; மினுங்கும் வெள்ளை தெறிக்கும்."
+],
+"s11-10-1": [
+"மின் வலு மின் சக்தியைப் பயன்படுத்தும் வீதம்: <b>P = V I</b> (வாற்று). P = I²R = V²/R உம் ஆகும்.",
+"உபகரணங்களில் வலு மதிப்பீடு குறிக்கப்பட்டுள்ளது, எ.கா. 230 V, 1000 W அழுத்தி.",
+"வெப்பமாக்கும் உபகரணங்களுக்கு (கேத்தல், அழுத்தி) உயர் வலு; LED குமிழ், தொலைபேசி மின்னேற்றிக்குக் குறைந்த வலு."
+],
+"s11-10-2": [
+"பயன்படுத்திய சக்தி E = P × t. யூலில்: வாற்று × செக்கன். கட்டணத்துக்கு: கிலோவாற்று × மணி = <b>கிலோவாற்று-மணி (kWh)</b>, \"அலகுகள்\" எனப்படும்.",
+"1 kWh = 3.6 × 10⁶ J. மின்மானி kWh ஐ எண்ணுகிறது.",
+"<b>திறன்</b> = பயனுள்ள வெளியீட்டுச் சக்தி ÷ உள்ளீட்டுச் சக்தி × 100%. LED குமிழ்கள் இழைக் குமிழ்களை விட மிகத் திறனானவை; அணைப்பதாலும் திறனான உபகரணங்களைத் தெரிவதாலும் மின்சாரத்தைச் சேமிக்கவும்."
+],
+"s11-10-3": [
+"வழங்கல் வயரிங்கில் உயிர்க் கம்பி (கபிலம்), நடுநிலைக் கம்பி (நீலம்), புவிக் கம்பி (பச்சை-மஞ்சள்) உள்ளன. ஆளிகளும் உருகிகளும் உயிர்க் கம்பியில் இடப்படுகின்றன.",
+"<b>உருகி</b> அல்லது <b>MCB</b> மின்னோட்டம் மிகையானால் சுற்றைத் துண்டிக்கிறது. <b>RCCB</b> (பயணத்தாளி) மின்னோட்டம் புவிக்குக் கசியும்போது துண்டித்து மக்களை மின்னதிர்ச்சியிலிருந்து காக்கிறது.",
+"புவிக் கம்பி உலோக உறைகளை நிலத்துடன் இணைப்பதால் பிழை மின்னோட்டம் பாதுகாப்பாக வெளியேறுகிறது."
+],
+"s11-11-1": [
+"குறைகடத்திகள் (சிலிக்கன், ஜேர்மேனியம்) காவலிகளை விட நன்றாகவும் உலோகங்களை விடக் குறைவாகவும் கடத்துகின்றன; வெப்பநிலையுடன் கடத்துதிறன் கூடுகிறது.",
+"<b>மாசூட்டல்</b> மாசுகளைச் சேர்க்கிறது: பொசுபரசு மேலதிக இலத்திரன்களைத் தருகிறது (<b>n-வகை</b>); போரன் துளைகளைத் தருகிறது (<b>p-வகை</b>).",
+"p, n சந்திக்கும் இடத்தில் <b>வறிதாக்கப் படை</b> உருவாகிறது. இந்த p–n சந்தியே இருவாயியின் இதயம்."
+],
+"s11-11-2": [
+"இருவாயி ஒரு திசையில் மட்டும் மின்னோட்டத்தை அனுமதிக்கிறது. <b>முன்னோக்குச் சாய்வு</b> (p, + க்கு): கடத்தும். <b>பின்னோக்குச் சாய்வு</b>: ஏறத்தாழ மின்னோட்டம் இல்லை.",
+"சிலிக்கன் இருவாயி கடத்துமுன் ஏறத்தாழ 0.7 V தேவை. LED முன்னோக்குச் சாய்வில் ஒளி தரும்."
+],
+"s11-11-3": [
+"வழங்கல் மின்சாரம் ஆடலோட்டம் (AC). பல கருவிகளுக்கு நேரோட்டம் (DC) தேவை. <b>சீராக்கல்</b> இருவாயிகளால் AC ஐ DC ஆக மாற்றுகிறது.",
+"<b>அரையலை</b>: ஓர் இருவாயி ஒவ்வொரு சுற்றின் அரைவாசியை மட்டும் விடுகிறது. <b>முழு அலை</b> (நான்கு இருவாயிப் பாலம் அல்லது மையத் தட்டு): இரு அரைகளும் பயன்படுகின்றன.",
+"வெளியீட்டின் குறுக்கே கொள்ளளவி மேடுகளைச் சீரான DC ஆக மழமழப்பாக்குகிறது."
+],
+"s11-11-4": [
+"திரான்சிஸ்டருக்கு மூன்று முனைகள்: <b>அடி, சேகரிப்பான், காலி</b> (npn அல்லது pnp).",
+"சிறிய அடி மின்னோட்டம் மிகப் பெரிய சேகரிப்பான் மின்னோட்டத்தைக் கட்டுப்படுத்துகிறது. ஆகவே திரான்சிஸ்டர் <b>ஆளியாக</b> அல்லது <b>பெருக்கியாகச்</b> செயற்படலாம்.",
+"LDR உடன் திரான்சிஸ்டர் ஆளி இருட்டானதும் தானாக விளக்கை ஒளிரச்செய்யலாம்."
+],
+"s11-12-1": [
+"மின்பகுபொருளில் வெவ்வேறு இரு உலோகங்கள் கலத்தை உருவாக்குகின்றன: இரசாயனச் சக்தி → மின் சக்தி.",
+"தாக்குதிறன் கூடிய உலோகம் (எ.கா. Zn) இலத்திரன்களை இழந்து மறை <b>அனோட்டு</b> ஆகிறது; குறைந்தது (Cu) நேர் <b>கதோட்டு</b> ஆகிறது.",
+"தாக்கத் தொடரில் உலோகங்கள் எவ்வளவு தூரத்தில் உள்ளனவோ அவ்வளவு வோல்ற்றளவு பெரிது. உலர் கலங்களும் வாகன மின்கலங்களும் நடைமுறைக் கலங்கள்."
+],
+"s11-12-2": [
+"<b>மின்பகுப்பு</b> உருகிய அல்லது கரைந்த அயன் சேர்வையைப் பிரிக்க மின்சாரத்தைப் பயன்படுத்துகிறது: மின் சக்தி → இரசாயனச் சக்தி.",
+"நேர் அயன்கள் (கற்றயன்கள்) மறைக் கதோட்டுக்குச் சென்று இலத்திரன்களைப் பெறுகின்றன; மறை அயன்கள் (அனயன்கள்) நேர் அனோட்டுக்குச் சென்று இலத்திரன்களை இழக்கின்றன.",
+"நீர் (சிறிது அமிலத்துடன்) கதோட்டில் H₂, அனோட்டில் O₂ ஐக் கனவளவால் 2 : 1 இல் தருகிறது. பயன்கள்: மின்முலாமிடல், செப்புச் சுத்திகரிப்பு, தாக்கமுள்ள உலோகப் பிரித்தெடுப்பு."
+],
+"s11-12-3": [
+"இரும்பு <b>துருப்பிடிக்க</b> <b>ஒட்சிசனும் நீரும்</b> தேவை; உப்பு அதை விரைவுபடுத்தும் (கரையோரப் பகுதிகள்). துரு நீரேற்றிய இரும்பு(III) ஒட்சைட்டு.",
+"தடையால் தடுத்தல்: வர்ணம், எண்ணெய், கிரீஸ், பிளாஸ்ரிக் பூச்சு, வெள்ளீய முலாம்.",
+"<b>நாகமுலாமிடல்</b> (நாகப் பூச்சு), <b>தியாகப் பாதுகாப்பு</b> (கப்பல், குழாய்களில் Mg அல்லது Zn குற்றிகள்) ஆகியவை இரும்புக்குப் பதில் தாக்குதிறன் கூடிய உலோகம் அரிப்படைவதால் வேலை செய்கின்றன."
+],
+"s11-13-1": [
+"காந்தத்துக்கு வட, தென் முனைவுகள் உண்டு. ஒத்த முனைவுகள் தள்ளும்; ஒவ்வாதவை கவரும்.",
+"காந்தப் புலக் கோடுகள் காந்தத்துக்கு வெளியே N இலிருந்து S க்குச் செல்கின்றன; புலம் வலிமையான இடத்தில் (முனைவுகளில்) நெருக்கமானவை.",
+"இரும்பும் உருக்கும் காந்தத்தன்மையுள்ளவை; இரும்பு எளிதில் காந்தமாகி விரைவில் இழக்கும் (மென்), உருக்கு வைத்திருக்கும் (வன், நிலைக் காந்தம்)."
+],
+"s11-13-2": [
+"மின்னோட்டம் காந்தப் புலத்தை உருவாக்குகிறது. நேர்க்கம்பியைச் சுற்றிப் புலக் கோடுகள் வட்டங்கள் (வலக்கைப் பிடி விதி).",
+"சுருள் (வரிச்சுருள்) சட்டக் காந்தம் போலச் செயற்படுகிறது. இரும்பு உள்ளகத்துடன் அது <b>மின்காந்தம்</b>: கூடிய சுற்றுகளுடனும் மின்னோட்டத்துடனும் வலிமையானது; அணைக்கலாம்.",
+"காந்தப் புலத்திலுள்ள மின்னோட்டக் கம்பி விசையை உணர்கிறது (பிளெமிங்கின் இடக்கை விதி). <b>மின் மோட்டர்</b> இவ்வாறே வேலை செய்கிறது."
+],
+"s11-13-3": [
+"சுருளில் காந்தத்தை (அல்லது புலத்தில் சுருளை) நகர்த்த வோல்ற்றளவு தூண்டப்படுகிறது: மாறும் காந்தப் புலம் மின்சாரத்தை உருவாக்குகிறது. வேகமான அசைவு, வலிய காந்தம், கூடிய சுற்றுகள் கூடிய வோல்ற்றளவைத் தரும்.",
+"<b>பிறப்பாக்கிகள்</b> (தைனமோ) மின்நிலையங்களில் AC மின்சாரம் உற்பத்தி செய்ய இதைப் பயன்படுத்துகின்றன.",
+"<b>நிலைமாற்றி</b> AC வோல்ற்றளவை மாற்றுகிறது: Vs ÷ Vp = Ns ÷ Np. கடத்தலுக்கு ஏற்றி, வீடுகள், மின்னேற்றிகளுக்கு இறக்கி."
+],
+"s11-14-1": [
+"<b>ஐதரோகாபன்களில்</b> காபனும் ஐதரசனும் மட்டுமே உள்ளன. முக்கிய மூலம்: மசகெண்ணெயும் இயற்கை வாயுவும்.",
+"<b>அல்கேன்கள்</b> (CₙH₂ₙ₊₂) தனி C–C பிணைப்புகள் மட்டும் (நிரம்பியவை): மெதேன் CH₄, எதேன் C₂H₆, புரொப்பேன் C₃H₈, பியூற்றேன் C₄H₁₀ (LPG).",
+"<b>அல்கீன்கள்</b> (CₙH₂ₙ) C=C இரட்டைப் பிணைப்புடையவை (நிரம்பாதவை): எதீன் C₂H₄. ஒவ்வொரு உறுப்பும் CH₂ ஆல் வேறுபடும் <b>ஏகவினத் தொடர்</b> அமைக்கின்றன."
+],
+"s11-14-2": [
+"இரட்டைப் பிணைப்பு எளிதில் தாக்கமடைவதால் (கூட்டல் தாக்கங்கள்) எதீன் முக்கிய மூலப்பொருள்.",
+"எதீன் + நீர் → <b>எதனோல்</b> (C₂H₅OH), எரிபொருளும் கரைப்பானும். வெல்லங்களை மதுவத்துடன் நொதிக்கச் செய்தும் எதனோல் தயாரிக்கப்படுகிறது.",
+"எதீன் + ஐதரசன் → எதேன்; எதீன் மூலக்கூறுகள் இணைதல் → பொலித்தீன்."
+],
+"s11-14-3": [
+"<b>பல்பகுதியம்</b> பல சிறிய <b>ஒருபகுதியங்களை</b> இணைத்து உருவாகும் மிகப் பெரிய மூலக்கூறு.",
+"இயற்கைப் பல்பகுதியங்கள்: மாப்பொருள், செலுலோசு, புரதங்கள், இயற்கை இறப்பர். செயற்கை: பொலித்தீன், PVC, நைலோன், பொலிஸ்ரைரீன்.",
+"பெரும்பாலான பிளாஸ்ரிக்குகள் உயிரியல் ரீதியாகச் சிதைவதில்லை; நிலத்தையும் கடலையும் மாசுபடுத்துகின்றன. குறைக்க, மீளப் பயன்படுத்த, மீள்சுழற்சி செய்க."
+],
+"s11-15-1": [
+"உயிரினம் → குடித்தொகை (ஓர் இனம்) → சமுதாயம் (ஓர் இடத்திலுள்ள எல்லா இனங்களும்) → சூழல்தொகுதி (சமுதாயம் + உயிரற்ற சூழல்) → உயிர்க்கோளம்.",
+"சக்தி <b>உணவுச் சங்கிலிகளில்</b> பாய்கிறது: உற்பத்தியாக்கி → முதல் நுகரி → இரண்டாம் நுகரி…; ஒவ்வொரு அடுத்த மட்டத்துக்கும் ஏறத்தாழ 10% மட்டுமே செல்கிறது.",
+"இடைத்தொடர்புகள்: போட்டி, கொன்றுண்ணல், ஒன்றியவாழ்வு (இருவருக்கும் நன்மை), ஒருபால் நன்மை, ஒட்டுண்ணி வாழ்வு (ஒருவருக்குத் தீங்கு)."
+],
+"s11-15-2": [
+"பொருட்கள் மீள்சுழற்சியாகின்றன. <b>காபன் வட்டம்</b>: ஒளித்தொகுப்பு CO₂ ஐ அகற்றுகிறது; சுவாசம், பிரிகை, எரிதல் திருப்பித் தருகின்றன.",
+"<b>நைதரசன் வட்டம்</b>: பற்றீரியா N₂ ஐப் பதிக்கின்றன (எ.கா. அவரையின வேர்க்கணுக்களில்), பிரிகையாக்கிகள் அமோனியாவை உருவாக்குகின்றன, நைத்திரேற்றாக்கும் பற்றீரியா தாவரங்களுக்கு நைத்திரேற்றுகளை உருவாக்குகின்றன, நைத்திரேற்றகற்றும் பற்றீரியா N₂ ஐத் திருப்புகின்றன.",
+"<b>நீர் வட்டம்</b>: ஆவியாதல், ஆவியுயிர்ப்பு, ஒடுங்கல், மழை."
+],
+"s11-15-3": [
+"<b>வளி</b>: CO₂, மெதேன் (பச்சைவீட்டு விளைவு, புவி வெப்பமடைதல்), SO₂, NOₓ (அமில மழை), CFC (ஓசோன் தேய்வு), புகை, தூசு.",
+"<b>நீர்</b>: கழிவுநீர், பசளைகள் (போசணைமிகைப்பு: அல்காப் பெருக்கம் ஒட்சிசனைப் பயன்படுத்துகிறது), எண்ணெய், பாரவுலோகங்கள். <b>மண்</b>: பிளாஸ்ரிக், பீடைநாசினிகள், இலத்திரனியல் கழிவு.",
+"சில பீடைநாசினிகளும் பாரவுலோகங்களும் உணவுச் சங்கிலியில் சேர்கின்றன (<b>உயிர்ப் பெருக்கம்</b>); உச்ச நுகரிகளுக்கு அதிகம் தீங்கு."
+],
+"s11-15-4": [
+"குறைந்த உடற்பயிற்சி, மிகை சீனி, உப்பு, கொழுப்பு, புகைத்தல், மது கொண்ட நவீன வாழ்க்கை முறைகள் தொற்றா நோய்களை (நீரிழிவு, இதய நோய்) அதிகரிக்கின்றன.",
+"<b>நிலைபேறான அபிவிருத்தி</b> எதிர்காலச் சந்ததியினர் தம் தேவைகளைப் பூர்த்திசெய்யும் ஆற்றலைப் பாதிக்காமல் இன்றைய தேவைகளைப் பூர்த்திசெய்கிறது.",
+"செயல்கள்: புதுப்பிக்கத்தக்க சக்தி, காடுகள், ஈரநிலங்களைப் பாதுகாத்தல், குறைத்தல்–மீள்பயன்பாடு–மீள்சுழற்சி, கூட்டுப்பசளை, நீர், மின்சாரச் சேமிப்பு."
+]
+}
+}

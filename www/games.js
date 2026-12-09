@@ -26,7 +26,7 @@ async function mountSail(top, panel, api, scene) {
 }
 const keyOf = q => q.s.k ? `${t('Key fact', 'ප්‍රධාන කරුණ', 'முக்கிய விடயம்')}: ${q.s.k}` : '';
 const first = q => q.w.length > 1 ? q.w[0] : keyOf(q) || t('Read the question again and rule out one answer.', 'ප්‍රශ්නය නැවත කියවා එක් පිළිතුරක් ඉවත් කරන්න.', 'வினாவை மீண்டும் வாசித்து ஒரு விடையை நீக்குக.');
-const why = q => (q.w.length ? q.w.map(x => `<div>${x}</div>`).join('') : `<div>${t('Answer', 'පිළිතුර', 'விடை')}: <b>${q.o[q.a]}</b></div><div>${keyOf(q)}</div>`) + `<div class="fig" data-fig="${q.id}"></div>`;
+const why = q => explainQ(q) + `<div class="fig" data-fig="${q.id}"></div>`;
 
 /* ---------- Solid Lab (3D): choose the height that gives the volume ---------- */
 const PI7 = 22 / 7;
@@ -179,6 +179,6 @@ GAMES.match = { n: ['Card Match', 'කාඩ් ගැළපීම', 'அட்�
       $$('[data-l]', panel).forEach(b => b.onclick = () => { sel = +b.dataset.l; tone('tap'); draw(); $(`[data-l="${sel}"]`).focus(); });
       $$('[data-r]', panel).forEach(b => b.onclick = () => { if (sel === null) return; const k = +b.dataset.r; Object.keys(link).forEach(x => { if (link[x] === k) delete link[x]; }); link[sel] = k; const nx = r.c.findIndex((_, i) => link[i] === undefined); sel = nx < 0 ? null : nx; tone('tap'); draw(); $(`[data-r="${k}"]`).focus(); api.ready(); }); };
     return { round(x) { r = x; link = {}; sel = 0; B = shuf(r.c.map((_, i) => i)); panel.innerHTML = Q(r.ask || t('Tap an idea, then its meaning.', 'අදහසක් තෝරා එහි අර්ථය තෝරන්න.', 'கருத்தைத் தொட்டு அதன் பொருளைத் தொடுக.')) + `<p class="sub">${SEC[r.sec].t}</p><div class="match" id="mt" style="margin-top:8px"></div>`; draw(); },
-      check() { if (Object.keys(link).length < r.c.length) return null; const ok = r.c.filter((_, i) => r.c[B[link[i]]][1] === r.c[i][1]).length; if (ok === r.c.length) return { band: 'right', why: keyOf({ s: SEC[r.sec] }) }; Object.keys(link).forEach(i => { if (r.c[B[link[i]]][1] !== r.c[i][1]) delete link[i]; }); sel = r.c.findIndex((_, i) => link[i] === undefined); draw(); return { band: ok >= 2 ? 'nearly' : 'wrong', why: t(`${ok} of ${r.c.length} are right and stay in place. Pair the others again.`, `${r.c.length}න් ${ok}ක් නිවැරදියි. ඉතිරිය නැවත යුගල කරන්න.`, `${r.c.length} இல் ${ok} சரி. மற்றவற்றை மீண்டும் இணைக்க.`) }; },
-      hint: () => keyOf({ s: SEC[r.sec] }) || SEC[r.sec].t, reveal() { link = {}; r.c.forEach((_, i) => { link[i] = B.indexOf(i); }); sel = null; draw(); return r.c.map(c => `<div><b>${c[0]}</b> ${c[1]}</div>`).join(''); }, lock() { $$('.opt', panel).forEach(b => b.disabled = true); } };
+      check() { if (Object.keys(link).length < r.c.length) return null; const ok = r.c.filter((_, i) => r.c[B[link[i]]][1] === r.c[i][1]).length; if (ok === r.c.length) return { band: 'right', why: r.why || steps_(r.c.map(c => [c[0], c[1]])) }; Object.keys(link).forEach(i => { if (r.c[B[link[i]]][1] !== r.c[i][1]) delete link[i]; }); sel = r.c.findIndex((_, i) => link[i] === undefined); draw(); return { band: ok >= 2 ? 'nearly' : 'wrong', why: t(`${ok} of ${r.c.length} are right and stay in place. Pair the others again.`, `${r.c.length}න් ${ok}ක් නිවැරදියි. ඉතිරිය නැවත යුගල කරන්න.`, `${r.c.length} இல் ${ok} சரி. மற்றவற்றை மீண்டும் இணைக்க.`) }; },
+      hint: () => keyOf({ s: SEC[r.sec] }) || SEC[r.sec].t, reveal() { link = {}; r.c.forEach((_, i) => { link[i] = B.indexOf(i); }); sel = null; draw(); return r.why || steps_(r.c.map(c => [c[0], c[1]])); }, lock() { $$('.opt', panel).forEach(b => b.disabled = true); } };
   } };

@@ -3,7 +3,7 @@
 const KEY = 'edulab-quest-1';
 let st = { lang: '', grade: 10, snd: true, sj: 'm', sec: {}, miss: [], hist: [], seen: {} };
 try { st = Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+let save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
 const t = (en, si, ta) => st.lang === 'si' ? si : st.lang === 'ta' ? ta : en;
 const tt = a => t(a[0], a[1], a[2]);
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
@@ -37,6 +37,7 @@ function record(a) {               // { sec, marks, max, first } first = right o
   if (r.x > 40) { r.m *= 40 / r.x; r.x = 40; }          // older marks fade, so improving shows
   r.L = Scoring.mastery(r.L, a.first);
   if (a.first && r.d[r.d.length - 1] !== today()) r.d = [...r.d, today()].slice(-3);
+  st.ev = [...(st.ev || []), [today(), a.sec, a.marks, a.max, Date.now()]].slice(-3000);
   if (a.qid) { st.miss = st.miss.filter(i => i !== a.qid); if (!a.first) st.miss.push(a.qid); st.miss = st.miss.slice(-120); st.seen[a.qid] = 1; }
   save();
 }

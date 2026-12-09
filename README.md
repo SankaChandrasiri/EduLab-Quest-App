@@ -25,3 +25,9 @@ Needs a Mac with Xcode 26 and, for the App Store, an Apple Developer account.
 
 ## Marks
 2 for the first try, 1 after one hint or retry, 0 after that. A lesson becomes a "topic to develop" when it has at least 4 marks' worth of answers and is under 70%. Marks stay on the device.
+
+## Version 1.3 (9 Dec 2026)
+- Every answer is explained step by step (Given, Rule, Put the numbers in, Work it out, Answer; for science: Key fact, From the lesson, Why).
+- New Progress page: marks week by week for Maths and Science, marks by area and topic, a square for every lesson, and suggestions worked out on the phone (no online AI).
+- Sign in with Google (Gmail) or email and password, with progress kept in step across devices. Off until `www/auth-config.js` is filled in: see `docs/sign-in-setup.md`.
+- Design review results in `design-baseline.json`.

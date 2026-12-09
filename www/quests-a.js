@@ -20,7 +20,7 @@ const EIC = {
   stairs: '<path d="M8 54V44h14V34h14V24h14v30z" fill="#fff"/><circle cx="43" cy="13" r="7" fill="#EE7D66"/>' };
 const pickN = { order: 3, sort: 3, tiles: 4, spot: 4, cells: 4, wire: 4 };
 function qd(id, eng, sec, n, c, N) {
-  GAMES[id] = { n, d: EN[eng], eng, secs: sec ? [sec] : [], ic: svgIcon(EIC[eng]), c: '#CFE4F2',
+  GAMES[id] = { n, d: EN[eng], eng, cfg: c, secs: sec ? [sec] : [], ic: svgIcon(EIC[eng]), c: '#CFE4F2',
     none: !(c.pic || c.scene || ['plot', 'venn', 'pins', 'wire', 'stairs'].includes(eng)),
     three: eng === 'pins' || eng === 'stairs' || !!c.scene, tall: eng === 'pins' || eng === 'plot',
     redo: ['spot', 'sort', 'order', 'pins', 'ptable', 'tf', 'stairs'].includes(eng),
