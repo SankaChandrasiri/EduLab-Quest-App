@@ -10,7 +10,12 @@ Needs Node 22+, Android Studio and JDK 21.
 2. `npm run android` (Android Studio opens)
 3. Press Run, or Build > Generate Signed App Bundle for the Play Store.
 
-No computer set up? Put this folder in a new GitHub repository. Each push to `main` builds a test APK: Releases > EduLab Quest test app.
+No computer set up? Each push to `main` builds and tests the apps on GitHub (Actions > Build and test apps). Download from Releases:
+- **test-apk**: the Android test app
+- **web-app**: the web app as a zip, and an iPhone simulator build
+- **test-results**: screenshots and logs from the emulator, simulator and browser tests
+
+The web app is also published to GitHub Pages when Settings > Pages > Source is set to "GitHub Actions".
 
 ## iOS
 Needs a Mac with Xcode 26 and, for the App Store, an Apple Developer account.
@@ -25,6 +30,17 @@ Needs a Mac with Xcode 26 and, for the App Store, an Apple Developer account.
 
 ## Marks
 2 for the first try, 1 after one hint or retry, 0 after that. A lesson becomes a "topic to develop" when it has at least 4 marks' worth of answers and is under 70%. Marks stay on the device.
+
+## Automatic tests
+`www/selftest.js` plays the game by itself: it opens every main screen and theme in English, Sinhala and Tamil, plays quests of every game type, checks each answer gets full marks with a step-by-step explanation, and checks nothing is wider than the screen. Open `http://localhost:8000/?selftest=sample` (a sample) or `?selftest=all` (every quest) and watch the console for `SELFTEST` lines. It never runs for students.
+- Browser: `python3 tools/ci/web-test.py www test-results all`
+- Android emulator and iPhone simulator: `tools/ci/test-build.sh` makes a test build that starts the self-test on launch; `tools/ci/android-test.sh` and `tools/ci/ios-test.sh` read the results from the device log.
+
+## Version 1.4 (9 Dec 2026)
+- Colour themes: Ocean, Sunset, Violet, Rose and Night (dark), chosen on the You page. No green theme.
+- New sailboat app icon on royal blue.
+- Google sign-in on iPhone: `tools/ios-google.py` adds the URL scheme.
+- GitHub builds the web app, Android app and iPhone simulator app, and tests all three.
 
 ## Version 1.3 (9 Dec 2026)
 - Every answer is explained step by step (Given, Rule, Put the numbers in, Work it out, Answer; for science: Key fact, From the lesson, Why).

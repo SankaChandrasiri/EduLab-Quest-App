@@ -27,7 +27,7 @@ Only the progress is saved: marks per lesson, the practice log, best scores, mis
 2. **Android**: Google checks the app's signing key.
    - In **Project settings → Your apps → Add app → Android**, package name `lk.olapp.quest`.
    - Add the **SHA-1** fingerprints of every key that signs the app: the test key used by GitHub Actions, your upload key, and, after you publish on Google Play, the **App signing key** shown in Play Console → Test and release → App integrity. (A missing SHA-1 gives the error "code 10" or "code 8".)
-3. **iPhone**: in <https://console.cloud.google.com> → APIs & Services → Credentials, create an **OAuth client ID** of type **iOS** with bundle ID `lk.olapp.quest`. Put it in `google.iOSClientId`. In Xcode, add a URL type whose URL scheme is the **reversed** iOS client ID (`com.googleusercontent.apps.…`).
+3. **iPhone**: in <https://console.cloud.google.com> → APIs & Services → Credentials, create an **OAuth client ID** of type **iOS** with bundle ID `lk.olapp.quest`. Put it in `google.iOSClientId`. Then run `python3 tools/ios-google.py` (the GitHub build runs it too): it adds the **reversed** iOS client ID (`com.googleusercontent.apps.…`) as a URL scheme in `ios/App/App/Info.plist`, so Google can hand the sign-in back to the app. Apple asks apps that offer Google sign-in to also offer Sign in with Apple before App Store review; email sign-in still works on iPhone without it.
 4. Commit and push. The next build shows **Continue with Google**.
 
 ## How syncing works

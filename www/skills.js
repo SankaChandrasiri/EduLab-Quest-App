@@ -105,7 +105,7 @@ function skillQuests() {
   const SKIP = { wheels: 'sqp cube comp divd sell gps shea', bridge: 'men inv pie2 eqn quad log loga grad yval sq2 fill chd surd fidx ieq logs2 midt prop hyp leg trig mtx ineq tang none sspd sacc sfma smom snmo ske sohm spar swav sekw smix' }, fits = (S, m) => !(SKIP[m] || '').split(' ').includes(S.id);   // answers that do not suit the game
   Object.values(SKILL).forEach(S => Object.keys(MECH).forEach(m => {
     if (!fits(S, m)) return; const [nm, icn, three] = MECH[m], sec = S.sec;
-    GAMES[`${S.id}_${m}`] = { get n() { const x = SEC[sec] ? SEC[sec].t : ''; return nm.map(k => `${k}: ${x}`); }, d: MD[m], eng: m === 'lock' ? 'key' : m, skill: S.id, mech: m, secs: [sec], ic: svgIcon(EIC[icn]), c: '#CFE4F2', three: !!three, none: !three, redo: ['balloons', 'podium', 'pairs', 'steps', 'spot', 'run', 'sweep', 'sure', 'memo', 'tower'].includes(m),
+    GAMES[`${S.id}_${m}`] = { get n() { const x = SEC[sec] ? SEC[sec].t : ''; return nm.map(k => `${k}: ${x}`); }, d: MD[m], eng: m === 'lock' ? 'key' : m, skill: S.id, mech: m, secs: [sec], ic: svgIcon(EIC[icn]), c: '#DCE6FF', three: !!three, none: !three, redo: ['balloons', 'podium', 'pairs', 'steps', 'spot', 'run', 'sweep', 'sure', 'memo', 'tower'].includes(m),
       rounds() { const out = [], seen = new Set(); for (let k = 0; out.length < ({ podium: 3, truth: 3, memo: 2, tower: 3, pairs: 3, steps: 3, bridge: 4, wheels: 4, spot: 4 }[m] || 5) && k < 90; k++) { const r = MAKE[m](S), id = JSON.stringify([r.q && r.q.q || r.q, r.it, r.lines, r.c]); if (!seen.has(id)) { seen.add(id); out.push({ ...r, sec }); } } return out; },
       mount: MOUNT[m] ? MOUNT[m] : m === 'balloons' ? (a, b, c) => mountSail(a, b, c, balloonScene) : m === 'pairs' ? GAMES.match.mount : E2[m]() };
   }));

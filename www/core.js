@@ -3,6 +3,10 @@
 const KEY = 'edulab-quest-1';
 let st = { lang: '', grade: 10, snd: true, sj: 'm', sec: {}, miss: [], hist: [], seen: {} };
 try { st = Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+/* colour themes: the name, its swatches and the browser bar colour */
+const THEMES = { ocean: [['Ocean', 'සාගරය', 'கடல்'], ['#1F4FBF', '#F5A524', '#D9E5FF'], '#D9E5FF'], sunset: [['Sunset', 'හිරු බැසීම', 'அந்தி'], ['#B3400B', '#F5A524', '#FFE1CF'], '#FFE1CF'], violet: [['Violet', 'දම්', 'ஊதா'], ['#6B2FA3', '#F5A524', '#EADFFB'], '#EADFFB'], rose: [['Rose', 'රෝස', 'ரோஜா'], ['#B4235A', '#F5A524', '#FFE0EA'], '#FFE0EA'], night: [['Night', 'රාත්‍රිය', 'இரவு'], ['#8FB0FF', '#F2B84B', '#0E1630'], '#0E1630'] };
+const applyTheme = () => { const k = THEMES[st.theme] ? st.theme : 'ocean'; document.documentElement.dataset.theme = k; const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = THEMES[k][2]; };
+applyTheme();
 let save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
 const t = (en, si, ta) => st.lang === 'si' ? si : st.lang === 'ta' ? ta : en;
 const tt = a => t(a[0], a[1], a[2]);
@@ -15,9 +19,9 @@ const minus = v => String(v).replace('-', '−');
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; };
 
 const AREA = {
-  num: { sj: 'm', t: ['Numbers', 'සංඛ්‍යා', 'எண்கள்'], c: '#F2A93B' }, alg: { sj: 'm', t: ['Algebra', 'වීජ ගණිතය', 'அட்சரகணிதம்'], c: '#EE7D66' },
+  num: { sj: 'm', t: ['Numbers', 'සංඛ්‍යා', 'எண்கள்'], c: '#F5A524' }, alg: { sj: 'm', t: ['Algebra', 'වීජ ගණිතය', 'அட்சரகணிதம்'], c: '#F0643C' },
   mea: { sj: 'm', t: ['Measurement', 'මිනුම්', 'அளவீடு'], c: '#8C86C9' }, geo: { sj: 'm', t: ['Geometry', 'ජ්‍යාමිතිය', 'கேத்திரகணிதம்'], c: '#4FA3D1' },
-  sta: { sj: 'm', t: ['Statistics', 'සංඛ්‍යානය', 'புள்ளிவிபரவியல்'], c: '#D98CA6' }, bio: { sj: 's', t: ['Biology', 'ජීව විද්‍යාව', 'உயிரியல்'], c: '#5FAF82' },
+  sta: { sj: 'm', t: ['Statistics', 'සංඛ්‍යානය', 'புள்ளிவிபரவியல்'], c: '#D98CA6' }, bio: { sj: 's', t: ['Biology', 'ජීව විද්‍යාව', 'உயிரியல்'], c: '#E36F9A' },
   phy: { sj: 's', t: ['Physics', 'භෞතික විද්‍යාව', 'பௌதிகவியல்'], c: '#4FA3D1' }, chem: { sj: 's', t: ['Chemistry', 'රසායන විද්‍යාව', 'இரசாயனவியல்'], c: '#8C86C9' } };
 const SUBJ = { m: ['Maths', 'ගණිතය', 'கணிதம்'], s: ['Science', 'විද්‍යාව', 'விஞ்ஞானம்'] };
 let UNITS = [], SEC = {}, figs = {};

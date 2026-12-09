@@ -2,7 +2,7 @@
 /* Progress: graphs by subject and topic, and suggestions worked out on this phone (no online AI).
    Research: dashboards help little on their own (Kaliisa 2024), so every graph leads to an action;
    compare the student with their own past, not with others (personal-best feedback). */
-const SC = { m: '#0A7EA8', s: '#D9572B' };   // validated pair: lightness, chroma, colour-blind separation, contrast
+const SC = { m: 'var(--cm)', s: 'var(--cs)' };   // validated pair: lightness, chroma, colour-blind separation, contrast
 const dayOf = s => { const [y, m, d] = String(s).split('-').map(Number); return new Date(y, m - 1, d); };
 const DAY = 864e5, daysAgo = s => Math.round((dayOf(today()) - dayOf(s)) / DAY);
 const evs = () => (st.ev || []).filter(e => SEC[e[1]]);
@@ -35,7 +35,7 @@ function lineChart() {
   const lab = i => i === N - 1 ? t('This week', 'මේ සතිය', 'இவ்வாரம்') : t(`${N - 1 - i} weeks ago`, `සති ${N - 1 - i}කට පෙර`, `${N - 1 - i} வாரங்களுக்கு முன்`);
   let g = [0, 50, 100].map(v => `<line x1="${P.l}" x2="${W_ - P.r}" y1="${Y(v)}" y2="${Y(v)}" class="gl"/><text x="${P.l - 6}" y="${Y(v) + 4}" text-anchor="end" class="ax">${v}%</text>`).join('') + [0, 7].map(i => `<text x="${X(i)}" y="${H - 6}" text-anchor="${i ? 'end' : 'start'}" class="ax">${lab(i)}</text>`).join('');
   const ends = [];
-  ['m', 's'].forEach(k => { const v = V(k); let d = ''; v.forEach((y, i) => { if (y === null) return; d += `${d && v[i - 1] !== null ? 'L' : 'M'}${X(i)},${Y(y)}`; }); g += `<path d="${d}" fill="none" stroke="${SC[k]}" stroke-width="2" stroke-linejoin="round"/>` + v.map((y, i) => y === null ? '' : `<circle cx="${X(i)}" cy="${Y(y)}" r="4.5" fill="${SC[k]}" stroke="#fff" stroke-width="2"/><circle cx="${X(i)}" cy="${Y(y)}" r="14" fill="transparent" data-tip="${tt(SUBJ[k])}, ${lab(i)}: ${y}%"><title>${tt(SUBJ[k])}, ${lab(i)}: ${y}%</title></circle>`).join(''); const li = v.map((y, i) => y === null ? -1 : i).filter(i => i >= 0).pop(); if (li !== undefined) ends.push({ k, y: Y(v[li]), x: X(li), v: v[li] }); });
+  ['m', 's'].forEach(k => { const v = V(k); let d = ''; v.forEach((y, i) => { if (y === null) return; d += `${d && v[i - 1] !== null ? 'L' : 'M'}${X(i)},${Y(y)}`; }); g += `<path d="${d}" fill="none" style="stroke:${SC[k]}" stroke-width="2" stroke-linejoin="round"/>` + v.map((y, i) => y === null ? '' : `<circle cx="${X(i)}" cy="${Y(y)}" r="4.5" style="fill:${SC[k]};stroke:var(--paper)" stroke-width="2"/><circle cx="${X(i)}" cy="${Y(y)}" r="14" fill="transparent" data-tip="${tt(SUBJ[k])}, ${lab(i)}: ${y}%"><title>${tt(SUBJ[k])}, ${lab(i)}: ${y}%</title></circle>`).join(''); const li = v.map((y, i) => y === null ? -1 : i).filter(i => i >= 0).pop(); if (li !== undefined) ends.push({ k, y: Y(v[li]), x: X(li), v: v[li] }); });
   if (ends.length === 2 && Math.abs(ends[0].y - ends[1].y) < 16) { const s_ = ends[0].y < ends[1].y ? 1 : -1; ends[0].y -= 8 * s_; ends[1].y += 8 * s_; }
   g += ends.map(e => `<text x="${e.x + 8}" y="${e.y + 4}" class="el">${tt(SUBJ[e.k])} ${e.v}%</text>`).join('');
   const rows = [...Array(N).keys()].map(i => `<tr><td>${lab(i)}</td><td>${V('m')[i] ?? '–'}</td><td>${V('s')[i] ?? '–'}</td></tr>`).join('');

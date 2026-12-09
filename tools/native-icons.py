@@ -19,8 +19,8 @@ with sync_playwright() as p:
         shot(b,fg,s*108//48,m+'ic_launcher_foreground.png'); shot(b,mono,s*108//48,m+'ic_launcher_monochrome.png')
     for x in glob.glob(R+'mipmap-anydpi-v26/*.xml'):
         open(x,'w').write('<?xml version="1.0" encoding="utf-8"?>\n<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">\n  <background android:drawable="@color/ic_launcher_background"/>\n  <foreground android:drawable="@mipmap/ic_launcher_foreground"/>\n  <monochrome android:drawable="@mipmap/ic_launcher_monochrome"/>\n</adaptive-icon>\n')
-    open(R+'values/ic_launcher_background.xml','w').write('<?xml version="1.0" encoding="utf-8"?>\n<resources>\n  <color name="ic_launcher_background">#BDE4EC</color>\n</resources>\n')
+    open(R+'values/ic_launcher_background.xml','w').write('<?xml version="1.0" encoding="utf-8"?>\n<resources>\n  <color name="ic_launcher_background">#1F4FBF</color>\n</resources>\n')
     shot(b,svg,1024,'/tmp/i.png'); Image.open('/tmp/i.png').convert('RGB').save('ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png')
     shot(b,fg,1024,'/tmp/fg.png')
     for f in glob.glob(R+'drawable*/splash.png')+glob.glob('ios/App/App/Assets.xcassets/Splash.imageset/*.png'):
-        w,h=Image.open(f).size; o=Image.new('RGB',(w,h),'#BDE4EC'); k=int(min(w,h)*.5); a=Image.open('/tmp/fg.png').resize((k,k)); o.paste(a,((w-k)//2,(h-k)//2),a); o.save(f)
+        w,h=Image.open(f).size; o=Image.new('RGB',(w,h),'#1F4FBF'); k=int(min(w,h)*.5); a=Image.open('/tmp/fg.png').resize((k,k)); o.paste(a,((w-k)//2,(h-k)//2),a); o.save(f)
