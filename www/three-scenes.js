@@ -12,8 +12,20 @@ function studioEnv(T, r) {   // one per renderer: a PMREM texture belongs to the
   const lamp = (w, h, x, y, z, i, col = 0xffffff) => { const m = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ color: new T.Color(col).multiplyScalar(i) })); m.position.set(x, y, z); m.lookAt(0, 1, 0); s.add(m); };
   lamp(6, 3, -4, 6.5, 3, 5, 0xfff4e6); lamp(4, 4, 5.5, 3, -2, 2.4, 0xe3ecff); lamp(8, 2, 0, 2.5, -6.5, 1.6); lamp(3, 6, 6.5, 4, 4, 1.2, 0xffe9d6);
   const floor = new T.Mesh(new T.PlaneGeometry(14, 14), new T.MeshBasicMaterial({ color: 0x3a3f4a })); floor.rotation.x = -Math.PI / 2; floor.position.y = -1.4; s.add(floor);
-  const pm = new T.PMREMGenerator(r), rt = pm.fromScene(s, .035); pm.dispose(); s.traverse(o => { o.geometry && o.geometry.dispose(); o.material && o.material.dispose(); });
+  const pm = new T.PMREMGenerator(r), rt = pm.fromScene(s, 0, .1, 100, { size: TIER ? 64 : 32 });   /* small: rough surfaces only need soft light, and it is quick on weak phones */ pm.dispose(); s.traverse(o => { o.geometry && o.geometry.dispose(); o.material && o.material.dispose(); });
   return rt;
+}
+/* one renderer is kept and reused from screen to screen: a new WebGL context has to build its lighting and
+   shaders again, which costs up to a second on weak phones. A second renderer is made only while two 3D views are open. */
+let SPARE = null;
+function grabRenderer(T) {
+  if (SPARE) { const x = SPARE; SPARE = null; return x; }
+  const r = new T.WebGLRenderer({ antialias: TIER > 0, alpha: true, powerPreference: 'low-power' });
+  return { r, env: studioEnv(T, r) };
+}
+function releaseRenderer(x) {
+  x.r.setAnimationLoop(null); x.r.domElement.remove();
+  if (!SPARE && !x.r.getContext().isContextLost()) SPARE = x; else { x.env.dispose(); x.r.dispose(); x.r.forceContextLoss(); }
 }
 function noiseTex(T) {
   if (NOISE) return NOISE;
@@ -25,11 +37,11 @@ function noiseTex(T) {
 const closeStages = () => { stages.forEach(s => s.dispose()); stages = []; };
 async function Stage(host, { cam = [0, 3, 8], look = [0, 0, 0], fov = 40, spin = false } = {}) {
   const T = await lib(); if (!host.isConnected) throw new Error('closed');
-  const r = new T.WebGLRenderer({ antialias: TIER > 0, alpha: true, powerPreference: 'low-power' });
+  const RR = grabRenderer(T), r = RR.r, envRT = RR.env;
   let pr = Math.min(devicePixelRatio || 1, TIER ? 2 : 1.25); r.setPixelRatio(pr); host.prepend(r.domElement);
   r.toneMapping = T.NeutralToneMapping; r.toneMappingExposure = 1.05;   // Neutral keeps reds and oranges true (ACES shifts them)
   const scene = new T.Scene(), camera = new T.PerspectiveCamera(fov, 1, .1, 120); camera.position.set(...cam); camera.lookAt(...look);
-  const envRT = studioEnv(T, r); scene.environment = envRT.texture; scene.environmentIntensity = .85;
+  scene.environment = envRT.texture; scene.environmentIntensity = .85;
   const sun = new T.DirectionalLight(0xfff2dd, 1.6); sun.position.set(-4, 8, 5); scene.add(new T.HemisphereLight(0xffffff, 0xB9C9EE, .7), sun);
   const root = new T.Group(); scene.add(root);
   const S = { T, scene, camera, root, ticks: [], rx: 0, ry: 0, dead: false, renderer: r };
@@ -61,7 +73,7 @@ async function Stage(host, { cam = [0, 3, 8], look = [0, 0, 0], fov = 40, spin =
   S.burst = (x, y, z, cols = [0xF7B955, 0xEE7D66, 0xffffff]) => { if (calm()) return; for (let i = 0; i < 10; i++) { const m = S.mesh(new T.IcosahedronGeometry(.09), cols[i % cols.length], x, y, z), vx = (Math.random() - .5) * 3, vz = (Math.random() - .5) * 2; let vy = 2 + Math.random() * 2, life = .9; const f = dt => { life -= dt; vy -= 6 * dt; m.position.x += vx * dt; m.position.y += vy * dt; m.position.z += vz * dt; if (life < 0) { S.free(m); S.ticks = S.ticks.filter(q => q !== f); } }; S.ticks = [...S.ticks, f]; } };
   S.water = (w, d, col = 0x4F86E8) => { const g = new T.PlaneGeometry(w, d, 22, 22); g.rotateX(-Math.PI / 2); const m = S.mesh(g, S.mat(col), 0, 0, 0, scene), p = g.attributes.position;
     let f = 0; S.ticks.push((dt, s) => { if (f++ % 2) return; for (let i = 0; i < p.count; i++) p.setY(i, Math.sin(p.getX(i) * 1.1 + s * .9) * .07 + Math.cos(p.getZ(i) * 1.3 + s * .7) * .07); p.needsUpdate = true; }); return m; };
-  S.dispose = () => { if (S.dead) return; S.dead = true; r.setAnimationLoop(null); ro.disconnect(); S.free(scene); envRT.dispose(); r.dispose(); r.forceContextLoss(); r.domElement.remove(); };
+  S.dispose = () => { if (S.dead) return; S.dead = true; r.setAnimationLoop(null); ro.disconnect(); S.free(scene); releaseRenderer(RR); };
   stages.push(S); return S;
 }
 /* the student's boat: an outrigger with a sail like an open book */
