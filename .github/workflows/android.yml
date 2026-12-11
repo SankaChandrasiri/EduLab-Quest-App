@@ -1,0 +1,127 @@
+name: Build Android app
+
+# Builds EduLab Quest for Android: an APK to install on a phone and an AAB to upload to Google Play.
+# Runs when the app changes, or when you press "Run workflow". Same setup as Money Book.
+# Signing: add 4 repository secrets (Settings > Secrets and variables > Actions):
+#   KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_PASSWORD, KEY_ALIAS   (see docs/DEPLOY.md, Part C2)
+# Without them the files are signed with a test key: fine to install and test, not accepted by Google Play.
+# Download the files from Actions > this run > Artifacts, or from Releases > "Android app (newest build)".
+on:
+  push:
+    branches: [ main ]
+    paths: [ 'www/**', 'android/**', 'package.json', 'package-lock.json', 'capacitor.config.json', '.github/workflows/android.yml' ]
+  workflow_dispatch:
+
+concurrency: { group: android-build, cancel-in-progress: true }
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    permissions: { contents: write }
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v7
+
+      - name: Set up Node 24 and Java 21
+        uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: '21' }
+
+      - name: Put the app screens in place (same files as the web app)
+        run: npm ci && npx cap sync android
+
+      - name: Put the signing key in place and check its password
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+        run: |
+          # Tidy what was pasted into the secrets: drop spaces and line breaks, and a "NAME =" label if a whole line was copied.
+          tidy() { printf '%s' "$1" | sed 's/^[A-Za-z_]*[[:space:]]*[:=][[:space:]]*//' | tr -d ' \t\r\n'; }
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "::warning::No KEYSTORE_BASE64 secret: building with a test key (fine for testing, not for Google Play)."
+            echo "SIGNED=test-key" >> "$GITHUB_ENV"; exit 0
+          fi
+          PASS=$(tidy "$KEYSTORE_PASSWORD"); KPASS=$(tidy "$KEY_PASSWORD"); ALIAS=$(tidy "$KEY_ALIAS")
+          [ -n "$KPASS" ] || KPASS="$PASS"; [ -n "$ALIAS" ] || ALIAS=upload
+          echo "::add-mask::$PASS"; echo "::add-mask::$KPASS"
+          printf '%s' "$KEYSTORE_BASE64" | tr -d ' \t\r\n' | base64 -d > android/app/upload.keystore 2>/dev/null || true
+          fail() {
+            { echo "## Signing key problem"; echo; echo "$1"; echo; echo "How to fix it:"
+              echo "1. Open \"Upload key details.txt\" and EduLab-Quest-upload-key.jks (from EduLab-Quest-upload-key.zip)."
+              echo "2. Repository → Settings → Secrets and variables → Actions. Click the pencil on each secret and paste again:"
+              echo "   - KEYSTORE_BASE64: the key file as base64 (docs/DEPLOY.md, Part C2, shows the command)"
+              echo "   - KEYSTORE_PASSWORD and KEY_PASSWORD: only the 24 letters and numbers after \"Store password:\""
+              echo "   - KEY_ALIAS: upload"
+              echo "3. Run \"Build Android app\" again."
+            } >> "$GITHUB_STEP_SUMMARY"
+            echo "::error::$1 See the Summary page for how to fix it."; exit 1; }
+          [ -s android/app/upload.keystore ] || fail "KEYSTORE_BASE64 isn't a valid key file (it may be cut off or have extra text)."
+          keytool -list -keystore android/app/upload.keystore -storepass "$PASS" >/dev/null 2>&1 || fail "KEYSTORE_PASSWORD doesn't open the key in KEYSTORE_BASE64."
+          keytool -list -keystore android/app/upload.keystore -storepass "$PASS" -alias "$ALIAS" >/dev/null 2>&1 || fail "The key file opened, but it has no key called \"$ALIAS\". Set KEY_ALIAS to: upload"
+          echo "Signing key checked: the password and key match."
+          { echo "KEYSTORE_PASSWORD=$PASS"; echo "KEY_PASSWORD=$KPASS"; echo "KEY_ALIAS=$ALIAS"; echo "SIGNED=upload-key"; } >> "$GITHUB_ENV"
+
+      - name: Build (APK to install directly, AAB for Google Play)
+        working-directory: android
+        run: |
+          set -o pipefail
+          chmod +x gradlew
+          ./gradlew assembleRelease bundleRelease --no-daemon --stacktrace 2>&1 | tee ../build.log
+
+      - name: Show what went wrong (only when the build fails)
+        if: failure()
+        run: |
+          {
+            echo "## The Android build failed"
+            echo "Copy the text in this box and send it to whoever is helping you:"
+            echo '```'
+            if grep -q "What went wrong" build.log 2>/dev/null; then grep -A 25 "What went wrong" build.log | head -60
+            else grep -iE "error|exception|failed" build.log 2>/dev/null | grep -v "^\s*at " | head -40; fi
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Name the files with the build number
+        run: |
+          N=${{ github.run_number }}
+          S=""; [ "$SIGNED" = upload-key ] || S="-test-key"
+          cp android/app/build/outputs/apk/release/app-release.apk "EduLab-Quest-$N$S.apk"
+          cp android/app/build/outputs/bundle/release/app-release.aab "EduLab-Quest-$N$S.aab"
+          rm -f android/app/upload.keystore
+          echo "FILES=EduLab-Quest-$N$S" >> "$GITHUB_ENV"
+          {
+            echo "## Android build $N"
+            echo "Version 1.5.$N (version code $((100 + N))), signed with the **$SIGNED**."
+            if [ "$SIGNED" = upload-key ]; then echo "- **EduLab-Quest-$N.aab**: upload this to Google Play Console"
+            else echo "- Add the 4 signing secrets to get an AAB that Google Play accepts (docs/DEPLOY.md, Part C2)."; fi
+            echo "- **EduLab-Quest-$N$S.apk**: install on an Android phone to test"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload the APK (install on your phone to test)
+        uses: actions/upload-artifact@v6
+        continue-on-error: true   # fails while the Actions storage is full; the Releases copy below still works
+        with:
+          name: EduLab-Quest-apk-${{ github.run_number }}
+          retention-days: 14
+          path: ${{ env.FILES }}.apk
+
+      - name: Upload the AAB (upload this to Google Play Console)
+        uses: actions/upload-artifact@v6
+        continue-on-error: true
+        with:
+          name: EduLab-Quest-aab-${{ github.run_number }}
+          retention-days: 14
+          path: ${{ env.FILES }}.aab
+
+      - name: Also put them on the Releases page (newest build only)
+        if: github.ref == 'refs/heads/main'
+        run: |
+          T=android-build
+          gh release view $T >/dev/null 2>&1 || gh release create $T --target "$GITHUB_SHA" --prerelease --title "Android app (newest build)" --notes "APK to install, AAB for Google Play. Replaced by every build."
+          for a in $(gh release view $T --json assets --jq '.assets[].name'); do gh release delete-asset $T "$a" -y; done
+          gh release upload $T "$FILES.apk" "$FILES.aab" --clobber

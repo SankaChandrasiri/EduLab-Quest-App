@@ -1,10 +1,10 @@
-# Builds and tests EduLab Quest on every push to main.
+# Tests EduLab Quest on every push to main. (The store files are made by "Build Android app" and "Build iPhone app".)
 #   web      plays every quest in a browser (phone and tablet sizes), then publishes the web app
-#   android  builds the APK, then runs the self-test on an Android emulator
-#   ios      builds for the iPhone simulator, then runs the self-test on it
+#   android  runs the self-test on an Android emulator, using the same minified release build as Google Play
+#   ios      runs the self-test on an iPhone simulator
 # Files appear on the repository's Releases page: "test-apk" (Android), "web-app" (web zip and iOS simulator build)
 # and "test-results" (screenshots and logs). Releases don't use the Actions storage quota.
-name: Build and test apps
+name: Test apps
 on: { push: { branches: [main] }, workflow_dispatch: {} }
 concurrency: { group: apps, cancel-in-progress: true }
 env:
@@ -61,31 +61,7 @@ jobs:
       - uses: actions/setup-java@v6
         with: { distribution: temurin, java-version: 21 }
       - run: npm ci && npx cap sync android
-      - run: chmod +x gradlew && ./gradlew assembleDebug --no-daemon
-        working-directory: android
-      - name: Publish the test APK
-        if: github.ref == 'refs/heads/main'
-        run: |
-          cp android/app/build/outputs/apk/debug/app-debug.apk EduLab-Quest-test.apk
-          gh release view test-apk >/dev/null 2>&1 || gh release create test-apk --target "$GITHUB_SHA" --prerelease --title "EduLab Quest test app (Android)" --notes "Newest test build from main. For testing only, not for the Play Store." || true
-          gh release upload test-apk EduLab-Quest-test.apk --clobber
-      # Google Play bundle. Signed when the repository has the ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD,
-      # ANDROID_KEY_ALIAS and ANDROID_KEY_PASSWORD secrets; otherwise unsigned (sign it on your computer, see docs/DEPLOY.md).
-      - name: Build the Google Play bundle (.aab)
-        env:
-          KS64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
-          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
-          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
-          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
-        run: |
-          if [ -n "$KS64" ]; then echo "$KS64" | base64 -d > "$RUNNER_TEMP/upload.jks"; export ANDROID_KEYSTORE_FILE="$RUNNER_TEMP/upload.jks"; kind=signed; else kind=unsigned; fi
-          (cd android && ./gradlew bundleRelease --no-daemon)
-          cp android/app/build/outputs/bundle/release/app-release.aab "EduLab-Quest-release-$kind.aab"
-          rm -f "$RUNNER_TEMP/upload.jks"
-          if [ "$GITHUB_REF" = refs/heads/main ]; then
-            gh release view play-upload >/dev/null 2>&1 || gh release create play-upload --target "$GITHUB_SHA" --prerelease --title "Google Play upload" --notes "Release bundle for Google Play. If it is named unsigned, sign it with your upload key first (docs/DEPLOY.md)." || true
-            gh release upload play-upload EduLab-Quest-release-*.aab --clobber
-          fi
+      - run: chmod +x android/gradlew
       - name: Build a release APK (minified, as on Google Play) that tests itself on launch
         run: |
           bash tools/ci/test-build.sh android/app/src/main/assets/public sample
@@ -134,13 +110,6 @@ jobs:
       - name: Build for the iPhone simulator
         run: xcodebuild -project App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
         working-directory: ios/App
-      - name: Publish the simulator build
-        if: github.ref == 'refs/heads/main'
-        run: |
-          app=$(find ios/App/build -name 'App.app' -path '*iphonesimulator*' | head -1)
-          (cd "$(dirname "$app")" && zip -qry "$GITHUB_WORKSPACE/EduLab-Quest-iOS-simulator.zip" App.app)
-          gh release view web-app >/dev/null 2>&1 || gh release create web-app --target "$GITHUB_SHA" --prerelease --title "EduLab Quest web app" --notes "Web app zip and iOS simulator build." || true
-          gh release upload web-app EduLab-Quest-iOS-simulator.zip --clobber
       - name: Rebuild with the self-test switched on
         run: |
           bash tools/ci/test-build.sh ios/App/App/public sample

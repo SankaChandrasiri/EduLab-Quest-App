@@ -39,7 +39,7 @@ You need a Google account and a computer with **Node.js 24** (nodejs.org, the LT
    ```
    These are public IDs, not passwords. They are safe in the repository. Firestore rules (in `firestore.rules`) make sure each student can read only their own progress.
 6. **Add your support email** in `www/privacy.html`: replace every `CONTACT_EMAIL`.
-7. Commit and push. GitHub builds and tests all three apps (Actions → *Build and test apps*).
+7. Commit and push. GitHub builds and tests all three apps (Actions → *Build Android app*, *Build iPhone app* and *Test apps*).
 
 ---
 
@@ -72,24 +72,28 @@ Download `EduLab-Quest-web.zip` from **Releases → web-app**, unzip it and uplo
 ### C2. Get the upload file (.aab)
 You have an **upload key**: `EduLab-Quest-upload-key.jks` and `Upload key details.txt` (passwords and fingerprints). Keep both private and backed up in two places. Never put them in the repository.
 
-The signed bundle `EduLab-Quest-1.5-release.aab` is ready to upload. For later versions, choose one way:
+GitHub makes the Android files for you, the same way as Money Book: **Actions → Build Android app**. It runs after every change to the app, or press **Run workflow**. Each run gives:
+- `EduLab-Quest-<build>.aab`: upload this to Google Play
+- `EduLab-Quest-<build>.apk`: install it on a phone to test
 
-- **Automatic (recommended).** Add four repository secrets in GitHub → **Settings → Secrets and variables → Actions → New repository secret**:
-  | Name | Value |
-  |---|---|
-  | `ANDROID_KEYSTORE_BASE64` | the key file as base64: on Mac/Linux `base64 -i EduLab-Quest-upload-key.jks`; on Windows PowerShell `[Convert]::ToBase64String([IO.File]::ReadAllBytes("EduLab-Quest-upload-key.jks"))` |
-  | `ANDROID_KEYSTORE_PASSWORD` | the store password |
-  | `ANDROID_KEY_ALIAS` | `upload` |
-  | `ANDROID_KEY_PASSWORD` | the key password |
+Download them from the run's **Artifacts**, or from **Releases → Android app (newest build)**.
 
-  Each push then puts a signed `EduLab-Quest-release-signed.aab` on **Releases → play-upload**.
-- **On your computer.** Download `EduLab-Quest-release-unsigned.aab` from **Releases → play-upload** and sign it (Java is needed):
-  ```
-  jarsigner -keystore EduLab-Quest-upload-key.jks -signedjar EduLab-Quest-release.aab EduLab-Quest-release-unsigned.aab upload
-  ```
-- **In Android Studio.** Copy `android/keystore.properties.example` to `android/keystore.properties`, fill it in, then run `npm ci && npx cap sync android` and **Build → Generate Signed App Bundle**.
+For Google Play to accept the AAB, add four repository secrets once. Go to GitHub → **Settings → Secrets and variables → Actions → New repository secret**. These are the same four names as in Money-book, but with EduLab Quest's own key:
 
-Before each new upload, raise `versionCode` (and `versionName`) in `android/app/build.gradle`. Play refuses a versionCode it has seen before.
+| Name | Value |
+|---|---|
+| `KEYSTORE_BASE64` | everything in `KEYSTORE_BASE64.txt` (in `EduLab-Quest-GitHub-secrets.zip`). To make it yourself: Mac/Linux `base64 -i EduLab-Quest-upload-key.jks`; Windows PowerShell `[Convert]::ToBase64String([IO.File]::ReadAllBytes("EduLab-Quest-upload-key.jks"))` |
+| `KEYSTORE_PASSWORD` | the store password from `Upload key details.txt` |
+| `KEY_PASSWORD` | the same password |
+| `KEY_ALIAS` | `upload` |
+
+Without these secrets the files are signed with a test key. You can install that APK to test, but Google Play refuses that AAB. If a secret is pasted wrongly, the run stops and its **Summary** page says which secret to fix.
+
+**Version numbers.** Each run of *Build Android app* sets version code `100 + build number` and version name `1.5.<build number>`, so every upload is higher than the last. The 1.5 bundle sent earlier in chat has version code 6; any GitHub build is higher.
+
+Signing on your own computer still works: copy `android/keystore.properties.example` to `android/keystore.properties`, fill it in, then run `npm ci && npx cap sync android` and `cd android && ./gradlew bundleRelease`.
+
+For builds made on your own computer, raise `versionCode` in `android/app/build.gradle` before each upload. Play refuses a version code it has seen before.
 
 ### C3. Create the app in Play Console
 1. **Create app** → name `EduLab Quest` → default language English (United Kingdom) → **App** → **Free** → accept the declarations.
@@ -108,16 +112,28 @@ Before each new upload, raise `versionCode` (and `versionName`) in `android/app/
 
 ### D1. What you need
 - An **Apple Developer Program** membership: **US$99 a year** (developer.apple.com/programs). Enrol as an individual or as an organisation (D-U-N-S number).
-- A **Mac with Xcode 27 or later** (Capacitor 9 needs it). No Mac? Rent a cloud Mac (for example MacinCloud), or use a CI service that can sign and upload (Codemagic, Bitrise, or GitHub Actions with your certificates stored as secrets).
+- No Mac is needed: GitHub's Mac computers build with the newest Xcode (27 or later, which Capacitor 9 needs).
 
-### D2. Build and upload
-1. On the Mac: `git clone …`, `cd EduLab-Quest-App`, `npm ci`, `npx cap sync ios`, `python3 tools/ios-google.py`, `npx cap open ios`.
-2. In Xcode, select the **App** target → **Signing & Capabilities** → tick *Automatically manage signing* → choose your **Team**. The bundle ID is `lk.olapp.quest`.
-3. In https://appstoreconnect.apple.com → **Apps → + → New App** → iOS, name `EduLab Quest`, primary language English (UK), bundle ID `lk.olapp.quest`, SKU `edulab-quest`.
-4. **Google sign-in on iPhone (optional).** In Google Cloud Console (the same project as Firebase) → **APIs & Services → Credentials → Create credentials → OAuth client ID → iOS** → bundle ID `lk.olapp.quest`. Put the client ID in `google.iOSClientId` and run `python3 tools/ios-google.py`.
-   *Apple's rule (guideline 4.8):* an app that offers Google sign-in must also offer an equally private option, usually **Sign in with Apple**. Until that is added, leave `iOSClientId` empty: the iPhone app then offers email sign-in only, which is allowed.
-5. In Xcode: choose **Any iOS Device (arm64)** → **Product → Archive** → **Distribute App → App Store Connect → Upload**.
-6. In App Store Connect → **TestFlight**: install the build on your own iPhone with the TestFlight app and play through it. Add up to 100 internal testers if you like.
+### D2. Build and upload, with no Mac (same as Money Book)
+GitHub's Mac computers build and sign the app and send it to TestFlight: **Actions → Build iPhone app**.
+1. In https://appstoreconnect.apple.com → **Apps → + → New App** → iOS, name `EduLab Quest`, primary language English (UK), bundle ID `lk.olapp.quest` (register it first under **Certificates, Identifiers & Profiles → Identifiers** if it isn't listed), SKU `edulab-quest`.
+2. Add four repository secrets to EduLab-Quest-App (GitHub → **Settings → Secrets and variables → Actions**). Use the **same values as in the Money-book repository**: GitHub can't copy secrets between repositories, so paste them again.
+   | Name | Value |
+   |---|---|
+   | `APPLE_TEAM_ID` | your 10-character Team ID (developer.apple.com → Membership details) |
+   | `ASC_KEY_ID` | the App Store Connect API key's Key ID |
+   | `ASC_ISSUER_ID` | the Issuer ID shown above the keys list |
+   | `ASC_KEY_P8` | everything in the `AuthKey_XXXX.p8` file, including the BEGIN and END lines |
+   If you no longer have the `.p8` file, create a new key: App Store Connect → **Users and Access → Integrations → App Store Connect API → +**, access **Admin**. Apple lets you download it only once.
+3. **Actions → Build iPhone app → Run workflow** (leave *Send the build to TestFlight* ticked). After about 20 minutes the Summary says *Sent to TestFlight*. The build appears in App Store Connect → **TestFlight** 10–30 minutes later.
+4. Install the TestFlight app on your iPhone and test the build. Add up to 100 internal testers if you like.
+
+Every change to the app also runs *Build iPhone app* without uploading, as a check that it still builds; the simulator build is kept on **Releases → iPhone app (newest build)**.
+
+**Google sign-in on iPhone (optional).** In Google Cloud Console (the same project as Firebase) → **APIs & Services → Credentials → Create credentials → OAuth client ID → iOS** → bundle ID `lk.olapp.quest`. Put the client ID in `google.iOSClientId` in `www/app-config.js`; the workflow adds the URL scheme for you.
+*Apple's rule (guideline 4.8):* an app that offers Google sign-in must also offer an equally private option, usually **Sign in with Apple**. Until that is added, leave `iOSClientId` empty: the iPhone app then offers email sign-in only, which is allowed.
+
+**With a Mac (optional).** `npm ci`, `npx cap sync ios`, `npx cap open ios`, choose your Team under *Signing & Capabilities*, then **Product → Archive → Distribute App → App Store Connect**.
 
 ### D3. Store page and review
 1. **App Information**: category *Education*; age rating questionnaire (all *None* → 4+); privacy policy URL `<web address>/privacy.html`.
@@ -139,6 +155,6 @@ Before each new upload, raise `versionCode` (and `versionName`) in `android/app/
 The version numbers live in `package.json`, `android/app/build.gradle` (`versionCode`, `versionName`) and the iOS project (`MARKETING_VERSION`, `CURRENT_PROJECT_VERSION`).
 
 ## Checks before each release
-1. GitHub → **Actions → Build and test apps** is green: every quest in the browser, the release APK on an Android emulator, and the app on an iPhone simulator.
+1. GitHub → **Actions**: *Test apps*, *Build Android app* and *Build iPhone app* are green: every quest in the browser, the release APK on an Android emulator, and the app on an iPhone simulator.
 2. Look at the screenshots in **Releases → test-results**.
-3. Install the test APK from **Releases → test-apk** on a real, low-cost Android phone and play a few quests offline.
+3. Install the APK from **Releases → Android app (newest build)** on a real, low-cost Android phone and play a few quests offline.

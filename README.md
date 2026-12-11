@@ -10,10 +10,10 @@ Needs Node 24+, Android Studio 2026.1.4+ and JDK 21.
 2. `npm run android` (Android Studio opens)
 3. Press Run, or Build > Generate Signed App Bundle for the Play Store.
 
-No computer set up? Each push to `main` builds and tests the apps on GitHub (Actions > Build and test apps). Download from Releases:
-- **test-apk**: the Android test app
-- **web-app**: the web app as a zip, and an iPhone simulator build
-- **test-results**: screenshots and logs from the emulator, simulator and browser tests
+No computer set up? GitHub builds everything (same setup as Money Book):
+- **Actions > Build Android app**: `EduLab-Quest-<build>.apk` (install to test) and `.aab` (Google Play), signed with the upload key once the 4 secrets are added. Also on Releases > Android app (newest build).
+- **Actions > Build iPhone app > Run workflow**: signs with your App Store Connect API key and sends the app to TestFlight (4 Apple secrets). No Mac needed.
+- **Actions > Test apps**: every quest in a browser, the release APK on an Android emulator, the app on an iPhone simulator. Screenshots: Releases > test-results. Web app zip: Releases > web-app.
 
 The web app is also published to GitHub Pages when Settings > Pages > Source is set to "GitHub Actions".
 

@@ -7,14 +7,17 @@ def junitVersion = rootProject.ext.junitVersion
 def androidxJunitVersion = rootProject.ext.androidxJunitVersion
 def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 
-/* Release signing for Google Play. The upload key is never in the repository. It comes from either
-   android/keystore.properties (storeFile, storePassword, keyAlias, keyPassword) on your computer, or the
-   ANDROID_KEYSTORE_FILE, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD environment
-   variables (GitHub secrets). With neither, the release bundle is built unsigned. See docs/DEPLOY.md. */
+/* Release signing for Google Play (same setup as Money Book). The upload key is never in the repository.
+   On GitHub, "Build Android app" writes it to android/app/upload.keystore from the KEYSTORE_BASE64 secret and passes
+   KEYSTORE_PASSWORD, KEY_PASSWORD and KEY_ALIAS. On your computer, android/keystore.properties (storeFile,
+   storePassword, keyAlias, keyPassword) does the same. With neither, release builds are unsigned. See docs/DEPLOY.md. */
 def ks = new Properties()
 def ksFile = rootProject.file('keystore.properties')
 if (ksFile.exists()) ksFile.withInputStream { ks.load(it) }
-def ksPath = ks.getProperty('storeFile') ?: System.getenv('ANDROID_KEYSTORE_FILE')
+def ciKey = file('upload.keystore')
+def ksPath = ks.getProperty('storeFile') ?: (ciKey.exists() && System.getenv('KEYSTORE_PASSWORD') ? ciKey.path : null)
+// Each "Build Android app" run gets a higher number, because Google Play needs a new number for every upload.
+def run = System.getenv('GITHUB_WORKFLOW') == 'Build Android app' ? (System.getenv('GITHUB_RUN_NUMBER') ?: '0').toInteger() : 0
 
 android {
     namespace = "lk.olapp.quest"
@@ -22,8 +25,8 @@ android {
     defaultConfig {
         applicationId "lk.olapp.quest"
         minSdkVersion rootProject.ext.minSdkVersion
-        versionCode 6
-        versionName "1.5"
+        versionCode run ? 100 + run : 6
+        versionName run ? "1.5." + run : "1.5"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -35,16 +38,16 @@ android {
         release {
             if (ksPath) {
                 storeFile file(ksPath)
-                storePassword ks.getProperty('storePassword') ?: System.getenv('ANDROID_KEYSTORE_PASSWORD')
-                keyAlias ks.getProperty('keyAlias') ?: System.getenv('ANDROID_KEY_ALIAS')
-                keyPassword ks.getProperty('keyPassword') ?: System.getenv('ANDROID_KEY_PASSWORD')
+                storePassword ks.getProperty('storePassword') ?: System.getenv('KEYSTORE_PASSWORD')
+                keyAlias ks.getProperty('keyAlias') ?: (System.getenv('KEY_ALIAS') ?: 'upload')
+                keyPassword ks.getProperty('keyPassword') ?: (System.getenv('KEY_PASSWORD') ?: System.getenv('KEYSTORE_PASSWORD'))
             }
         }
     }
     buildTypes {
         release {
             if (ksPath) signingConfig signingConfigs.release
-            else if (project.hasProperty('debugSignRelease')) signingConfig signingConfigs.debug  // CI self-test only: installs the minified release build on the emulator
+            else signingConfig signingConfigs.debug  // no upload key: debug key, fine for testing on a phone, not for Google Play
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
