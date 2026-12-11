@@ -7,14 +7,14 @@
      progress stays on the device. */
 window.QUEST_CONFIG = {
   content: {
-    url: ''          // e.g. 'https://edulab-quest.web.app/' (Firebase Hosting) or 'https://<you>.github.io/EduLab-Quest-App/'
+    url: 'https://edulab-quest.web.app/'          // e.g. 'https://edulab-quest.web.app/' (Firebase Hosting) or 'https://<you>.github.io/EduLab-Quest-App/'
   },
   firebase: {
-    apiKey: '',      // Firebase: Project settings > General > Web API key
-    projectId: ''    // Firebase project ID
+     apiKey: 'AIzaSyAUmrGwmtxnVy7R6Bf7LWbw2UR4yV4eCOc',     // Firebase: Project settings > General > Web API key
+    projectId: 'edulab-quest',   // Firebase project ID
   },
   google: {
-    webClientId: '', // Firebase: Authentication > Sign-in method > Google > Web SDK configuration > Web client ID
+    webClientId: '931611738662-kq74gtjprhr1ue1j05jjpgpmduns9rmv.apps.googleusercontent.com', // Firebase: Authentication > Sign-in method > Google > Web SDK configuration > Web client ID
     iOSClientId: ''  // Google Cloud: OAuth client ID of type iOS, bundle ID lk.olapp.quest
   }
 };
