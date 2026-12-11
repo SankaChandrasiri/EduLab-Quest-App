@@ -143,3 +143,12 @@ html.back{--vd:-1}html.vt .in>*{animation:none}
 .jump{display:flex;gap:6px;overflow-x:auto;margin-top:12px;padding:2px;scrollbar-width:none}.jump button{flex:none;min-height:44px;padding:0 14px;border-radius:22px;background:var(--glass2);box-shadow:inset 0 0 0 1px var(--line);font-weight:700;font-size:14px;color:var(--ink)}
 .sheet[id^=pv-]{scroll-margin-top:12px}
 .btn.danger{color:var(--wrong);box-shadow:inset 0 0 0 2px currentColor;background:var(--paper)}
+/* screen motion: live slides (no View Transition screenshots), finger-following tab swipes */
+#app{touch-action:pan-y}.in>*{animation:none}
+::view-transition{pointer-events:none}#app{view-transition-name:none}nav{view-transition-name:none}
+html.swiping #app{will-change:transform;user-select:none;-webkit-user-select:none}
+.peek{position:fixed;inset:0 0 calc(64px + var(--sb)) 0;z-index:4;pointer-events:none;background:linear-gradient(var(--sky),var(--dawn) 400px,var(--mist) 640px);display:grid;place-items:start center;padding-top:22vh}
+.peek>div{display:grid;justify-items:center;gap:10px;color:var(--deep);font-size:20px;font-weight:800}.peek svg{width:44px;height:44px}
+input[type=range]{touch-action:pan-y}
+.peek[data-side=l]{place-items:start start;padding-left:28px}.peek[data-side=r]{place-items:start end;padding-right:28px}
+#nav button.pre{background:var(--mist);color:var(--deep)}

@@ -28,12 +28,13 @@ async function runSelfTest(mode) {
   }
   st.ok = 1; st.snd = false; save();
   const langs = ['en', 'si', 'ta'], wide = () => document.documentElement.scrollWidth > innerWidth + 1;
+  const settle = () => Promise.all(document.getAnimations().filter(a => a.effect && a.effect.target === app).map(a => a.finished.catch(() => {})));   // the 0.3 s slide-in moves the screen sideways on purpose
   let pass = 0, n = 0;
   out('START', mode, navigator.userAgent.slice(0, 80), innerWidth + 'x' + innerHeight, 'quests', Object.keys(GAMES).length);
   for (const [li, lang] of langs.entries()) {
     await setLang(lang); st.grade = li ? 11 : 10; save();
     for (const h of ['home', 'games', 'scores', 'me', 'avatar', 'isle-num', 'isle-phy']) {
-      location.hash = h; await wait(900); n++;
+      location.hash = h; await wait(900); await settle(); n++;
       if (!document.querySelector('#app').children.length) fails.push(`${lang} screen ${h}: empty`); else if (wide()) fails.push(`${lang} screen ${h}: wider than the screen`); else pass++;
     }
     for (const th of Object.keys(THEMES)) { st.theme = th; applyTheme(); n++; if (getComputedStyle(document.documentElement).getPropertyValue('--deep').trim()) pass++; else fails.push(`${lang} theme ${th}`); }
@@ -46,7 +47,7 @@ async function runSelfTest(mode) {
       solve();
       if (!await until(() => P.phase === 'feedback', 3000)) { fails.push(`${lang} ${k}: no feedback`); continue; }
       if (n % 25 === 0) out('AT', lang, k, 'pass', pass, 'of', n);
-      const F = document.getElementById('fb'), m = P.log.length ? P.log[P.log.length - 1].marks : -1, steps = F.querySelectorAll('.ste li').length;
+      await settle(); const F = document.getElementById('fb'), m = P.log.length ? P.log[P.log.length - 1].marks : -1, steps = F.querySelectorAll('.ste li').length;
       if (m !== 2) fails.push(`${lang} ${k}: marks ${m}`); else if (steps < 2) fails.push(`${lang} ${k}: no step-by-step`); else if (/undefined|\bNaN\b|\[object/.test(F.textContent)) fails.push(`${lang} ${k}: bad text`); else if (wide()) fails.push(`${lang} ${k}: wider than the screen`); else pass++;
     }
     out('LANG', lang, 'pass', pass, 'of', n);

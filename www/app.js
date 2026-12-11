@@ -6,7 +6,8 @@ const IC = { home: '<path d="M3 18c3 2 6 2 9 0s6-2 9 0M12 4v10M12 4l6 9H6z"/>', 
 const ic = k => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>`;
 const go = h => { if (location.hash === '#' + h) route(); else location.hash = h; };
 const page = (html, tab) => { closeStages(); $$('.confetti').forEach(c => c.remove()); document.body.className = ''; app.className = tab ? 'in' : ''; app.innerHTML = html; scrollTo(0, 0); navBar(tab); $$('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go)); };
-function navBar(tab) { nav.hidden = !tab; nav.innerHTML = [['home', t('Lagoon', 'කලපුව', 'கடலேரி')], ['games', t('Quests', 'අභියෝග', 'சவால்')], ['scores', t('Progress', 'ප්‍රගතිය', 'முன்னேற்றம்')], ['me', t('You', 'ඔබ', 'நீங்கள்')]].map(([k, l]) => `<button data-n="${k}" ${k === tab ? 'aria-current="page"' : ''}>${ic(k)}${l}</button>`).join(''); $$('button', nav).forEach(b => b.onclick = () => go(b.dataset.n)); }
+const TABS = ['home', 'games', 'scores', 'me'], tabName = k => ({ home: t('Lagoon', 'කලපුව', 'கடலேரி'), games: t('Quests', 'අභියෝග', 'சவால்'), scores: t('Progress', 'ප්‍රගතිය', 'முன்னேற்றம்'), me: t('You', 'ඔබ', 'நீங்கள்') })[k];
+function navBar(tab) { nav.hidden = !tab; nav.innerHTML = TABS.map(k => [k, tabName(k)]).map(([k, l]) => `<button data-n="${k}" ${k === tab ? 'aria-current="page"' : ''}>${ic(k)}${l}</button>`).join(''); $$('button', nav).forEach(b => b.onclick = () => go(b.dataset.n)); }
 const marks = x => x.x ? `${x.m}/${x.x}` : '–';
 const MK = () => t('marks', 'ලකුණු', 'புள்ளி');
 const segs = (o, cur, fn) => `<div class="seg">${o.map(([k, l]) => `<button data-${fn}="${k}" aria-pressed="${String(k) === String(cur)}">${l}</button>`).join('')}</div>`;
@@ -117,16 +118,64 @@ function route() {
   if (k === 'skill' && SKILL[v]) return skillPage(v);
   ({ games, scores, me }[k] || home)();
 }
-/* smooth screen changes: slide forward for deeper screens or tabs to the right, back otherwise; plain change when unsupported or reduced motion */
+/* ---------- screen motion ----------
+   A screen change slides the new screen in while it is already live (transform and opacity only, no screenshots),
+   so nothing freezes and taps work at once. On the four tab screens a finger can drag the screen sideways to the next tab;
+   on deeper screens a drag from the left edge goes back. Reduced motion: a short fade only. */
 const DEPTH = h => { const k = h.replace('#', '').split('-')[0]; return { '': 0, home: 0, games: 1, scores: 2, me: 3, isle: 4, skill: 4, avatar: 4, play: 5, mix: 5, miss: 5, game: 5, match: 5 }[k] ?? 0; };
-let lastHash = location.hash, vtOn = false;
+const tabOf = h => TABS.indexOf(h.replace('#', '').split('-')[0] || 'home');
+const EASE_IN = 'cubic-bezier(.05,.7,.1,1)', EASE_STD = 'cubic-bezier(.2,0,0,1)';   // Material 3: emphasized decelerate, standard
+let lastHash = location.hash, swipeDir = 0;
+function enter(dir, fromSwipe) {
+  const pk = $('.peek'), done = () => pk && pk.remove();
+  if (!app.animate) return done();
+  if (fromSwipe || calm()) { app.animate([{ opacity: 0 }, { opacity: 1 }], { duration: calm() ? 150 : 170, easing: EASE_STD }); if (pk) pk.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 170, easing: EASE_STD }).finished.then(done, done); return; }
+  done(); if (!dir) return;
+  app.animate([{ transform: `translate3d(${dir * 32}px,0,0)`, opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: dir > 0 ? 300 : 220, easing: dir > 0 ? EASE_IN : EASE_STD });
+}
 addEventListener('hashchange', () => {
-  const back = DEPTH(location.hash) < DEPTH(lastHash); lastHash = location.hash;
-  if (!document.startViewTransition || calm() || vtOn || !UNITS.length) return route();
-  const R = document.documentElement; R.classList.toggle('back', back); R.classList.add('vt'); vtOn = true;
-  const v = document.startViewTransition(() => route()), done = () => { vtOn = false; R.classList.remove('vt', 'back'); };
-  [v.ready, v.updateCallbackDone].forEach(p => p.catch(() => {})); v.finished.then(done, done);
+  const a = DEPTH(lastHash), b = DEPTH(location.hash), sw = swipeDir; lastHash = location.hash; swipeDir = 0;
+  route(); if (UNITS.length) enter(sw || (b > a ? 1 : b < a ? -1 : 0), !!sw);
 });
+(() => {
+  let s = null;
+  const W = () => app.clientWidth || innerWidth;
+  const sideScroll = el => { for (let e = el; e && e !== app; e = e.parentElement) if (e.scrollWidth > e.clientWidth + 2 && /auto|scroll/.test(getComputedStyle(e).overflowX)) return true; return false; };
+  const blocked = el => el.closest('canvas,input,textarea,select,[contenteditable],.noswipe,.stage,svg.chart') || sideScroll(el);
+  const peek = (k, x) => { let p = $('.peek'); if (!p) { p = document.createElement('div'); p.className = 'peek'; p.setAttribute('aria-hidden', 'true'); document.body.append(p); }
+    if (p.dataset.k !== k) { p.dataset.k = k; p.innerHTML = k === 'back' ? '' : `<div>${ic(k)}<b>${tabName(k)}</b></div>`; $$('button', nav).forEach(b => b.classList.toggle('pre', b.dataset.n === k)); }
+    p.dataset.side = x > 0 ? 'l' : 'r'; p.style.transform = `translate3d(${x}px,0,0)`; return p; };
+  const end = () => { document.documentElement.classList.remove('swiping'); $$('.pre', nav).forEach(b => b.classList.remove('pre')); s = null; };
+  app.addEventListener('pointerdown', e => {
+    if (s || (e.pointerType === 'mouse' && e.button) || !UNITS.length) return;
+    const tab = nav.hidden ? -1 : tabOf(location.hash), edge = tab < 0 && e.clientX < 28 && !(P && P.phase === 'playing') && history.length > 1;
+    if ((tab < 0 && !edge) || blocked(e.target)) return;
+    s = { x: e.clientX, y: e.clientY, id: e.pointerId, tab, edge, on: false, h: [] };
+  }, { passive: true });
+  addEventListener('pointermove', e => {
+    if (!s || e.pointerId !== s.id) return; const dx = e.clientX - s.x, dy = e.clientY - s.y;
+    if (!s.on) { if (Math.hypot(dx, dy) < 10) return; if (Math.abs(dy) > Math.abs(dx) * .84) { s = null; return; }   // more than 40 degrees from flat: a scroll, not a swipe
+      s.on = true; document.documentElement.classList.add('swiping'); try { app.setPointerCapture(e.pointerId); } catch (x) {} }
+    const dir = dx < 0 ? 1 : -1, to = s.edge ? (dx > 0 ? 'back' : null) : TABS[s.tab + dir] || null, w = W();
+    s.to = to; s.dir = dir; s.dx = to ? dx : dx / 3;   // rubber band past the first and last tab
+    app.style.transform = `translate3d(${s.dx}px,0,0)`;
+    if (to) peek(to, s.dx + (dx < 0 ? w : -w)); else { const p = $('.peek'); p && p.remove(); $$('.pre', nav).forEach(b => b.classList.remove('pre')); }
+    s.h.push([e.clientX, e.timeStamp]); if (s.h.length > 6) s.h.shift();
+  }, { passive: true });
+  const up = e => {
+    if (!s || e.pointerId !== s.id) return; if (!s.on) { s = null; return; }
+    const w = W(), h = s.h, v = h.length > 1 ? (h[h.length - 1][0] - h[0][0]) / Math.max(1, h[h.length - 1][1] - h[0][1]) : 0;   // px per ms
+    const go = s.to && e.type === 'pointerup' && (Math.abs(s.dx) > w * .3 || (Math.abs(v) > .45 && Math.sign(v) === Math.sign(s.dx)));
+    const eat = x => { x.stopPropagation(); x.preventDefault(); }; addEventListener('click', eat, { capture: true, once: true }); setTimeout(() => removeEventListener('click', eat, true), 80);   // the drag is not a tap
+    const p = $('.peek'), out = go ? -s.dir * w : 0, ms = go ? Math.max(120, Math.min(260, (w - Math.abs(s.dx)) / Math.max(Math.abs(v), 1.4))) : 220, cur = s;
+    const a = app.animate([{ transform: `translate3d(${cur.dx}px,0,0)` }, { transform: `translate3d(${out}px,0,0)` }], { duration: ms, easing: go ? 'cubic-bezier(.2,.6,.3,1)' : EASE_STD, fill: 'forwards' });
+    if (p) p.animate([{ transform: p.style.transform }, { transform: `translate3d(${go ? 0 : (cur.dx < 0 ? w : -w)}px,0,0)` }], { duration: ms, easing: go ? 'cubic-bezier(.2,.6,.3,1)' : EASE_STD, fill: 'forwards' });
+    a.finished.then(() => { app.style.transform = ''; a.cancel(); end();
+      if (!go) { p && p.remove(); return; }
+      swipeDir = -cur.dir; if (cur.to === 'back') history.back(); else location.hash = cur.to; });
+  };
+  addEventListener('pointerup', up); addEventListener('pointercancel', up);
+})();
 (async () => { document.documentElement.lang = st.lang || 'en'; try { await loadData(); route(); setTimeout(updateContent, 4000); } catch (e) { console.error(e); app.innerHTML = `<p class="load" style="font-size:18px">${t('The lessons did not load. Close the app and open it again.', 'පාඩම් පූරණය නොවීය. යෙදුම වසා නැවත විවෘත කරන්න.', 'பாடங்கள் ஏற்றப்படவில்லை. செயலியை மூடி மீண்டும் திறக்க.')}</p>`; } })();
 if (window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform() && Capacitor.Plugins && Capacitor.Plugins.App) Capacitor.Plugins.App.addListener('backButton', () => { const h = location.hash; if (!h || h === '#home') Capacitor.Plugins.App.exitApp(); else go($('#quit') ? (P && GAMES[P.gid].secs ? 'games' : 'home') : 'home'); });
 else if ('serviceWorker' in navigator && /^https?:/.test(location.protocol) && window.top === window) navigator.serviceWorker.register('sw.js').catch(() => {});

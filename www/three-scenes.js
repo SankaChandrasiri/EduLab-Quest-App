@@ -2,19 +2,41 @@
 /* three.js stage and the two big scenes (lagoon, gate sail). Every stage is disposed when its screen closes. */
 let THREE_; const lib = async () => THREE_ || (THREE_ = await import(new URL('vendor/three.bundle.mjs', document.baseURI).href));
 let stages = [];
+/* quality tier: low-cost phones (<= 4 GB or <= 4 cores) get no antialiasing and 1x pixels; the slow-frame check below can still drop a tier */
+const TIER = (() => { const m = navigator.deviceMemory || 4, c = navigator.hardwareConcurrency || 4; return m <= 3 || c <= 4 ? 0 : m <= 4 ? 1 : 2; })();
+/* realism kit shared by every stage: a soft studio environment (made in code, no download), a noise bump map for living tissue */
+let NOISE = null;
+function studioEnv(T, r) {   // one per renderer: a PMREM texture belongs to the WebGL context that made it
+  const s = new T.Scene(), box = new T.BoxGeometry(1, 1, 1), room = new T.Mesh(box, new T.MeshBasicMaterial({ color: 0x7d8597, side: T.BackSide }));
+  room.scale.set(14, 9, 14); room.position.y = 3; s.add(room);
+  const lamp = (w, h, x, y, z, i, col = 0xffffff) => { const m = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ color: new T.Color(col).multiplyScalar(i) })); m.position.set(x, y, z); m.lookAt(0, 1, 0); s.add(m); };
+  lamp(6, 3, -4, 6.5, 3, 5, 0xfff4e6); lamp(4, 4, 5.5, 3, -2, 2.4, 0xe3ecff); lamp(8, 2, 0, 2.5, -6.5, 1.6); lamp(3, 6, 6.5, 4, 4, 1.2, 0xffe9d6);
+  const floor = new T.Mesh(new T.PlaneGeometry(14, 14), new T.MeshBasicMaterial({ color: 0x3a3f4a })); floor.rotation.x = -Math.PI / 2; floor.position.y = -1.4; s.add(floor);
+  const pm = new T.PMREMGenerator(r), rt = pm.fromScene(s, .035); pm.dispose(); s.traverse(o => { o.geometry && o.geometry.dispose(); o.material && o.material.dispose(); });
+  return rt;
+}
+function noiseTex(T) {
+  if (NOISE) return NOISE;
+  const n = 128, c = document.createElement('canvas'); c.width = c.height = n; const x = c.getContext('2d'), d = x.createImageData(n, n);
+  const v = (i, j, f) => Math.sin(i * f * 0.131 + Math.sin(j * f * 0.097) * 2.1) * Math.cos(j * f * 0.113 + Math.sin(i * f * 0.071) * 1.7);
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const k = 128 + 52 * v(i, j, 1) + 30 * v(i + 7, j + 3, 2.3) + 16 * v(i, j, 5.1) + (Math.random() - .5) * 18, p = (j * n + i) * 4; d.data[p] = d.data[p + 1] = d.data[p + 2] = k; d.data[p + 3] = 255; }
+  x.putImageData(d, 0, 0); NOISE = new T.CanvasTexture(c); NOISE.wrapS = NOISE.wrapT = T.RepeatWrapping; NOISE.repeat.set(3, 3); return NOISE;
+}
 const closeStages = () => { stages.forEach(s => s.dispose()); stages = []; };
 async function Stage(host, { cam = [0, 3, 8], look = [0, 0, 0], fov = 40, spin = false } = {}) {
   const T = await lib(); if (!host.isConnected) throw new Error('closed');
-  const r = new T.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'low-power' });
-  let pr = Math.min(devicePixelRatio || 1, 2); r.setPixelRatio(pr); host.prepend(r.domElement);
+  const r = new T.WebGLRenderer({ antialias: TIER > 0, alpha: true, powerPreference: 'low-power' });
+  let pr = Math.min(devicePixelRatio || 1, TIER ? 2 : 1.25); r.setPixelRatio(pr); host.prepend(r.domElement);
+  r.toneMapping = T.NeutralToneMapping; r.toneMappingExposure = 1.05;   // Neutral keeps reds and oranges true (ACES shifts them)
   const scene = new T.Scene(), camera = new T.PerspectiveCamera(fov, 1, .1, 120); camera.position.set(...cam); camera.lookAt(...look);
-  const sun = new T.DirectionalLight(0xfff2dd, 2.1); sun.position.set(-4, 8, 5); scene.add(new T.HemisphereLight(0xffffff, 0xB9C9EE, 1.7), sun);
+  const envRT = studioEnv(T, r); scene.environment = envRT.texture; scene.environmentIntensity = .85;
+  const sun = new T.DirectionalLight(0xfff2dd, 1.6); sun.position.set(-4, 8, 5); scene.add(new T.HemisphereLight(0xffffff, 0xB9C9EE, .7), sun);
   const root = new T.Group(); scene.add(root);
-  const S = { T, scene, camera, root, ticks: [], rx: 0, ry: 0, dead: false };
+  const S = { T, scene, camera, root, ticks: [], rx: 0, ry: 0, dead: false, renderer: r };
   const size = () => { const w = host.clientWidth, h = host.clientHeight; if (!w || !h) return; r.setSize(w, h, false); camera.aspect = w / h; S.onsize && S.onsize(w / h); camera.updateProjectionMatrix(); };
   const ro = new ResizeObserver(size); ro.observe(host); size();
   let last = 0, n = 0, t0 = 0;
-  r.setAnimationLoop(ms => { if (document.hidden) return; const dt = Math.min(.05, (ms - last) / 1000 || 0); last = ms;
+  r.setAnimationLoop(ms => { if (document.hidden || document.documentElement.classList.contains('swiping')) return;   /* paused while a screen is dragged */ const dt = Math.min(.05, (ms - last) / 1000 || 0); last = ms;
     S.ticks.forEach(f => f(dt, calm() ? 0 : ms / 1000)); r.render(scene, camera);
     if (n++ === 10) t0 = ms; if (n === 70 && (ms - t0) / 60 > 28) { r.setPixelRatio(pr = 1); size(); } });     // slow phone: fewer pixels
   if (spin) { let p = null; const c = host;
@@ -22,15 +44,24 @@ async function Stage(host, { cam = [0, 3, 8], look = [0, 0, 0], fov = 40, spin =
     c.addEventListener('pointermove', e => { if (!p) return; S.ry += (e.clientX - p[0]) * .01; S.rx = Math.max(-.9, Math.min(.9, S.rx + (e.clientY - p[1]) * .006)); p = [e.clientX, e.clientY]; S.touched = true; });
     ['pointerup', 'pointercancel', 'pointerleave'].forEach(k => c.addEventListener(k, () => { p = null; }));
     S.ticks.push((dt, s) => { if (!S.touched && s) S.ry += dt * .3; root.rotation.set(S.rx, S.ry, 0); }); }
-  S.mat = (c, o) => new T.MeshLambertMaterial(Object.assign({ color: c, flatShading: true }, o));
-  S.mesh = (g, c, x = 0, y = 0, z = 0, parent = root, o) => { const m = new T.Mesh(g, c.isMaterial ? c : S.mat(c, o)); m.position.set(x, y, z); parent.add(m); return m; };
+  S.mat = (c, o) => new T.MeshStandardMaterial(Object.assign({ color: c, roughness: .62, metalness: 0, flatShading: true }, o));
+  /* living tissue: soft sheen, a thin wet clear coat and a fine bumpy surface */
+  S.tissue = (c, o) => new T.MeshPhysicalMaterial(Object.assign({ color: c, roughness: .42, metalness: 0, clearcoat: TIER ? .55 : .3, clearcoatRoughness: .32, sheen: .35, sheenRoughness: .6, sheenColor: new T.Color(c).lerp(new T.Color(0xffffff), .5), bumpMap: noiseTex(T), bumpScale: .9 }, o));
+  S.glass = (c = 0xdff3ff, o) => new T.MeshPhysicalMaterial(Object.assign({ color: c, roughness: .06, metalness: 0, transparent: true, opacity: .32, clearcoat: 1, clearcoatRoughness: .05, depthWrite: false, side: T.DoubleSide }, o));
+  S.metal = (c = 0xb8bec8, o) => new T.MeshStandardMaterial(Object.assign({ color: c, roughness: .28, metalness: .9 }, o));
+  S.mesh = (g, c, x = 0, y = 0, z = 0, parent = root, o) => { const m = new T.Mesh(g, c.isMaterial ? c : o && o.tissue ? S.tissue(c, o.tissue === true ? {} : o.tissue) : S.mat(c, o)); m.position.set(x, y, z); parent.add(m); return m; };
+  /* organic shape: smooth sphere-like geometry gently pushed in and out, so organs are not perfect balls */
+  S.organic = (geo, amp = .06, seed = 1) => { const p = geo.attributes.position, v = new T.Vector3(); for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i); const k = 1 + amp * (Math.sin(v.x * 3.1 + seed) * Math.cos(v.y * 2.7 - seed) + .5 * Math.sin(v.z * 4.3 + v.y * 1.9 + seed * 2)); v.multiplyScalar(k); p.setXYZ(i, v.x, v.y, v.z); } geo.computeVertexNormals(); return geo; };
+  /* soft contact shadow on the floor under a model (cheaper than real-time shadows) */
+  S.shadow = (y = -2.2, rad = 2.4, a = .35) => { const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d'), gr = x.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, `rgba(10,20,50,${a})`); gr.addColorStop(1, 'rgba(10,20,50,0)'); x.fillStyle = gr; x.fillRect(0, 0, 64, 64);
+    const m = new T.Mesh(new T.PlaneGeometry(rad * 2, rad * 2), new T.MeshBasicMaterial({ map: new T.CanvasTexture(c), transparent: true, depthWrite: false })); m.rotation.x = -Math.PI / 2; m.position.y = y; scene.add(m); return m; };
   S.xy = v => { const p = v.clone().project(camera); return [(p.x + 1) / 2 * host.clientWidth, (1 - p.y) / 2 * host.clientHeight]; };
   S.free = o => { o.traverse(m => { m.geometry && m.geometry.dispose(); [].concat(m.material || []).forEach(k => { k.map && k.map.dispose(); k.dispose(); }); }); o.parent && o.parent.remove(o); };
   S.ease = (obj, to, ms, done) => { const a = {}; Object.keys(to).forEach(k => a[k] = obj[k]); let e = 0; const f = dt => { e += dt * 1000; const k = calm() ? 1 : Math.min(1, e / ms), q = 1 - (1 - k) ** 3; Object.keys(to).forEach(p => obj[p] = a[p] + (to[p] - a[p]) * q); if (k === 1) { S.ticks = S.ticks.filter(q => q !== f); done && done(); } }; S.ticks = [...S.ticks, f]; };
   S.burst = (x, y, z, cols = [0xF7B955, 0xEE7D66, 0xffffff]) => { if (calm()) return; for (let i = 0; i < 10; i++) { const m = S.mesh(new T.IcosahedronGeometry(.09), cols[i % cols.length], x, y, z), vx = (Math.random() - .5) * 3, vz = (Math.random() - .5) * 2; let vy = 2 + Math.random() * 2, life = .9; const f = dt => { life -= dt; vy -= 6 * dt; m.position.x += vx * dt; m.position.y += vy * dt; m.position.z += vz * dt; if (life < 0) { S.free(m); S.ticks = S.ticks.filter(q => q !== f); } }; S.ticks = [...S.ticks, f]; } };
   S.water = (w, d, col = 0x4F86E8) => { const g = new T.PlaneGeometry(w, d, 22, 22); g.rotateX(-Math.PI / 2); const m = S.mesh(g, S.mat(col), 0, 0, 0, scene), p = g.attributes.position;
     let f = 0; S.ticks.push((dt, s) => { if (f++ % 2) return; for (let i = 0; i < p.count; i++) p.setY(i, Math.sin(p.getX(i) * 1.1 + s * .9) * .07 + Math.cos(p.getZ(i) * 1.3 + s * .7) * .07); p.needsUpdate = true; }); return m; };
-  S.dispose = () => { if (S.dead) return; S.dead = true; r.setAnimationLoop(null); ro.disconnect(); S.free(scene); r.dispose(); r.forceContextLoss(); r.domElement.remove(); };
+  S.dispose = () => { if (S.dead) return; S.dead = true; r.setAnimationLoop(null); ro.disconnect(); S.free(scene); envRT.dispose(); r.dispose(); r.forceContextLoss(); r.domElement.remove(); };
   stages.push(S); return S;
 }
 /* the student's boat: an outrigger with a sail like an open book */

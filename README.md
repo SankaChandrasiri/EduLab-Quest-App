@@ -39,6 +39,13 @@ Needs a Mac with Xcode 26.6 or newer and, for the App Store, an Apple Developer 
 ## Deploying
 Step-by-step guide for the web app, Google Play and the App Store, all linked to one Firebase project: `docs/DEPLOY.md`. Google Play listing, graphics and form answers: `store/play/`. One settings file for every platform: `www/app-config.js`.
 
+## Version 1.6 (11 Dec 2026)
+- 3D: the same science models as the EduLab OL app (heart, eye, flower, digestive system, neuron, lungs, kidneys, nephron, and more), copied by `tools/sync-ol-models.py` so both apps stay the same. Three new explorers: lungs, kidneys and nephron.
+- More realistic 3D everywhere: studio reflections made in code (no download), physical materials (moist tissue with a fine grain, glass beakers, glossy atoms), soft contact shadows, and quality tiers so low-cost phones stay smooth.
+- New, simpler icon: an amber flask with a plus sign cut out, on royal blue. Clear at small sizes, in grayscale and as an Android themed icon.
+- Smooth screens: screens slide in while already live (no frozen screenshots). Drag sideways to move between Lagoon, Quests, Progress and You; drag from the left edge to go back from a deeper screen. A short fade only when the phone asks for reduced motion.
+- Research behind these changes: research_notes and the report "Realistic 3D icon and swipe motion".
+
 ## Version 1.5 (9 Dec 2026)
 - New app icon: an atom with π at its centre, for science and maths.
 - Colourful Progress page: a ring for each area, lessons by level, a 12-week practice calendar, and section shortcuts. Area colours come from a palette checked for colour blindness, in light and dark themes.

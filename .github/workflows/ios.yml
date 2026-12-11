@@ -120,4 +120,4 @@ jobs:
               echo "or the API key isn't an Admin key. See docs/DEPLOY.md, Part D."
             } >> "$GITHUB_STEP_SUMMARY"
             exit 1; }
-          echo "### Sent to TestFlight ✅ Version 1.5, build ${{ github.run_number }}. It appears in App Store Connect → TestFlight in about 10–30 minutes." >> "$GITHUB_STEP_SUMMARY"
+          echo "### Sent to TestFlight ✅ Version 1.6, build ${{ github.run_number }}. It appears in App Store Connect → TestFlight in about 10–30 minutes." >> "$GITHUB_STEP_SUMMARY"

@@ -7,10 +7,10 @@ const CL = { r: 0xEE7D66, o: 0xF2A93B, g: 0x5B8DEF, leaf: 0x5FAF82, b: 0x4FA3D1,
 const lin = (S, ms, f, done) => S.ease({ get k() { return 0; }, set k(v) { f(1 - Math.cbrt(1 - v)); } }, { k: 1 }, ms, done);   // steady 0 to 1
 const GL = { transparent: true, opacity: .3, depthWrite: false, flatShading: false };
 const kit = (S, g) => { const T = S.T, m = (geo, c, x = 0, y = 0, z = 0, o) => S.mesh(geo, c, x, y, z, g, o); return { T, m,
-  box: (w, h, d, c, x, y, z, o) => m(new T.BoxGeometry(w, h, d), c, x, y, z, o), ball: (r, c, x, y, z, o) => m(new T.SphereGeometry(r, 18, 14), c, x, y, z, { flatShading: false, ...o }), cyl: (a, b, h, c, x, y, z, o) => m(new T.CylinderGeometry(a, b, h, 22), c, x, y, z, { flatShading: false, ...o }),
+  box: (w, h, d, c, x, y, z, o) => m(new T.BoxGeometry(w, h, d), c, x, y, z, o), ball: (r, c, x, y, z, o) => m(new T.SphereGeometry(r, 28, 20), c, x, y, z, { flatShading: false, roughness: .3, ...o }), cyl: (a, b, h, c, x, y, z, o) => m(new T.CylinderGeometry(a, b, h, 22), c, x, y, z, { flatShading: false, ...o }),
   lab: (s, x, y, z = .6, w = 1.1) => { const l = label3(T, s, w * 1.4); l.position.set(x, y, z); g.add(l); return l; },
   rod: (a, b, r, c) => { const p = new T.Vector3(...a), q = new T.Vector3(...b), d = q.clone().sub(p), o = m(new T.CylinderGeometry(r, r, d.length() || .01, 10), c); o.position.copy(p).add(q).multiplyScalar(.5); o.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), d.normalize()); return o; },
-  beaker(x, c = CL.b, h = 1.2) { const w = this.cyl(.8, .8, h, c, x, h / 2 + .06, 0, { ...GL, opacity: .65 }); this.cyl(.86, .86, 1.8, CL.w, x, .95, 0, { ...GL, opacity: .22, side: 2 }); return w; } }; };
+  beaker(x, c = CL.b, h = 1.2) { const w = this.cyl(.8, .8, h, c, x, h / 2 + .06, 0, { ...GL, opacity: .65 }); this.cyl(.86, .86, 1.8, S.glass(), x, .95, 0); return w; } }; };
 /* engine: pick a prediction (or tap the thing in 3D); the scene then plays what really happens */
 E.poe = c => async (top, panel, api) => { let S, g, run, r, pick; const f = [];
   try { S = await Stage(top, { cam: c.cam || [0, 2.6, 8.2], look: c.look || [0, 1.1, 0], fov: 40, spin: !!c.spin }); } catch (e) { no3d(top); }
