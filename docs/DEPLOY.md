@@ -112,7 +112,7 @@ For builds made on your own computer, raise `versionCode` in `android/app/build.
 
 ### D1. What you need
 - An **Apple Developer Program** membership: **US$99 a year** (developer.apple.com/programs). Enrol as an individual or as an organisation (D-U-N-S number).
-- No Mac is needed: GitHub's Mac computers build with the newest Xcode (27 or later, which Capacitor 9 needs).
+- No Mac is needed: GitHub's Mac computers build with the newest released Xcode (26.6 in December 2026).
 
 ### D2. Build and upload, with no Mac (same as Money Book)
 GitHub's Mac computers build and sign the app and send it to TestFlight: **Actions → Build iPhone app**.

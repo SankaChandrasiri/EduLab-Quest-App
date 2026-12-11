@@ -18,7 +18,7 @@ No computer set up? GitHub builds everything (same setup as Money Book):
 The web app is also published to GitHub Pages when Settings > Pages > Source is set to "GitHub Actions".
 
 ## iOS
-Needs a Mac with Xcode 27 and, for the App Store, an Apple Developer account.
+Needs a Mac with Xcode 26.6 or newer and, for the App Store, an Apple Developer account.
 1. `npm install`
 2. `npm run ios`
 3. Choose your team under Signing, then press Run.
