@@ -46,11 +46,11 @@ Made for students in Sri Lanka
 The lessons follow the O/L syllabus. All questions, explanations and pictures are written for this app.
 ```
 
-**Release notes** (168/500)
+**Release notes** (187/500)
 
 ```
 <en-GB>
-Version 1.5: new icon, colourful progress charts, smoother screen changes, lessons can now update without a new app version, and you can delete your account in the app.
+Version 1.6: new 3D models of the heart, eye, flower, lungs, kidneys and nephron, a new icon, swipe between screens, colourful progress charts, and you can delete your account in the app.
 </en-GB>
 ```
 
@@ -98,11 +98,11 @@ EduLab Quest මගින් අ.පො.ස. සාමාන්‍ය පෙළ 
 පාඩම් සා/පෙළ විෂය නිර්දේශය අනුගමනය කරයි. සියලු ප්‍රශ්න, පැහැදිලි කිරීම් සහ රූප මෙම යෙදුම සඳහාම ලියා ඇත.
 ```
 
-**Release notes** (146/500)
+**Release notes** (167/500)
 
 ```
 <si-LK>
-1.5 අනුවාදය: නව නිරූපකය, වර්ණවත් ප්‍රගති ප්‍රස්තාර, සුමට තිර මාරුවීම්, නව අනුවාදයක් නොමැතිව පාඩම් යාවත්කාලීන වීම, සහ යෙදුම තුළින් ගිණුම මකා දැමීම.
+1.6 අනුවාදය: හදවත, ඇස, මල, පෙණහලු, වකුගඩු සහ වෘක්කාණුවේ නව ත්‍රිමාණ ආකෘති, නව නිරූපකය, තිර අතර ඇදීමෙන් යාම, වර්ණවත් ප්‍රගති ප්‍රස්තාර, සහ යෙදුම තුළින් ගිණුම මකා දැමීම.
 </si-LK>
 ```
 
@@ -150,10 +150,10 @@ EduLab Quest க.பொ.த. சாதாரண தர கணிதம், வ�
 பாடங்கள் சா/த பாடத்திட்டத்தைப் பின்பற்றுகின்றன. எல்லா வினாக்களும் விளக்கங்களும் படங்களும் இச்செயலிக்காகவே எழுதப்பட்டவை.
 ```
 
-**Release notes** (160/500)
+**Release notes** (199/500)
 
 ```
 <ta-IN>
-பதிப்பு 1.5: புதிய சின்னம், வண்ண முன்னேற்ற வரைபடங்கள், மென்மையான திரை மாற்றங்கள், புதிய பதிப்பின்றிப் பாடங்கள் புதுப்பிக்கப்படும், செயலியிலேயே கணக்கை நீக்கலாம்.
+பதிப்பு 1.6: இதயம், கண், பூ, நுரையீரல், சிறுநீரகம், சிறுநீரகத்தி ஆகியவற்றின் புதிய 3D மாதிரிகள், புதிய சின்னம், திரைகளிடையே இழுத்துச் செல்லல், வண்ண முன்னேற்ற வரைபடங்கள், செயலியிலேயே கணக்கை நீக்கலாம்.
 </ta-IN>
 ```
