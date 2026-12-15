@@ -1,12 +1,12 @@
 /* VOICE calm, for teenagers. IDEA a lagoon of topic islands you sail between. PICTURE live 3D lagoon.
-   COLOUR ocean blue, warm dawn, coral and mango accents, no green; one palette by day and night. TYPE Gabarito + Noto Sinhala/Tamil.
+   COLOUR baby blue, peach and blue (from the logo), no green; one palette by day and night. TYPE Gabarito + Noto Sinhala/Tamil.
    LAYOUT scene on top, one white sheet below, thumb bar. */
 @font-face{font-family:Gab;src:url(fonts/gabarito.woff2) format('woff2');font-weight:400 900;font-display:swap}
 @font-face{font-family:NS;src:url(fonts/noto-sans-sinhala-sinhala-400-normal.woff2);font-weight:400 500;font-display:swap;unicode-range:U+0D80-0DFF,U+200C-200D}
 @font-face{font-family:NS;src:url(fonts/noto-sans-sinhala-sinhala-700-normal.woff2);font-weight:600 900;font-display:swap;unicode-range:U+0D80-0DFF,U+200C-200D}
 @font-face{font-family:NT;src:url(fonts/noto-sans-tamil-tamil-400-normal.woff2);font-weight:400 500;font-display:swap;unicode-range:U+0B80-0BFF,U+200C-200D}
 @font-face{font-family:NT;src:url(fonts/noto-sans-tamil-tamil-700-normal.woff2);font-weight:600 900;font-display:swap;unicode-range:U+0B80-0BFF,U+200C-200D}
-:root{color-scheme:light;--on:#fff;--on2:#fff;--deep2:#163C93;--glass:#ffffffa8;--glass2:#fffffff0;--c1:#C9D8FB;--c2:#4C7BE0;--c3:#1F4FBF;--cm:#1F4FBF;--cs:#D9572B;--sky:#D9E5FF;--dawn:#FFE7C7;--sea:#5B8DEF;--deep:#1F4FBF;--ink:#13203F;--mute:#4A5677;--paper:#fff;--mist:#EEF3FF;--line:#D3DDF2;--coral:#F0643C;--right:#1A56C4;--nearly:#8A5A00;--wrong:#B3261E;--mango:#F5A524;
+:root{color-scheme:light;--on:#fff;--on2:#fff;--deep2:#1E4BA8;--glass:#ffffffa8;--glass2:#fffffff0;--c1:#CFE2FB;--c2:#5B8BE6;--c3:#2F67CF;--cm:#2F67CF;--cs:#D9572B;--sky:#D6EBFF;--dawn:#FFE3D3;--sea:#6FA4F0;--deep:#2F67CF;--ink:#13203F;--mute:#4A5677;--paper:#fff;--mist:#F0F6FF;--line:#D2E1F5;--coral:#FF9466;--right:#1A56C4;--nearly:#8A5A00;--wrong:#B3261E;--mango:#FFAE85;
 --st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px);--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html{background:linear-gradient(var(--sky),var(--dawn) 400px,var(--mist) 640px);min-height:100%;-webkit-text-size-adjust:100%}
@@ -172,3 +172,13 @@ input[type=range]{touch-action:pan-y}
 .sp-head{justify-content:flex-start;gap:6px}.sp-head h2{margin:0}.sp-head h2 small{display:block;font-weight:600}
 .sp-h{margin-top:14px}.sp-best{margin-top:10px}
 @media (prefers-reduced-motion:reduce){html:not(.motion) .sp-shape{animation:none}}
+/* logo animation (intro.js) */
+@font-face{font-family:Cav;src:url(fonts/caveat-700.woff2) format('woff2');font-weight:700;font-display:swap;unicode-range:U+0000-00FF}
+.li{display:flex;flex-direction:column;align-items:center;gap:4px}.li svg{display:block;overflow:visible}
+.li-orbit{transform-box:view-box;transform-origin:362px 360px}.li-dot{transform-box:fill-box;transform-origin:center}
+.li-name{font:700 46px/1.1 Cav,Gab,sans-serif;color:#173A8A;opacity:0}.li.still .li-name{opacity:1}
+.li.still{animation:liFade .5s ease both}@keyframes liFade{from{opacity:0}}
+.intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:linear-gradient(160deg,#E4F2FF,#B9DAFF);transition:opacity .3s ease}
+.intro.out{opacity:0;pointer-events:none}
+html[data-theme=night] .li-name{color:#EEF2FF}html[data-theme=night] .intro{background:linear-gradient(160deg,#18223D,#0E1630)}
+.welcome-logo{margin-top:4vh}

@@ -4,7 +4,7 @@ const KEY = 'edulab-quest-1';
 let st = { lang: '', grade: 10, snd: true, sj: 'm', sec: {}, miss: [], hist: [], seen: {} };
 try { st = Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
 /* colour themes: the name, its swatches and the browser bar colour */
-const THEMES = { ocean: [['Ocean', 'සාගරය', 'கடல்'], ['#1F4FBF', '#F5A524', '#D9E5FF'], '#D9E5FF'], sunset: [['Sunset', 'හිරු බැසීම', 'அந்தி'], ['#B3400B', '#F5A524', '#FFE1CF'], '#FFE1CF'], violet: [['Violet', 'දම්', 'ஊதா'], ['#6B2FA3', '#F5A524', '#EADFFB'], '#EADFFB'], rose: [['Rose', 'රෝස', 'ரோஜா'], ['#B4235A', '#F5A524', '#FFE0EA'], '#FFE0EA'], night: [['Night', 'රාත්‍රිය', 'இரவு'], ['#8FB0FF', '#F2B84B', '#0E1630'], '#0E1630'] };
+const THEMES = { ocean: [['Baby blue', 'ළා නිල්', 'வெளிர் நீலம்'], ['#2F67CF', '#FFAE85', '#D6EBFF'], '#D6EBFF'], sunset: [['Sunset', 'හිරු බැසීම', 'அந்தி'], ['#B3400B', '#F5A524', '#FFE1CF'], '#FFE1CF'], violet: [['Violet', 'දම්', 'ஊதா'], ['#6B2FA3', '#F5A524', '#EADFFB'], '#EADFFB'], rose: [['Rose', 'රෝස', 'ரோஜா'], ['#B4235A', '#F5A524', '#FFE0EA'], '#FFE0EA'], night: [['Night', 'රාත්‍රිය', 'இரவு'], ['#8FB0FF', '#F2B84B', '#0E1630'], '#0E1630'] };
 const applyTheme = () => { const k = THEMES[st.theme] ? st.theme : 'ocean'; document.documentElement.dataset.theme = k; const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = THEMES[k][2]; };
 applyTheme();
 let save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };

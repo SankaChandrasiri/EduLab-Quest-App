@@ -102,7 +102,7 @@ function accountPanel(host, after) {
   <label for="apw">${t('Password', 'මුරපදය', 'கடவுச்சொல்')}</label><input id="apw" type="password" autocomplete="current-password" minlength="6" required>
   <div class="grid2" style="margin-top:12px"><button class="btn main" type="submit" data-m="in">${t('Sign in', 'පිවිසෙන්න', 'உள்நுழை')}</button><button class="btn" type="submit" data-m="new">${t('Create account', 'ගිණුමක් සාදන්න', 'கணக்கை உருவாக்கு')}</button></div>
   <button type="button" class="lnk" id="afg">${t('Forgot password?', 'මුරපදය අමතකද?', 'கடவுச்சொல் மறந்ததா?')}</button></form><p class="sub" id="amsg" role="alert" style="margin-top:8px"></p>`;
-  const msg = s => { $('#amsg', host).textContent = s; }, ok = async s => { setAcct(s); msg(t('Signed in. Bringing your progress together…', 'පිවිසුණා. ඔබේ ප්‍රගතිය එක් කරමින්…', 'உள்நுழைந்தீர். முன்னேற்றத்தை இணைக்கிறது…')); await syncNow('signin'); accountPanel(host, after); after && after(); };
+  const msg = s => { $('#amsg', host).textContent = s; }, ok = async s => { setAcct(s); msg(t('Signed in. Bringing your progress together…', 'පිවිසුණා. ඔබේ ප්‍රගතිය එක් කරමින්…', 'உள்நுழைந்தீர். முன்னேற்றத்தை இணைக்கிறது…')); await syncNow('signin'); await logoIntro(); accountPanel(host, after); after && after(); };
   const fail = e => msg(ERR(String(e && e.message || e)));
   if (googleOn()) { if (isNative()) $('#gbtn', host).onclick = () => nativeGoogle().then(withGoogle).then(ok, fail); else webGoogleButton($('#gbox', host), cred => withGoogle(cred).then(ok, fail), fail); }
   let mode = 'in'; $$('[data-m]', host).forEach(b => b.onclick = () => { mode = b.dataset.m; $('#apw', host).autocomplete = mode === 'new' ? 'new-password' : 'current-password'; });

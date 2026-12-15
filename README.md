@@ -40,7 +40,9 @@ Needs a Mac with Xcode 26.6 or newer and, for the App Store, an Apple Developer 
 Step-by-step guide for the web app, Google Play and the App Store, all linked to one Firebase project: `docs/DEPLOY.md`. Google Play listing, graphics and form answers: `store/play/`. One settings file for every platform: `www/app-config.js`.
 
 ## Next version (not released yet)
-- New logo: a peach quest shield with a blue flask and star on a baby-blue background (Android, iOS, web, splash and Play files). Themed Android icons use `www/icons/icon-mono.svg`.
+- New logo: a very simple hand-drawn "Q" (an orbit ring with a peach dot) on baby blue, drawn with rough.js (Android, iOS, web, splash and Play files). Themed Android icons use `www/icons/icon-mono.svg`.
+- The app's default colour theme ("Baby blue") now uses the logo colours: baby blue, peach and blue.
+- Logo animation (`www/intro.js`): the ring is sketched, the dot orbits into place and "EduLab Quest" is written in Caveat (OFL). Plays on the welcome screen, after signing in, and when a signed-in student opens the app; tap to skip; still image with reduced motion.
 - Progress has a strength map: a spider graph of every main area of Maths and Science. Tap an area to see a spider graph of its topics. Each graph shows marks, lessons tried and the 70% "strong" line, lists the topics to improve next with a Go button, and has a table view. All worked out on the phone (`www/spider.js`).
 
 ## Version 1.6 (11 Dec 2026)
