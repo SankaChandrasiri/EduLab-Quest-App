@@ -152,3 +152,23 @@ html.swiping #app{will-change:transform;user-select:none;-webkit-user-select:non
 input[type=range]{touch-action:pan-y}
 .peek[data-side=l]{place-items:start start;padding-left:28px}.peek[data-side=r]{place-items:start end;padding-right:28px}
 #nav button.pre{background:var(--mist);color:var(--deep)}
+
+/* spider graphs (progress) */
+.sp{display:block;width:calc(100% + 24px);max-width:500px;margin:4px -12px 0;overflow:visible}
+.sp-ring{fill:none;stroke:var(--line);stroke-width:1}.sp-ring.o{stroke-width:1.5}
+.sp-goal{fill:none;stroke:var(--right);stroke-width:1.5;stroke-dasharray:2 5;stroke-linecap:round}
+.sp-ax{stroke:var(--line);stroke-width:1}.sp-v{font-size:11px}
+.sp-marks{fill:var(--deep);fill-opacity:.2;stroke:var(--deep);stroke-width:2.5;stroke-linejoin:round}
+.sp-tried{fill:none;stroke:var(--mute);stroke-width:1.5;stroke-dasharray:6 5;stroke-linejoin:round}
+.sp-pt{stroke:var(--paper);stroke-width:2}.sp-pt.none{fill:var(--paper);stroke:var(--mute);stroke-width:1.5}
+.sp-shape{transform-origin:center;transform-box:view-box;animation:spGrow .55s cubic-bezier(.05,.7,.1,1) both}
+@keyframes spGrow{from{transform:scale(.15);opacity:0}}
+.sp-lab{cursor:pointer;outline:none}.sp-hit{fill:transparent;stroke:none}
+.sp-lab:hover .sp-hit,.sp-lab:focus-visible .sp-hit,.sp-lab.on .sp-hit{fill:var(--mist)}.sp-lab:focus-visible .sp-hit{stroke:var(--deep);stroke-width:2}
+.sp-nm{font-size:13px;font-weight:700;fill:var(--ink)}.sp-pc{font-size:13px;font-weight:800}.sp-pc.none{fill:var(--mute);font-weight:600}
+.sp-lab.drill .sp-nm{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.lgd .sp-k-tried{border:2px dashed var(--mute);background:none!important;width:10px!important;height:10px!important}
+.lgd .sp-k-goal{border:2px dotted var(--right);border-radius:50%!important;background:none!important;width:10px!important;height:10px!important}
+.sp-head{justify-content:flex-start;gap:6px}.sp-head h2{margin:0}.sp-head h2 small{display:block;font-weight:600}
+.sp-h{margin-top:14px}.sp-best{margin-top:10px}
+@media (prefers-reduced-motion:reduce){html:not(.motion) .sp-shape{animation:none}}

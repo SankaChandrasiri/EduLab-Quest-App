@@ -39,6 +39,10 @@ Needs a Mac with Xcode 26.6 or newer and, for the App Store, an Apple Developer 
 ## Deploying
 Step-by-step guide for the web app, Google Play and the App Store, all linked to one Firebase project: `docs/DEPLOY.md`. Google Play listing, graphics and form answers: `store/play/`. One settings file for every platform: `www/app-config.js`.
 
+## Next version (not released yet)
+- New logo: a peach quest shield with a blue flask and star on a baby-blue background (Android, iOS, web, splash and Play files). Themed Android icons use `www/icons/icon-mono.svg`.
+- Progress has a strength map: a spider graph of every main area of Maths and Science. Tap an area to see a spider graph of its topics. Each graph shows marks, lessons tried and the 70% "strong" line, lists the topics to improve next with a Go button, and has a table view. All worked out on the phone (`www/spider.js`).
+
 ## Version 1.6 (11 Dec 2026)
 - 3D: the same science models as the EduLab OL app (heart, eye, flower, digestive system, neuron, lungs, kidneys, nephron, and more), copied by `tools/sync-ol-models.py` so both apps stay the same. Three new explorers: lungs, kidneys and nephron.
 - More realistic 3D everywhere: studio reflections made in code (no download), physical materials (moist tissue with a fine grain, glass beakers, glossy atoms), soft contact shadows, and quality tiers so low-cost phones stay smooth.
