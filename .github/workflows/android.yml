@@ -96,7 +96,7 @@ jobs:
           echo "FILES=EduLab-Quest-$N$S" >> "$GITHUB_ENV"
           {
             echo "## Android build $N"
-            echo "Version 1.6.$N (version code $((100 + N))), signed with the **$SIGNED**."
+            echo "Version 1.7.$N (version code $((200 + N))), signed with the **$SIGNED**."
             if [ "$SIGNED" = upload-key ]; then echo "- **EduLab-Quest-$N.aab**: upload this to Google Play Console"
             else echo "- Add the 4 signing secrets to get an AAB that Google Play accepts (docs/DEPLOY.md, Part C2)."; fi
             echo "- **EduLab-Quest-$N$S.apk**: install on an Android phone to test"

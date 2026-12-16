@@ -39,7 +39,11 @@ Needs a Mac with Xcode 26.6 or newer and, for the App Store, an Apple Developer 
 ## Deploying
 Step-by-step guide for the web app, Google Play and the App Store, all linked to one Firebase project: `docs/DEPLOY.md`. Google Play listing, graphics and form answers: `store/play/`. One settings file for every platform: `www/app-config.js`.
 
-## Next version (not released yet)
+## Version 1.7
+- Google sign-in on Android fixed: the app no longer passes a scopes list to the Google plugin (the plugin rejects any scopes on a stock MainActivity, which made "Continue with Google" fail).
+- Progress follows the student: it is saved to the account a few seconds after each change, and pulled, merged and shown when the app opens or the student signs in on a new phone ("Welcome back! N lessons of progress came back"). The You page shows when progress was last saved, or why it could not be.
+- Sign-in check (You → Sign-in check, `www/authcheck.js`): tests the settings, the Firebase key, Google turned on, the Firestore database and rules, the Google account sheet, the token and a real save, and says how to fix each failed step. "Copy report" copies the log.
+- Version codes from GitHub builds are now 200 + run number (1.7.N); the locally built 1.7.0 bundle is version code 120.
 - New logo: a very simple hand-drawn "Q" (an orbit ring with a peach dot) on baby blue, drawn with rough.js (Android, iOS, web, splash and Play files). Themed Android icons use `www/icons/icon-mono.svg`.
 - The app's default colour theme ("Baby blue") now uses the logo colours: baby blue, peach and blue.
 - Logo animation (`www/intro.js`): the ring is sketched, the dot orbits into place and "EduLab Quest" is written in Caveat (OFL). Plays on the welcome screen, after signing in, and when a signed-in student opens the app; tap to skip; still image with reduced motion.

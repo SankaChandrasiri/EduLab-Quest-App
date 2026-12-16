@@ -182,3 +182,9 @@ input[type=range]{touch-action:pan-y}
 .intro.out{opacity:0;pointer-events:none}
 html[data-theme=night] .li-name{color:#EEF2FF}html[data-theme=night] .intro{background:linear-gradient(160deg,#18223D,#0E1630)}
 .welcome-logo{margin-top:4vh}
+
+/* sign-in check */
+.ck{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}.ck:first-child{border-top:0}
+.ck-i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--mute)}
+.ck.ok .ck-i{background:var(--right)}.ck.bad .ck-i{background:var(--wrong)}.ck.warn .ck-i{background:var(--nearly)}.ck.info .ck-i{background:var(--sea)}
+.ck b{display:block}.ck small{display:block;color:var(--mute);word-break:break-all}.ck-fix{margin:6px 0 0;padding:8px 10px;border-radius:10px;background:var(--mist);font-size:.93em}
