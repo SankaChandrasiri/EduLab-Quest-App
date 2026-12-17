@@ -50,7 +50,7 @@ The lessons follow the O/L syllabus. All questions, explanations and pictures ar
 
 ```
 <en-GB>
-Version 1.7.1: Google sign-in fixed. Your progress is saved to your account and comes back on a new phone. A weekly report you can share as a picture, a strength map of your topics, a new logo, and stronger privacy and security, with a choice to remove your progress from a shared phone.
+Version 1.7.2: Google sign-in fixed. Your progress is saved to your account and comes back on a new phone. A weekly report you can share as a picture, a strength map of your topics, a new logo, and stronger privacy and security, with a choice to remove your progress from a shared phone.
 </en-GB>
 ```
 
@@ -102,7 +102,7 @@ EduLab Quest මගින් අ.පො.ස. සාමාන්‍ය පෙළ 
 
 ```
 <si-LK>
-1.7.1 අනුවාදය: Google පිවිසුම නිවැරදි කළා. ඔබේ ප්‍රගතිය ගිණුමට සුරැකී නව දුරකථනයකදී නැවත ලැබේ. පින්තූරයක් ලෙස බෙදාගත හැකි සතිපතා වාර්තාවක්, මාතෘකා ශක්ති සිතියමක්, නව ලාංඡනයක්, වඩා ශක්තිමත් පෞද්ගලිකත්වය හා ආරක්ෂාව.
+1.7.2 අනුවාදය: Google පිවිසුම නිවැරදි කළා. ඔබේ ප්‍රගතිය ගිණුමට සුරැකී නව දුරකථනයකදී නැවත ලැබේ. පින්තූරයක් ලෙස බෙදාගත හැකි සතිපතා වාර්තාවක්, මාතෘකා ශක්ති සිතියමක්, නව ලාංඡනයක්, වඩා ශක්තිමත් පෞද්ගලිකත්වය හා ආරක්ෂාව.
 </si-LK>
 ```
 
@@ -154,6 +154,6 @@ EduLab Quest க.பொ.த. சாதாரண தர கணிதம், வ�
 
 ```
 <ta-IN>
-பதிப்பு 1.7.1: Google உள்நுழைவு சரிசெய்யப்பட்டது. உங்கள் முன்னேற்றம் கணக்கில் சேமிக்கப்பட்டு புதிய தொலைபேசியில் மீண்டும் வரும். படமாகப் பகிரக்கூடிய வாராந்த அறிக்கை, தலைப்பு வலிமை வரைபடம், புதிய சின்னம், வலுவான தனியுரிமையும் பாதுகாப்பும்.
+பதிப்பு 1.7.2: Google உள்நுழைவு சரிசெய்யப்பட்டது. உங்கள் முன்னேற்றம் கணக்கில் சேமிக்கப்பட்டு புதிய தொலைபேசியில் மீண்டும் வரும். படமாகப் பகிரக்கூடிய வாராந்த அறிக்கை, தலைப்பு வலிமை வரைபடம், புதிய சின்னம், வலுவான தனியுரிமையும் பாதுகாப்பும்.
 </ta-IN>
 ```
