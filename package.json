@@ -1,6 +1,6 @@
 {
   "name": "edulab-quest",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "private": true,
   "description": "EduLab Quest: GCE O/L Maths and Science learning games (web, Android, iOS)",
   "scripts": {
@@ -9,14 +9,15 @@
     "ios": "npx cap sync ios && npx cap open ios"
   },
   "dependencies": {
-    "@capacitor/android": "^9.0.0",
-    "@capacitor/app": "^9.0.0",
-    "@capacitor/core": "^9.0.0",
-    "@capacitor/ios": "^9.0.0",
-    "@capgo/capacitor-social-login": "^9.0.2"
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/ios": "^9.2.0",
+    "@capgo/capacitor-social-login": "^9.0.2",
+    "@capgo/capacitor-secure-storage": "^9.0.2"
   },
   "devDependencies": {
-    "@capacitor/cli": "^9.0.0"
+    "@capacitor/cli": "^9.2.0"
   },
   "engines": {
     "node": ">=24"

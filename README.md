@@ -39,6 +39,15 @@ Needs a Mac with Xcode 26.6 or newer and, for the App Store, an Apple Developer 
 ## Deploying
 Step-by-step guide for the web app, Google Play and the App Store, all linked to one Firebase project: `docs/DEPLOY.md`. Google Play listing, graphics and form answers: `store/play/`. One settings file for every platform: `www/app-config.js`.
 
+## Version 1.7.1 (security and safety)
+Based on `docs/research/Learning game UX and app security.md`:
+- Security: content security policy in the app and website, security headers in `firebase.json`, Google display names escaped, cloud progress checked before it is merged, stricter Firestore rules (owner-only get, no listing, exact fields and types, no future timestamps), Android backup and phone-to-phone transfer of app data turned off.
+- Sign-in session: the short-lived ID token stays in memory; the refresh token goes to the Android Keystore / iOS Keychain through `@capgo/capacitor-secure-storage` when the app is built with it. Google sign-in lists supervised (Family Link) accounts. Google stays hidden on iPhone until Sign in with Apple is added (`appleSignIn` in app-config.js), as App Store guideline 4.8 requires.
+- Consent: before signing in, a student chooses "16 or older" or "under 16, and my parent or guardian agrees" (Sri Lanka PDPA No. 9 of 2022, in force 1 Jan 2027). Kept with the progress; the privacy page explains it.
+- Shared phones: on signing out, a student can remove their progress from the phone; it stays in the account.
+- Weekly report on Progress: this week against the student's own last week, and a "Share as picture" image with strength by area and next steps (no name, made on the phone).
+- Capacitor 9.2.0.
+
 ## Version 1.7
 - Google sign-in on Android fixed: the app no longer passes a scopes list to the Google plugin (the plugin rejects any scopes on a stock MainActivity, which made "Continue with Google" fail).
 - Progress follows the student: it is saved to the account a few seconds after each change, and pulled, merged and shown when the app opens or the student signs in on a new phone ("Welcome back! N lessons of progress came back"). The You page shows when progress was last saved, or why it could not be.

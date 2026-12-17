@@ -188,3 +188,13 @@ html[data-theme=night] .li-name{color:#EEF2FF}html[data-theme=night] .intro{back
 .ck-i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--mute)}
 .ck.ok .ck-i{background:var(--right)}.ck.bad .ck-i{background:var(--wrong)}.ck.warn .ck-i{background:var(--nearly)}.ck.info .ck-i{background:var(--sea)}
 .ck b{display:block}.ck small{display:block;color:var(--mute);word-break:break-all}.ck-fix{margin:6px 0 0;padding:8px 10px;border-radius:10px;background:var(--mist);font-size:.93em}
+
+/* weekly report */
+.tbl.wk td:nth-child(2){white-space:nowrap}.tbl.wk td:nth-child(3){color:var(--mute)}
+.wkpic{position:fixed;inset:0;z-index:90;background:rgba(10,20,50,.85);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px}
+.wkpic img{max-width:100%;max-height:72vh;border-radius:16px;box-shadow:0 10px 40px #0006}.wkpic p{color:#fff;margin:0;text-align:center}.wkpic .grid2{width:min(420px,100%)}
+
+/* consent before sign-in */
+.cons{border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:12px 0 0}.cons legend{font-weight:700;padding:0 6px}
+.cons label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;min-height:44px;line-height:1.5}.cons input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--deep)}
+.cons small{display:block;margin-top:4px}

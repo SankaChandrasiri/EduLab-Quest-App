@@ -24,7 +24,7 @@ function ckFix(m) {
 }
 async function ckFetch(url, opt) { const r = await fetch(url, opt); const j = await r.json().catch(() => ({})); return { r, j, msg: (j.error && (j.error.message || j.error.status)) || '' }; }
 function signCheck() {
-  page(`<div class="bar"><button class="ic" onclick="go('me')" aria-label="${t('Back', 'ආපසු', 'பின்')}">${ic('back')}</button><h1>${t('Sign-in check', 'පිවිසුම් පරීක්ෂාව', 'உள்நுழைவுச் சோதனை')}</h1></div>
+  page(`<div class="bar"><button class="ic" data-go="me" aria-label="${t('Back', 'ආපසු', 'பின்')}">${ic('back')}</button><h1>${t('Sign-in check', 'පිවිසුම් පරීක්ෂාව', 'உள்நுழைவுச் சோதனை')}</h1></div>
   <div class="sheet"><p class="sub">${t('Checks every step of signing in and saving progress to your account, and says how to fix any step that fails. The details are in English for whoever sets up the app.', 'පිවිසීමේ හා ප්‍රගතිය සුරැකීමේ සෑම පියවරක්ම පරීක්ෂා කර, අසාර්ථක පියවරක් නිවැරදි කරන ආකාරය කියයි. විස්තර ඉංග්‍රීසියෙනි.', 'உள்நுழைவதிலும் முன்னேற்றத்தைச் சேமிப்பதிலும் ஒவ்வொரு படியையும் சோதித்து, தோல்வியுற்ற படியைச் சரிசெய்யும் வழியைக் கூறும். விவரங்கள் ஆங்கிலத்தில்.')}</p>
   <div class="grid2" style="margin-top:12px"><button class="btn main" id="ckrun">${t('Run the check', 'පරීක්ෂාව අරඹන්න', 'சோதனையை இயக்கு')}</button><button class="btn" id="ckg">${t('Test Google sign-in', 'Google පිවිසුම පරීක්ෂා කරන්න', 'Google உள்நுழைவைச் சோதி')}</button></div>
   <div id="cklist" aria-live="polite" style="margin-top:12px"></div><button class="btn" id="ckcopy" style="width:100%;margin-top:12px" hidden>${t('Copy report', 'වාර්තාව පිටපත් කරන්න', 'அறிக்கையை நகலெடு')}</button><p class="sub" id="ckmsg"></p></div>`);
@@ -75,7 +75,7 @@ function signCheck() {
     else {
       add('info', 'Account on this phone', `${a.p} ${a.email || a.name}, uid ${short(a.uid)}`);
       try {
-        const s = await token(); const c0 = await pull(s);
+        const s = await token(); const c0 = cleanProg(await pull(s));
         add('ok', 'Read your saved progress', c0 ? `${Object.keys(c0.sec || {}).length} lessons in the cloud` : 'nothing saved yet');
         await push(s); add('ok', 'Save progress to your account', `${Object.keys(st.sec || {}).length} lessons on this phone, saved`);
         setSync({ at: Date.now(), ok: true, err: '', n: Object.keys(st.sec || {}).length });
