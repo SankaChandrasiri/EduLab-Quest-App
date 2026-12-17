@@ -46,11 +46,11 @@ Made for students in Sri Lanka
 The lessons follow the O/L syllabus. All questions, explanations and pictures are written for this app.
 ```
 
-**Release notes** (254/500)
+**Release notes** (287/500)
 
 ```
 <en-GB>
-Version 1.7: Google sign-in fixed on Android. Your progress is saved to your account and comes back when you sign in on a new phone. A new simple logo with a short animation, a softer baby-blue look, and a strength map that shows which topics to improve.
+Version 1.7.1: Google sign-in fixed. Your progress is saved to your account and comes back on a new phone. A weekly report you can share as a picture, a strength map of your topics, a new logo, and stronger privacy and security, with a choice to remove your progress from a shared phone.
 </en-GB>
 ```
 
@@ -98,11 +98,11 @@ EduLab Quest මගින් අ.පො.ස. සාමාන්‍ය පෙළ 
 පාඩම් සා/පෙළ විෂය නිර්දේශය අනුගමනය කරයි. සියලු ප්‍රශ්න, පැහැදිලි කිරීම් සහ රූප මෙම යෙදුම සඳහාම ලියා ඇත.
 ```
 
-**Release notes** (228/500)
+**Release notes** (213/500)
 
 ```
 <si-LK>
-1.7 අනුවාදය: Android හි Google පිවිසුම නිවැරදි කළා. ඔබේ ප්‍රගතිය ගිණුමට සුරැකෙන අතර නව දුරකථනයකින් පිවිසෙන විට නැවත ලැබේ. සරල නව ලාංඡනයක් සහ කෙටි සජීවිකරණයක්, මෘදු ළා නිල් පෙනුමක්, සහ දියුණු කළ යුතු මාතෘකා පෙන්වන ශක්ති සිතියමක්.
+1.7.1 අනුවාදය: Google පිවිසුම නිවැරදි කළා. ඔබේ ප්‍රගතිය ගිණුමට සුරැකී නව දුරකථනයකදී නැවත ලැබේ. පින්තූරයක් ලෙස බෙදාගත හැකි සතිපතා වාර්තාවක්, මාතෘකා ශක්ති සිතියමක්, නව ලාංඡනයක්, වඩා ශක්තිමත් පෞද්ගලිකත්වය හා ආරක්ෂාව.
 </si-LK>
 ```
 
@@ -150,10 +150,10 @@ EduLab Quest க.பொ.த. சாதாரண தர கணிதம், வ�
 பாடங்கள் சா/த பாடத்திட்டத்தைப் பின்பற்றுகின்றன. எல்லா வினாக்களும் விளக்கங்களும் படங்களும் இச்செயலிக்காகவே எழுதப்பட்டவை.
 ```
 
-**Release notes** (282/500)
+**Release notes** (237/500)
 
 ```
 <ta-IN>
-பதிப்பு 1.7: Android இல் Google உள்நுழைவு சரிசெய்யப்பட்டது. உங்கள் முன்னேற்றம் கணக்கில் சேமிக்கப்பட்டு, புதிய தொலைபேசியில் உள்நுழையும்போது மீண்டும் வரும். எளிய புதிய சின்னமும் சிறு அசைவூட்டமும், மென்மையான வெளிர் நீலத் தோற்றம், மேம்படுத்த வேண்டிய தலைப்புகளைக் காட்டும் வலிமை வரைபடம்.
+பதிப்பு 1.7.1: Google உள்நுழைவு சரிசெய்யப்பட்டது. உங்கள் முன்னேற்றம் கணக்கில் சேமிக்கப்பட்டு புதிய தொலைபேசியில் மீண்டும் வரும். படமாகப் பகிரக்கூடிய வாராந்த அறிக்கை, தலைப்பு வலிமை வரைபடம், புதிய சின்னம், வலுவான தனியுரிமையும் பாதுகாப்பும்.
 </ta-IN>
 ```
