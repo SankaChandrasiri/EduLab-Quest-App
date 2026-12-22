@@ -39,6 +39,12 @@ Needs a Mac with Xcode 26.6 or newer and, for the App Store, an Apple Developer 
 ## Deploying
 Step-by-step guide for the web app, Google Play and the App Store, all linked to one Firebase project: `docs/DEPLOY.md`. Google Play listing, graphics and form answers: `store/play/`. One settings file for every platform: `www/app-config.js`.
 
+## Version 1.8.0
+- **Shared 3D stage** (`www/three-scenes.js`): soft shadows on phones that can afford them, rounded box edges, smooth shading, a gentle opening zoom, drag inertia, tweens where a new move takes over from the old one, arcs (`S.hop`), overshoot (`S.pop`), one instanced confetti pool, and quality that adapts all the time (shadows first, then resolution). `?tier=0|1|2` forces a quality level for testing.
+- **Scenery** (`www/scenery.js`): beach, hills, drifting clouds, palms and a sea bed, each merged into a few draw calls.
+- **Avatars** (`www/avatar.js`): 9 kinds (person, robot, space rover, owl, blue magpie, leopard, sea turtle, langur, palm squirrel), 10 hair styles, 7 outfits, 8 extras, hearing aids, white cane, running blade and wheelchair, and 16 ready-made characters. Spring-driven motion: breathing, blinking, glances, walking, running, pushing, pulling, swimming, four celebrations and a curious (never sad) reaction to a wrong answer. Reduced motion keeps the body still.
+- Saved avatars from older versions still load.
+
 ## Version 1.7.3
 - The strength map has a Maths | Science switch: Maths shows its 5 areas, Science its 3 (Biology, Physics, Chemistry). Tap an area for its topics; tips to improve are per subject. Long Sinhala and Tamil names on lower spokes are centred instead of split.
 

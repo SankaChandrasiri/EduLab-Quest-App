@@ -50,7 +50,7 @@ The lessons follow the O/L syllabus. All questions, explanations and pictures ar
 
 ```
 <en-GB>
-Version 1.7.3: Google sign-in fixed. Your progress is saved to your account and comes back on a new phone. A weekly report you can share as a picture, a strength map of your topics, a new logo, and stronger privacy and security, with a choice to remove your progress from a shared phone.
+Version 1.8.0: Livelier 3D quests with beaches, clouds, a sea bed, shadows and smoother movement. Six new characters: a blue magpie, leopard, sea turtle, langur, palm squirrel and space rover. Also new outfits, hair styles, hats and aids. Pick one of 16 ready-made characters or build your own. They now walk, run, jump and celebrate with you.
 </en-GB>
 ```
 
@@ -102,7 +102,7 @@ EduLab Quest මගින් අ.පො.ස. සාමාන්‍ය පෙළ 
 
 ```
 <si-LK>
-1.7.3 අනුවාදය: Google පිවිසුම නිවැරදි කළා. ඔබේ ප්‍රගතිය ගිණුමට සුරැකී නව දුරකථනයකදී නැවත ලැබේ. පින්තූරයක් ලෙස බෙදාගත හැකි සතිපතා වාර්තාවක්, මාතෘකා ශක්ති සිතියමක්, නව ලාංඡනයක්, වඩා ශක්තිමත් පෞද්ගලිකත්වය හා ආරක්ෂාව.
+1.8.0 අනුවාදය: වෙරළ, වලාකුළු, මුහුදු පත්ල, සෙවණැලි සහ වඩා සුමට චලන සහිත ත්‍රිමාණ අභියෝග. කැහිබෙල්ලා, දිවියා, කැස්බෑවා, වඳුරා, ලේනා සහ අභ්‍යවකාශ රෝවරය ඇතුළු නව චරිත. නව ඇඳුම්, හිසකෙස් මෝස්තර, තොප්පි සහ උපකාරක. සූදානම් චරිත 16න් එකක් තෝරන්න, නැතහොත් ඔබේම චරිතයක් සාදන්න.
 </si-LK>
 ```
 
@@ -154,6 +154,6 @@ EduLab Quest க.பொ.த. சாதாரண தர கணிதம், வ�
 
 ```
 <ta-IN>
-பதிப்பு 1.7.3: Google உள்நுழைவு சரிசெய்யப்பட்டது. உங்கள் முன்னேற்றம் கணக்கில் சேமிக்கப்பட்டு புதிய தொலைபேசியில் மீண்டும் வரும். படமாகப் பகிரக்கூடிய வாராந்த அறிக்கை, தலைப்பு வலிமை வரைபடம், புதிய சின்னம், வலுவான தனியுரிமையும் பாதுகாப்பும்.
+பதிப்பு 1.8.0: கடற்கரை, மேகங்கள், கடலடி, நிழல்கள், மென்மையான அசைவுகளுடன் முப்பரிமாணச் சவால்கள். நீலப் பறவை, சிறுத்தை, கடலாமை, மந்தி, அணில், விண்வெளி ஊர்தி உள்ளிட்ட புதிய பாத்திரங்கள். புதிய உடைகள், முடி அலங்காரங்கள், தொப்பிகள், உதவிக் கருவிகள். ஆயத்தமான 16 பாத்திரங்களில் ஒன்றைத் தேர்க, அல்லது உமதை உருவாக்குக.
 </ta-IN>
 ```
