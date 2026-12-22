@@ -25,8 +25,8 @@ android {
     defaultConfig {
         applicationId "lk.olapp.quest"
         minSdkVersion rootProject.ext.minSdkVersion
-        versionCode run ? 200 + run : 122
-        versionName run ? "1.7." + run : "1.7.2"
+        versionCode run ? 200 + run : 123
+        versionName run ? "1.7." + run : "1.7.3"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.

@@ -39,6 +39,9 @@ Needs a Mac with Xcode 26.6 or newer and, for the App Store, an Apple Developer 
 ## Deploying
 Step-by-step guide for the web app, Google Play and the App Store, all linked to one Firebase project: `docs/DEPLOY.md`. Google Play listing, graphics and form answers: `store/play/`. One settings file for every platform: `www/app-config.js`.
 
+## Version 1.7.3
+- The strength map has a Maths | Science switch: Maths shows its 5 areas, Science its 3 (Biology, Physics, Chemistry). Tap an area for its topics; tips to improve are per subject. Long Sinhala and Tamil names on lower spokes are centred instead of split.
+
 ## Version 1.7.2
 - Removed "Move progress to another device" (the copy-and-paste progress code). Signing in with Google or email now carries progress to a new phone.
 

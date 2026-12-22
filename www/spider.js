@@ -1,9 +1,9 @@
 'use strict';
 /* Spider (radar) graphs of progress, worked out on this phone (no online AI).
-   Level 1: every main area of Maths and Science. Tap an area: its topics. Tap a topic: what it means and a lesson to practise.
+   Level 1: the main areas of one subject (a Maths | Science switch). Tap an area: its topics. Tap a topic: what it means and a lesson to practise.
    Two series: marks (filled) and lessons tried (dashed), with a 70% ring = "strong" (same bar as the suggestions).
    Under the graph: which topics to improve next, each with its reason and a Go button. */
-const SP = { lvl: null };
+const SP = { lvl: null, sj: null }; /* sj: which subject's map (null = the subject chosen on Home) */
 const GOAL = 70;
 /* wrap a label into lines no wider than w px, using the app's real font */
 let _cx;
@@ -28,8 +28,8 @@ function spWrap(s, w, px) {
 /* font size that keeps the longest word on one line (min 11px) */
 function spFit(s, w, px) { _cx = _cx || document.createElement('canvas').getContext('2d'); _cx.font = `600 ${px}px Gab, NS, NT, sans-serif`; const m = Math.max(...String(s).split(/\s+/).map(x => _cx.measureText(x).width)); return m > w ? Math.max(11, Math.floor(px * w / m)) : px; }
 /* one axis = { key, name, pct, tried, of, n, started, col, go } */
-function spAxesTop() {
-  return Object.keys(AREA).filter(ar => units({ ar }).length).map(ar => {
+function spAxesTop(sj) {
+  return Object.keys(AREA).filter(ar => units({ ar }).length && (!sj || AREA[ar].sj === sj)).map(ar => {
     const L = secs({ ar }), y = total(L);
     return { key: ar, name: tt(AREA[ar].t), pct: y.pct, n: y.n, of: L.length, started: y.x > 0, col: `var(--a-${ar})`, sj: AREA[ar].sj, go: spPick(L), drill: true };
   });
@@ -45,8 +45,8 @@ function spPick(L) {
   return s ? 'play-' + s.id : 'games';
 }
 function spSvg(A, title) {
-  const W = 440, R = 116, cx = W / 2, cy = R + 64, H = cy + R + 70, n = A.length, px = 14;
-  const ang = i => -Math.PI / 2 + i * 2 * Math.PI / n, P = (i, r) => [cx + r * Math.cos(ang(i)), cy + r * Math.sin(ang(i))];
+  const W = 440, R = 116, cx = W / 2, cy = R + 64, n = A.length, px = 14;
+  const ang = i => -Math.PI / 2 + i * 2 * Math.PI / n, H = cy + R * Math.max(...A.map((_, i) => Math.sin(ang(i)))) + 74, P = (i, r) => [cx + r * Math.cos(ang(i)), cy + r * Math.sin(ang(i))];
   const poly = f => A.map((a, i) => P(i, R * f(a) / 100).map(v => v.toFixed(1)).join(',')).join(' ');
   let g = '';
   [25, 50, 75, 100].forEach(v => { g += `<polygon points="${A.map((_, i) => P(i, R * v / 100).join(',')).join(' ')}" class="sp-ring${v === 100 ? ' o' : ''}"/>`; });
@@ -57,7 +57,10 @@ function spSvg(A, title) {
   A.forEach((a, i) => { const [x, y] = P(i, R * a.pct / 100); g += a.started ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6" class="sp-pt" style="fill:${a.col}"/>` : `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.5" class="sp-pt none"/>`; });
   g += '</g>';
   A.forEach((a, i) => {
-    const c = Math.cos(ang(i)), s = Math.sin(ang(i)), [x, y] = P(i, R + 16), side = Math.abs(c) > .3;
+    const c = Math.cos(ang(i)), s = Math.sin(ang(i)), P0 = P(i, R + 16), y = P0[1];
+    /* beside the spoke when the name fits there; a long word on a lower or upper spoke goes centred under or over it instead of being split */
+    let x = P0[0], side = Math.abs(c) > .3;
+    if (side && Math.abs(s) > .3 && spFit(a.name, Math.min(c > 0 ? W - x - 4 : x - 4, 140), px) < 12) { side = false; x = Math.max(74, Math.min(W - 74, x)); }
     const maxW = Math.min(side ? (c > 0 ? W - x - 4 : x - 4) : 140, 140), fs = spFit(a.name, maxW, px), lines = spWrap(a.name, maxW, fs);
     const anchor = side ? (c > 0 ? 'start' : 'end') : 'middle', lh = fs + 2;
     const val = a.started ? `${a.pct}%` : t('not started', 'ආරම්භ කර නැත', 'தொடங்கவில்லை');
@@ -86,10 +89,10 @@ function spAdvice(A) {
     || `<p class="sub">${t('Everything here is at 70% or more. Well done!', 'මෙහි සියල්ල 70% හෝ ඊට වැඩිය. ඉතා හොඳයි!', 'இங்குள்ள அனைத்தும் 70% அல்லது அதற்கு மேல். நன்று!')}</p>`;
 }
 function spBody(ar) {
-  const top = !ar, A = top ? spAxesTop() : spAxesArea(ar);
-  const title = top ? t('Maths and Science: main areas', 'ගණිතය සහ විද්‍යාව: ප්‍රධාන අංශ', 'கணிதம், விஞ்ஞானம்: முக்கிய பகுதிகள்') : `${tt(AREA[ar].t)}: ${t('topics', 'මාතෘකා', 'தலைப்புகள்')}`;
+  const sj = SP.sj || st.sj || 'm', top = !ar, A = top ? spAxesTop(sj) : spAxesArea(ar);
+  const title = top ? `${tt(SUBJ[sj])}: ${t('main areas', 'ප්‍රධාන අංශ', 'முக்கிய பகுதிகள்')}` : `${tt(AREA[ar].t)}: ${t('topics', 'මාතෘකා', 'தலைப்புகள்')}`;
   const y = top ? null : total(secs({ ar }));
-  return `${top ? `<h2>${t('Your strength map', 'ඔබේ ශක්ති සිතියම', 'உமது வலிமை வரைபடம்')}</h2><p class="sub">${t('Each spoke is a main area of Maths and Science. Further out means more marks. Tap an area to open its topics.', 'සෑම කූරක්ම ගණිතයේ හා විද්‍යාවේ ප්‍රධාන අංශයකි. පිටතට යන තරමට ලකුණු වැඩිය. මාතෘකා බැලීමට අංශයක් ඔබන්න.', 'ஒவ்வொரு கம்பியும் கணிதம், விஞ்ஞானத்தின் ஒரு முக்கிய பகுதி. வெளியே செல்லச் செல்ல அதிக புள்ளிகள். தலைப்புகளைத் திறக்கப் பகுதியைத் தொடுக.')}</p>`
+  return `${top ? `<h2>${t('Your strength map', 'ඔබේ ශක්ති සිතියම', 'உமது வலிமை வரைபடம்')}</h2>${segs([['m', tt(SUBJ.m)], ['s', tt(SUBJ.s)]], sj, 'spsj')}<p class="sub">${sj === 'm' ? t('Each spoke is a main area of Maths. Further out means more marks. Tap an area to open its topics.', 'සෑම කූරක්ම ගණිතයේ ප්‍රධාන අංශයකි. පිටතට යන තරමට ලකුණු වැඩිය. මාතෘකා බැලීමට අංශයක් ඔබන්න.', 'ஒவ்வொரு கம்பியும் கணிதத்தின் ஒரு முக்கிய பகுதி. வெளியே செல்லச் செல்ல அதிக புள்ளிகள். தலைப்புகளைத் திறக்கப் பகுதியைத் தொடுக.') : t('Each spoke is a part of Science: Biology, Physics and Chemistry. Further out means more marks. Tap one to open its topics.', 'සෑම කූරක්ම විද්‍යාවේ කොටසකි: ජීව විද්‍යාව, භෞතික විද්‍යාව සහ රසායන විද්‍යාව. පිටතට යන තරමට ලකුණු වැඩිය. මාතෘකා බැලීමට එකක් ඔබන්න.', 'ஒவ்வொரு கம்பியும் விஞ்ஞானத்தின் ஒரு பகுதி: உயிரியல், பௌதிகவியல், இரசாயனவியல். வெளியே செல்லச் செல்ல அதிக புள்ளிகள். தலைப்புகளைத் திறக்க ஒன்றைத் தொடுக.')}</p>`
     : `<div class="bar sp-head"><button class="ic" data-sp="" aria-label="${t('Back to all areas', 'සියලු අංශ වෙත', 'எல்லாப் பகுதிகளுக்கும்')}">${ic('back')}</button><h2>${tt(AREA[ar].t)}<small class="sub"> ${tt(SUBJ[AREA[ar].sj])}, ${t('Grade', 'ශ්‍රේණිය', 'தரம்')} ${st.grade} · ${y.x ? y.pct + '%' : '–'}</small></h2></div><p class="sub">${t('Each spoke is a topic in this area. Tap a topic for details.', 'සෑම කූරක්ම මෙම අංශයේ මාතෘකාවකි. විස්තර සඳහා මාතෘකාවක් ඔබන්න.', 'ஒவ்வொரு கம்பியும் இப்பகுதியின் ஒரு தலைப்பு. விவரங்களுக்குத் தலைப்பைத் தொடுக.')}</p>`}
   <div class="lgd"><span><i style="background:var(--deep);opacity:.55"></i>${t('Marks', 'ලකුණු', 'புள்ளிகள்')}</span><span><i class="sp-k-tried"></i>${t('Lessons tried', 'උත්සාහ කළ පාඩම්', 'முயன்ற பாடங்கள்')}</span><span><i class="sp-k-goal"></i>${t('70% = strong', '70% = ශක්තිමත්', '70% = வலுவானது')}</span></div>
   ${spSvg(A, title)}<p class="tip" aria-live="polite"></p>
@@ -102,10 +105,11 @@ function spWire(dir) {
   if (dir && !calm()) card.animate([{ opacity: 0, transform: `translateX(${dir * 24}px)` }, { opacity: 1, transform: 'none' }], { duration: 260, easing: 'cubic-bezier(.05,.7,.1,1)' });
   $$('[data-go]', card).forEach(b => b.onclick = () => go(b.dataset.go));
   $$('[data-sp]', card).forEach(b => b.onclick = () => { SP.lvl = null; card.innerHTML = spBody(null); spWire(-1); });
+  $$('[data-spsj]', card).forEach(b => b.onclick = () => { if (b.dataset.spsj === (SP.sj || st.sj || 'm')) return; SP.sj = b.dataset.spsj; SP.lvl = null; card.innerHTML = spBody(null); spWire(SP.sj === 's' ? 1 : -1); $('[data-spsj="' + SP.sj + '"]', card).focus(); });
   const tip = $('.tip', card);
   const pick = el => {
     $$('.sp-lab.on', card).forEach(o => o.classList.remove('on')); el.classList.add('on');
-    if (el.classList.contains('drill')) { SP.lvl = el.dataset.k; card.innerHTML = spBody(SP.lvl); spWire(1); card.scrollIntoView({ behavior: calm() ? 'auto' : 'smooth', block: 'start' }); }
+    if (el.classList.contains('drill')) { SP.lvl = el.dataset.k; SP.sj = AREA[SP.lvl].sj; card.innerHTML = spBody(SP.lvl); spWire(1); card.scrollIntoView({ behavior: calm() ? 'auto' : 'smooth', block: 'start' }); }
     else tip.textContent = el.dataset.tip;
   };
   $$('.sp-lab', card).forEach(el => { el.onclick = e => { e.stopPropagation(); pick(el); }; el.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(el); } }; });
