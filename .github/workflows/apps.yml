@@ -1,5 +1,6 @@
 # Tests EduLab Quest on every push to main. (The store files are made by "Build Android app" and "Build iPhone app".)
-#   web      plays every quest in a browser (phone and tablet sizes), then publishes the web app
+#   web      plays a sample of every quest type in a browser (phone and tablet sizes), then publishes the web app;
+#            "Run workflow" plays all quests, which takes much longer
 #   android  runs the self-test on an Android emulator, using the same minified release build as Google Play
 #   ios      runs the self-test on an iPhone simulator
 # Files appear on the repository's Releases page: "test-apk" (Android), "web-app" (web zip and iOS simulator build)
@@ -12,7 +13,7 @@ env:
 jobs:
   web:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: ${{ github.event_name == 'workflow_dispatch' && 180 || 40 }}
     permissions: { contents: write }
     steps:
       - uses: actions/checkout@v7
@@ -21,8 +22,8 @@ jobs:
       - run: pip install playwright && python -m playwright install --with-deps chromium
       - name: Check the lesson version file is up to date
         run: python3 tools/data-version.py && git diff --exit-code www/data/version.json
-      - name: Play every quest in en, si and ta
-        run: python tools/ci/web-test.py www test-results all
+      - name: Play the quests in en, si and ta (a sample on push, every quest with "Run workflow")
+        run: python tools/ci/web-test.py www test-results ${{ github.event_name == 'workflow_dispatch' && 'all' || 'sample' }}
       - name: Report
         if: always()
         run: |

@@ -9,8 +9,9 @@ sv = subprocess.Popen([sys.executable, '-m', 'http.server', '8790', '-d', www], 
 bad = 0; summary = []
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path=__import__('os').environ.get('CHROME') or None, args=['--use-gl=swiftshader', '--enable-unsafe-swiftshader'])
+    # bypass_csp: Playwright waits by evaluating a string, which the app's own content security policy forbids
     for name, vp, m in [('phone', {'width': 360, 'height': 740}, mode), ('tablet', {'width': 820, 'height': 1180}, 'sample')]:
-        c = b.new_context(viewport=vp, service_workers='block'); g = c.new_page(); errs = []
+        c = b.new_context(viewport=vp, service_workers='block', bypass_csp=True); g = c.new_page(); errs = []
         g.on('console', lambda x: print(name, x.text) if x.text.startswith('SELFTEST') else None)
         g.on('pageerror', lambda e: errs.append(str(e)))
         g.goto(f'http://localhost:8790/?selftest={m}'); g.wait_for_timeout(2000)
